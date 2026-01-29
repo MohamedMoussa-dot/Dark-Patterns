@@ -1,0 +1,60 @@
+{
+  "url": "https://www.hornbach.de",
+  "timestamp": "2026-01-15T01:22:42.663Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "HORNBACH | Dein Projektbaumarkt & Onlineshop",
+    "description": "Alles f&#252;r Dein Projekt: mehr als 500.000 Artikel✓ Dauertiefpreise auch nach dem Kauf✓ Online bestellen oder reservieren &#38; abholen im Markt✓ Es gibt immer was zu tun!",
+    "keywords": "hornbach, baumarkt, gartenmarkt, onlineshop, dauertiefpreis, projekt",
+    "url": "https://www.hornbach.de/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "wishlist-button-v2 {\n          --wishlist-button-text: \"Merken\"\n        }\n\n        wishlist-button:n",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "wishlist-button-v2 {\n          --wishlist-button-text: \"Merken\"\n        }\n\n        wishlist-button:n",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.hornbach.de_2026-01-15T01-22-44-983Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:22:45.580Z",
+  "version": "1.0"
+}

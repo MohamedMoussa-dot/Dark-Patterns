@@ -1,0 +1,60 @@
+{
+  "url": "https://www.otto.de",
+  "timestamp": "2026-01-15T01:19:08.548Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "OTTO - Mode, Möbel & Technik » Zum Online-Shop",
+    "description": "OTTO Online-Shop » Viele Marken ✓ Tolle Angebote ✓ Top Service » Ratenkauf ✓ Kauf auf Rechnung ✓ Altgeräte-Mitnahme ✓ Aufbauservice ✓ Jetzt shoppen!",
+    "keywords": "OTTO, Online-Shop, Shopping, Mode, Möbel, Marken",
+    "url": "https://www.otto.de/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "TONIES\nHörspielfigur Clever Tonie Geolino - Set\nUVP 29,99 €\n21,45 €\n-28%",
+      "example": "Hidden/tiny element: opacity 1, font-size 0px",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 0,
+        "width": 199.265625,
+        "height": 481.6875
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "TONIES\nHörspielfigur Clever Tonie Geolino - Set\nUVP 29,99 €\n21,45 €\n-28%",
+        "example": "Hidden/tiny element: opacity 1, font-size 0px",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 0,
+          "width": 199.265625,
+          "height": 481.6875
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.otto.de_2026-01-15T01-19-10-850Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:19:11.186Z",
+  "version": "1.0"
+}

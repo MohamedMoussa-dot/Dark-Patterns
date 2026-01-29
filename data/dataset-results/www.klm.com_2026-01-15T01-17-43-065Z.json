@@ -1,0 +1,91 @@
+{
+  "url": "https://www.klm.com",
+  "timestamp": "2026-01-15T01:17:39.959Z",
+  "category": "travel",
+  "metadata": {
+    "title": "KLM Royal Dutch Airlines - Book flights online - KLM US",
+    "description": "Compare and book all KLM flights, view great last minute offers, choose your favourite seat, check in online, book hotels and all you need for your trip.",
+    "keywords": "",
+    "url": "https://www.klm.com/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Skip to main content\nLog in",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Skip to main content\nLog in"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Skip to main content",
+      "example": "Hidden/tiny element: opacity 0, font-size 14px",
+      "confidence": 0.9,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 0,
+        "fontSize": 14,
+        "width": 191.125,
+        "height": 48
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Skip to main content\nLog in",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Skip to main content\nLog in"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Skip to main content",
+        "example": "Hidden/tiny element: opacity 0, font-size 14px",
+        "confidence": 0.9,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 0,
+          "fontSize": 14,
+          "width": 191.125,
+          "height": 48
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.klm.com_2026-01-15T01-17-42-667Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 22,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:17:43.065Z",
+  "version": "1.0"
+}

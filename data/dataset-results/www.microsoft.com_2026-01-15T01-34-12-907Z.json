@@ -1,0 +1,22 @@
+{
+  "url": "https://www.microsoft.com",
+  "timestamp": "2026-01-15T01:34:12.902Z",
+  "category": "services",
+  "metadata": {
+    "title": "Microsoft – AI, Cloud, Produktivität, Computing, Gaming und Apps",
+    "description": "Entdecken Sie Microsoft-Produkte und -Dienste für Ihr Zuhause oder Ihr Unternehmen. Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface und mehr kaufen",
+    "keywords": null,
+    "url": "https://www.microsoft.com/de-de"
+  },
+  "detections": [],
+  "detectionsByCategory": {},
+  "screenshot": null,
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "generatedAt": "2026-01-15T01:34:12.907Z",
+  "version": "1.0"
+}

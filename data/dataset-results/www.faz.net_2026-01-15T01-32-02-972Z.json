@@ -1,0 +1,60 @@
+{
+  "url": "https://www.faz.net",
+  "timestamp": "2026-01-15T01:32:00.117Z",
+  "category": "news",
+  "metadata": {
+    "title": "Aktuelle Nachrichten online - FAZ.NET",
+    "description": "News, Nachrichten und aktuelle Meldungen aus allen Ressorts. Politik, Wirtschaft, Sport, Feuilleton und Finanzen im Überblick.",
+    "keywords": null,
+    "url": "https://www.faz.net/aktuell/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Menü schließenFrankfurter Allgemeine Zeitung",
+      "example": "Hidden/tiny element: opacity 1, font-size 14px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 14,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Menü schließenFrankfurter Allgemeine Zeitung",
+        "example": "Hidden/tiny element: opacity 1, font-size 14px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 14,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.faz.net_2026-01-15T01-32-02-438Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:32:02.972Z",
+  "version": "1.0"
+}

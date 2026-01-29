@@ -1,0 +1,22 @@
+{
+  "url": "https://www.saturn.de",
+  "timestamp": "2026-01-15T01:19:57.294Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Elektronik, Technik und Trends im Onlineshop | Saturn",
+    "description": "Bei SATURN finden Sie Markenprodukte zu dauerhaft tiefen Preisen. Angebote, Service, Beratung uvm . im Onlineshop & in Ihrem Markt vor Ort!",
+    "keywords": "",
+    "url": "https://www.saturn.de/"
+  },
+  "detections": [],
+  "detectionsByCategory": {},
+  "screenshot": null,
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "generatedAt": "2026-01-15T01:19:57.300Z",
+  "version": "1.0"
+}

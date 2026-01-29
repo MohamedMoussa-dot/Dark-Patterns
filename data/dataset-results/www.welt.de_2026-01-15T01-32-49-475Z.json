@@ -1,0 +1,60 @@
+{
+  "url": "https://www.welt.de",
+  "timestamp": "2026-01-15T01:32:46.765Z",
+  "category": "news",
+  "metadata": {
+    "title": "WELT - Aktuelle Nachrichten, News, Hintergründe & Videos",
+    "description": "Nachrichten, Kommentare, Liveticker, Videos und Streams sowie News aus Politik, Wirtschaft, Finanzen, Wetter, Sport, Fußball, Kultur, Reise und Internet ...",
+    "keywords": "Welt.de, www.welt.de, Welt Online, Nachrichten, News, Berichte, Informationen, Kolumnen, Liveticker, Newsticker, Nachrichten-App, News-App, Archiv, Zeitungs-Archiv, Nachrichten-Archiv, Jahres-Archiv, Volltext-Suche, Nachrichten-Suche, Artikel-Suche, Medien, Politik, Börse, Sport, Wirtschaft, Finanzen, Lifestyle, Fernsehen, TV, TV-Programm, Fernsehprogramm, Reise, Urlaub, Zippert, Kultur, Literatur, Satire, Welt am Sonntag, Wams, Welt Kompakt, N24",
+    "url": "https://www.welt.de/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Hauptnavigation: Nutzen Sie die Tabulatortaste, um durch die Menüpunkte zu navigieren. Öffnen Sie Un",
+      "example": "Hidden/tiny element: opacity 1, font-size 0px",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 0,
+        "width": 1,
+        "height": 1
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Hauptnavigation: Nutzen Sie die Tabulatortaste, um durch die Menüpunkte zu navigieren. Öffnen Sie Un",
+        "example": "Hidden/tiny element: opacity 1, font-size 0px",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 0,
+          "width": 1,
+          "height": 1
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.welt.de_2026-01-15T01-32-48-955Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:32:49.475Z",
+  "version": "1.0"
+}

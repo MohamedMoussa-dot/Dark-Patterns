@@ -1,0 +1,60 @@
+{
+  "url": "https://www.booking.com",
+  "timestamp": "2026-01-15T01:14:09.789Z",
+  "category": "travel",
+  "metadata": {
+    "title": "Booking.com | Official site | The best hotels, flights, car rentals & accommodations",
+    "description": "Explore the world with Booking.com. Big savings on homes, hotels, flights, car rentals, taxis and attractions – build your perfect trip on any budget.",
+    "keywords": null,
+    "url": "https://www.booking.com/index.en-gb.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaDuIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atf-oMsGwAIB0gIkYzc4YWZiZmYtMDA3NC00ZDZhLWJkM2YtYmU5OWQzMjhhZWI42AIB4AIB&chal_t=1768439639337&force_referer="
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Gastronomic Journeys",
+      "example": "Hidden/tiny element: opacity 1, font-size 14px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 14,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Gastronomic Journeys",
+        "example": "Hidden/tiny element: opacity 1, font-size 14px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 14,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.booking.com_2026-01-15T01-14-12-152Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:14:12.901Z",
+  "version": "1.0"
+}

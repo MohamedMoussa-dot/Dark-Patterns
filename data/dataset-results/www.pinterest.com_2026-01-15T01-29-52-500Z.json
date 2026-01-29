@@ -1,0 +1,56 @@
+{
+  "url": "https://www.pinterest.com",
+  "timestamp": "2026-01-15T01:29:49.500Z",
+  "category": "social",
+  "metadata": {
+    "title": "Pinterest",
+    "description": "Discover recipes, home ideas, style inspiration and other ideas to try.",
+    "keywords": null,
+    "url": "https://www.pinterest.com/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "2 accept button(s) but no decline option",
+      "example": "Missing decline option",
+      "confidence": 0.75,
+      "severity": "high",
+      "description": "Page presents accept/agree options but no clear decline or reject option, misleading users about their choices",
+      "details": {
+        "acceptButtonCount": 2,
+        "declineButtonCount": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "2 accept button(s) but no decline option",
+        "example": "Missing decline option",
+        "confidence": 0.75,
+        "severity": "high",
+        "description": "Page presents accept/agree options but no clear decline or reject option, misleading users about their choices",
+        "details": {
+          "acceptButtonCount": 2,
+          "declineButtonCount": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.pinterest.com_2026-01-15T01-29-52-016Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:29:52.500Z",
+  "version": "1.0"
+}

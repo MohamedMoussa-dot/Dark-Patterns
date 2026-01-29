@@ -1,0 +1,60 @@
+{
+  "url": "https://www.conrad.de",
+  "timestamp": "2026-01-15T01:41:26.209Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Conrad Electronic Onlineshop » Alle Teile des Erfolgs",
+    "description": "Conrad Electronic: Ihre 1. Wahl für Technik & Elektronik ✓ 10+ Mio. Artikel, 6.000+ Marken ✓ Top Service » Finden, auswählen & sicher bestellen!",
+    "keywords": null,
+    "url": "https://www.conrad.de/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "<iframe src='https://www.googletagmanager.com/ns.html?id=GTM-5Z699J29' height=\"0\" width=\"0\" style=\"d",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "<iframe src='https://www.googletagmanager.com/ns.html?id=GTM-5Z699J29' height=\"0\" width=\"0\" style=\"d",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.conrad.de_2026-01-15T01-41-28-453Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:41:29.057Z",
+  "version": "1.0"
+}

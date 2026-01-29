@@ -1,0 +1,22 @@
+{
+  "url": "https://www.heise.de",
+  "timestamp": "2026-01-15T01:33:29.561Z",
+  "category": "news",
+  "metadata": {
+    "title": "heise online - IT-News, Nachrichten und Hintergründe | heise online",
+    "description": "News und Foren zu Computer, IT, Wissenschaft, Medien und Politik. Preisvergleich von Hardware und Software sowie Downloads bei Heise Medien.",
+    "keywords": null,
+    "url": "https://www.heise.de/"
+  },
+  "detections": [],
+  "detectionsByCategory": {},
+  "screenshot": null,
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "generatedAt": "2026-01-15T01:33:29.567Z",
+  "version": "1.0"
+}

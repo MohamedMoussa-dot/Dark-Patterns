@@ -1,0 +1,95 @@
+{
+  "url": "https://www.nytimes.com",
+  "timestamp": "2026-01-15T01:38:44.826Z",
+  "category": "news",
+  "metadata": {
+    "title": "The New York Times - Breaking News, US News, World News and Videos",
+    "description": "Live news, investigations, opinion, photos and video by the journalists of The New York Times from more than 150 countries around the world. Subscribe for coverage of U.S. and international news, politics, business, technology, science, health, arts, sports and more.",
+    "keywords": "news, live updates, latest news, breaking news, local news, current events, top stories, livestream, live video, world news, us news",
+    "url": "https://www.nytimes.com/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Manage Privacy PreferencesWe and our vendors use cookies and similar methods (“Cookies”) to recognize visitors and remember their preferences. We also",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Manage Privacy PreferencesWe and our vendors use cookies and similar methods (“Cookies”) to recognize visitors and remember their preferences. We also use Cookies for a variety of purposes, including "
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"accept all\" is 6912x larger than decline button \"reject all\"",
+      "example": "Size ratio: 6912x, Font ratio: 1x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "accept all",
+        "declineButton": "reject all",
+        "sizeRatio": "6912.00",
+        "fontSizeRatio": "1.00",
+        "acceptArea": 6912,
+        "declineArea": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Manage Privacy PreferencesWe and our vendors use cookies and similar methods (“Cookies”) to recognize visitors and remember their preferences. We also",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Manage Privacy PreferencesWe and our vendors use cookies and similar methods (“Cookies”) to recognize visitors and remember their preferences. We also use Cookies for a variety of purposes, including "
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"accept all\" is 6912x larger than decline button \"reject all\"",
+        "example": "Size ratio: 6912x, Font ratio: 1x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "accept all",
+          "declineButton": "reject all",
+          "sizeRatio": "6912.00",
+          "fontSizeRatio": "1.00",
+          "acceptArea": 6912,
+          "declineArea": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.nytimes.com_2026-01-15T01-38-47-711Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 22,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:38:48.527Z",
+  "version": "1.0"
+}

@@ -1,0 +1,64 @@
+{
+  "url": "https://www.wish.com",
+  "timestamp": "2026-01-15T01:24:20.816Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Wish | Shop and Save",
+    "description": "Discover affordable items for your home and life needs. Enjoy our money back guarantee, frequent discounts, flat rate shipping (select markets), and more.",
+    "keywords": null,
+    "url": "https://www.wish.com/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"sign up\" is 959.69x larger than decline button \"google and other ad networks and ad partners use data about your users to, for example, show them pe\"",
+      "example": "Size ratio: 959.69x, Font ratio: 0.88x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "sign up",
+        "declineButton": "google and other ad networks and ad partners use data about your users to, for example, show them pe",
+        "sizeRatio": "959.69",
+        "fontSizeRatio": "0.88",
+        "acceptArea": 960,
+        "declineArea": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"sign up\" is 959.69x larger than decline button \"google and other ad networks and ad partners use data about your users to, for example, show them pe\"",
+        "example": "Size ratio: 959.69x, Font ratio: 0.88x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "sign up",
+          "declineButton": "google and other ad networks and ad partners use data about your users to, for example, show them pe",
+          "sizeRatio": "959.69",
+          "fontSizeRatio": "0.88",
+          "acceptArea": 960,
+          "declineArea": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.wish.com_2026-01-15T01-24-23-896Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:24:24.900Z",
+  "version": "1.0"
+}

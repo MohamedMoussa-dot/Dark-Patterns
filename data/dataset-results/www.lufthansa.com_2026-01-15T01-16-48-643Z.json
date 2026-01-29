@@ -1,0 +1,116 @@
+{
+  "url": "https://www.lufthansa.com",
+  "timestamp": "2026-01-15T01:16:45.294Z",
+  "category": "travel",
+  "metadata": {
+    "title": "Book your flight now - travel with Lufthansa to over 200 destinations | Lufthansa",
+    "description": "Find the flight you need or check out the great airfare deals online, enjoy the convenience and speed of online booking. Jetzt buchen!",
+    "keywords": null,
+    "url": "https://www.lufthansa.com/de/en/homepage"
+  },
+  "detections": [
+    {
+      "type": "Fake Urgency",
+      "category": "urgency",
+      "detectionLayer": "text",
+      "snippet": "Save up to 50% on selected experiences – for a limited time only.",
+      "example": "limited time ",
+      "confidence": 0.85,
+      "severity": "high",
+      "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+      "matchCount": 1
+    },
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Discounted faresStandard fares",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Discounted faresStandard fares"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": ".video-js {\n        width: 300px;\n        height: 150px;\n      }\n\n      .vjs-fluid:not(.vjs-audio-on",
+      "example": "Hidden/tiny element: opacity 1, font-size 10px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 10,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "urgency": [
+      {
+        "type": "Fake Urgency",
+        "category": "urgency",
+        "detectionLayer": "text",
+        "snippet": "Save up to 50% on selected experiences – for a limited time only.",
+        "example": "limited time ",
+        "confidence": 0.85,
+        "severity": "high",
+        "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+        "matchCount": 1
+      }
+    ],
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Discounted faresStandard fares",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Discounted faresStandard fares"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": ".video-js {\n        width: 300px;\n        height: 150px;\n      }\n\n      .vjs-fluid:not(.vjs-audio-on",
+        "example": "Hidden/tiny element: opacity 1, font-size 10px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 10,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.lufthansa.com_2026-01-15T01-16-48-006Z.png",
+  "summary": {
+    "totalPatterns": 3,
+    "score": 31,
+    "riskLevel": "high",
+    "categoryCounts": {
+      "urgency": 1,
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:16:48.643Z",
+  "version": "1.0"
+}

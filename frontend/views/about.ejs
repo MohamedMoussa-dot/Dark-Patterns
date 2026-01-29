@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Dark Pattern Detector</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">
+          <span class="logo-icon">🔍</span>
+          <span>DarkPattern</span>
+        </h1>
+      </div>
+      <nav class="sidebar-menu">
+        <div class="menu-section-title">Main</div>
+        <a href="/" class="menu-item">
+          <span class="menu-icon">📊</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="/about" class="menu-item active">
+          <span class="menu-icon">ℹ️</span>
+          <span>About</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Overlay for mobile -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Mobile Toggle -->
+      <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+
+      <!-- Top Navbar -->
+      <nav class="navbar">
+        <div class="container">
+          <h2 class="page-title">About</h2>
+          <ul class="nav-links">
+            <li><a href="/">🏠 Home</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="container">
+    <div class="about-content">
+      <h1>About Dark Pattern Detector</h1>
+      
+      <section class="about-section">
+        <h2>What are Dark Patterns?</h2>
+        <p>
+          Dark patterns are deceptive user interface designs that trick users into doing things 
+          they might not otherwise do, such as buying products, signing up for services, or 
+          giving away personal data. These manipulative practices exploit cognitive biases and 
+          design principles to benefit the business at the expense of user autonomy.
+        </p>
+      </section>
+
+      <section class="about-section">
+        <h2>Types of Dark Patterns We Detect</h2>
+        <div class="pattern-types">
+          <div class="pattern-type-card">
+            <h3>🚨 Fake Urgency</h3>
+            <p>Creates artificial time pressure with messages like "Only 2 left!" or "Offer expires soon!"</p>
+          </div>
+          
+          <div class="pattern-type-card">
+            <h3>😔 Confirmshaming</h3>
+            <p>Uses guilt or shame in opt-out options like "No, I don't want to save money"</p>
+          </div>
+          
+          <div class="pattern-type-card">
+            <h3>🙈 Hidden Opt-Out</h3>
+            <p>Makes it difficult to decline services through pre-checked boxes or buried unsubscribe options</p>
+          </div>
+          
+          <div class="pattern-type-card">
+            <h3>💳 Forced Continuity</h3>
+            <p>Charges users after free trials without clear warnings or easy cancellation</p>
+          </div>
+          
+          <div class="pattern-type-card">
+            <h3>👥 Social Proof</h3>
+            <p>Shows potentially fake notifications like "127 people are viewing this right now"</p>
+          </div>
+          
+          <div class="pattern-type-card">
+            <h3>📦 Scarcity</h3>
+            <p>Creates artificial scarcity with "Last one!" or "High demand" messages</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section">
+        <h2>How It Works</h2>
+        <div class="process-steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>Web Scraping</h3>
+            <p>Using Puppeteer, we navigate to the website and extract visible text, HTML structure, and interactive elements.</p>
+          </div>
+          
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>Pattern Detection</h3>
+            <p>Our detection engine uses regex patterns and heuristics to identify known dark pattern indicators.</p>
+          </div>
+          
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>Analysis & Scoring</h3>
+            <p>We calculate a risk score based on the severity and number of patterns detected.</p>
+          </div>
+          
+          <div class="step">
+            <div class="step-number">4</div>
+            <h3>Reporting</h3>
+            <p>Generate comprehensive reports with examples and explanations of each detected pattern.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section">
+        <h2>Technology Stack</h2>
+        <ul class="tech-list">
+          <li><strong>Backend:</strong> Node.js + Express</li>
+          <li><strong>Web Scraping:</strong> Puppeteer</li>
+          <li><strong>Database:</strong> SQLite (better-sqlite3)</li>
+          <li><strong>Frontend:</strong> EJS Templates + Vanilla JavaScript</li>
+          <li><strong>Detection:</strong> Regex-based pattern matching</li>
+        </ul>
+      </section>
+
+      <section class="about-section">
+        <h2>Research & References</h2>
+        <ul class="references">
+          <li>Mathur, A., et al. (2019). "Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites"</li>
+          <li>Brignull, H. - Dark Patterns Taxonomy</li>
+          <li>EU Digital Services Act (DSA) - Regulations on deceptive design</li>
+          <li>Gray, C. M., et al. (2018). "The Dark (Patterns) Side of UX Design"</li>
+        </ul>
+      </section>
+
+      <section class="about-section disclaimer">
+        <h2>⚠️ Disclaimer</h2>
+        <p>
+          This tool is designed for educational and research purposes. Detection is based on pattern 
+          matching and may produce false positives or miss certain dark patterns. Results should be 
+          interpreted as indicators for further investigation, not definitive proof of malicious intent.
+        </p>
+        <p>
+          Always use your own judgment when interacting with websites and read terms of service carefully.
+        </p>
+      </section>
+    </div>
+      </div>
+
+      <!-- Footer -->
+      <footer>
+        <div class="container">
+          <p>&copy; 2025 Dark Pattern Detector | For Educational and Research Purposes</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
+

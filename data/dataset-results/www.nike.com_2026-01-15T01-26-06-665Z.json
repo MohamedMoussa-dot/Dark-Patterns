@@ -1,0 +1,91 @@
+{
+  "url": "https://www.nike.com",
+  "timestamp": "2026-01-15T01:26:02.136Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Nike. Just Do It. Nike DE",
+    "description": "Nike präsentiert innovative Produkte, Erlebnisse und Services, um Athlet:innen zu inspirieren.",
+    "keywords": "nike",
+    "url": "https://www.nike.com/de/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "This is a modal window.",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "This is a modal window."
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Luka 5 \"Venom\"\n\nStarker Schuh. Starker Style.\nEntdecken",
+      "example": "Hidden/tiny element: opacity 1, font-size 0px",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 0,
+        "width": 1932,
+        "height": 947.359375
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "This is a modal window.",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "This is a modal window."
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Luka 5 \"Venom\"\n\nStarker Schuh. Starker Style.\nEntdecken",
+        "example": "Hidden/tiny element: opacity 1, font-size 0px",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 0,
+          "width": 1932,
+          "height": 947.359375
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.nike.com_2026-01-15T01-26-06-080Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 22,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:26:06.665Z",
+  "version": "1.0"
+}

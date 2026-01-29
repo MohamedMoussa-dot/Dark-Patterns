@@ -1,0 +1,50 @@
+{
+  "url": "https://www.disneyplus.com",
+  "timestamp": "2026-01-15T01:28:12.891Z",
+  "category": "media",
+  "metadata": {
+    "title": "Watch new Originals, blockbusters and series - Disney+ Germany",
+    "description": "Limited time offer available in select countries. The streaming destination of blockbuster movies, brand new originals and exclusive hit shows from Disney, Pixar, Star Wars, Marvel, Hulu, National Geographic and FX.",
+    "keywords": null,
+    "url": "https://www.disneyplus.com/en-de?CID=DSS-Social-TikTok-1849867306777666-1849868494646418-1850591539924450&ttclid=E_C_P_CuUBO2CfwVzCm7wxLi-d1b9nmeT62ongQr0TiaAWeEXKVweNdXkSOo2k-je2T4mXyIC7HM-P-Tw9obzf6NoL6UdGf2FYR7iYPUjjuEA_F53iILVtOCWr4Gdp-ts7W_hr0UGCQFd9PHTCloL-eTvYaH-jc0ABf0NAQa2E0CA30_IAPNscsTvsGD_TrxOvdSv5gjPq9fVqZa3P_LRW46xojY-iE_7hdXRQiDzvwUTuGxyetsLvbt3vW2G7yZ56f39i5FZLbaRNAUo1Ru2vLSZBjrj16SO6BPNy1YYROm043VUeCacUvNaLpBIEdjIuMA"
+  },
+  "detections": [
+    {
+      "type": "Fake Urgency",
+      "category": "urgency",
+      "detectionLayer": "text",
+      "snippet": "OFFER ENDS JANUARY 28",
+      "example": "OFFER ENDS",
+      "confidence": 0.85,
+      "severity": "high",
+      "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+      "matchCount": 3
+    }
+  ],
+  "detectionsByCategory": {
+    "urgency": [
+      {
+        "type": "Fake Urgency",
+        "category": "urgency",
+        "detectionLayer": "text",
+        "snippet": "OFFER ENDS JANUARY 28",
+        "example": "OFFER ENDS",
+        "confidence": 0.85,
+        "severity": "high",
+        "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+        "matchCount": 3
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.disneyplus.com_2026-01-15T01-28-15-385Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 13,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "urgency": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:28:16.315Z",
+  "version": "1.0"
+}

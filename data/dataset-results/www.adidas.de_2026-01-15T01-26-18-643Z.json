@@ -1,0 +1,22 @@
+{
+  "url": "https://www.adidas.de",
+  "timestamp": "2026-01-15T01:26:18.638Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "adidas",
+    "description": null,
+    "keywords": null,
+    "url": "https://www.adidas.de/"
+  },
+  "detections": [],
+  "detectionsByCategory": {},
+  "screenshot": null,
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "generatedAt": "2026-01-15T01:26:18.643Z",
+  "version": "1.0"
+}

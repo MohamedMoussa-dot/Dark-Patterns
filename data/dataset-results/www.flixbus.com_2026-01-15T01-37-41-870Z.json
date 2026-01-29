@@ -1,0 +1,60 @@
+{
+  "url": "https://www.flixbus.com",
+  "timestamp": "2026-01-15T01:37:38.902Z",
+  "category": "travel",
+  "metadata": {
+    "title": "FlixBus: Convenient and affordable bus travel in the US",
+    "description": "Discover the new way to travel by bus. Enjoy comfortable seats with spacious legroom, power outlets and free Wi-Fi while you travel the US by bus at unbeatable prices. Book your bus ticket now → FlixBus: The smart choice in traveling",
+    "keywords": null,
+    "url": "https://www.flixbus.com/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Skip to main content",
+      "example": "Hidden/tiny element: opacity 0, font-size 16px",
+      "confidence": 0.9,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 0,
+        "fontSize": 16,
+        "width": 142,
+        "height": 36
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Skip to main content",
+        "example": "Hidden/tiny element: opacity 0, font-size 16px",
+        "confidence": 0.9,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 0,
+          "fontSize": 16,
+          "width": 142,
+          "height": 36
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.flixbus.com_2026-01-15T01-37-41-106Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:37:41.870Z",
+  "version": "1.0"
+}

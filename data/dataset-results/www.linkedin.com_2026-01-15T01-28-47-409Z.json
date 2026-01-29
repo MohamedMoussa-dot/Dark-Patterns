@@ -1,0 +1,95 @@
+{
+  "url": "https://www.linkedin.com",
+  "timestamp": "2026-01-15T01:28:44.846Z",
+  "category": "social",
+  "metadata": {
+    "title": "LinkedIn: Log In or Sign Up",
+    "description": "1 billion members | Manage your professional identity. Build and engage with your professional network. Access knowledge, insights and opportunities.",
+    "keywords": null,
+    "url": "https://www.linkedin.com/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Choose a topic to learn about",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Choose a topic to learn about"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"continue with google\" is 7.35x larger than decline button \"reject\"",
+      "example": "Size ratio: 7.35x, Font ratio: 1x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "continue with google",
+        "declineButton": "reject",
+        "sizeRatio": "7.35",
+        "fontSizeRatio": "1.00",
+        "acceptArea": 16000,
+        "declineArea": 2177
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Choose a topic to learn about",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Choose a topic to learn about"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"continue with google\" is 7.35x larger than decline button \"reject\"",
+        "example": "Size ratio: 7.35x, Font ratio: 1x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "continue with google",
+          "declineButton": "reject",
+          "sizeRatio": "7.35",
+          "fontSizeRatio": "1.00",
+          "acceptArea": 16000,
+          "declineArea": 2177
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.linkedin.com_2026-01-15T01-28-46-973Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 22,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:28:47.409Z",
+  "version": "1.0"
+}

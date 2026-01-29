@@ -1,0 +1,64 @@
+{
+  "url": "https://www.easyjet.com",
+  "timestamp": "2026-01-15T01:16:27.941Z",
+  "category": "travel",
+  "metadata": {
+    "title": "easyJet | Flights & holidays ✈️ Big Orange Sale Now On!",
+    "description": "Up to 20% off flights & £400 off holidays ✔️ Book direct with easyJet for best offers ✔️ Search & compare flights & holidays ✔️ Flights across Europe & more",
+    "keywords": "cheap flights, cheap airline tickets, flight deals, last minute flights, flight tickets, cheapest flights, airline, book flights",
+    "url": "https://www.easyjet.com/en/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"accept cookies\" is 15866.31x larger than decline button \"reject all\"",
+      "example": "Size ratio: 15866.31x, Font ratio: 1x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "accept cookies",
+        "declineButton": "reject all",
+        "sizeRatio": "15866.31",
+        "fontSizeRatio": "1.00",
+        "acceptArea": 15866,
+        "declineArea": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"accept cookies\" is 15866.31x larger than decline button \"reject all\"",
+        "example": "Size ratio: 15866.31x, Font ratio: 1x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "accept cookies",
+          "declineButton": "reject all",
+          "sizeRatio": "15866.31",
+          "fontSizeRatio": "1.00",
+          "acceptArea": 15866,
+          "declineArea": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.easyjet.com_2026-01-15T01-16-30-844Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:16:31.426Z",
+  "version": "1.0"
+}

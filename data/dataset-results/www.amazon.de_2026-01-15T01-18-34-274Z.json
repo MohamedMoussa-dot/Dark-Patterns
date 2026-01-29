@@ -1,0 +1,116 @@
+{
+  "url": "https://www.amazon.de",
+  "timestamp": "2026-01-15T01:18:31.635Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Amazon.de: Low Prices in Electronics, Books, Sports Equipment & more",
+    "description": "Sign up to Amazon Prime for unlimited One-Day Delivery. Low prices at Amazon on digital cameras, MP3, sports, books, music, DVDs, video games, home & garden and much more.",
+    "keywords": "digital camera, LCD TV, books, DVD, low prices, video games, pc games, software, electronics, home, garden, video, amazon",
+    "url": "https://www.amazon.de/"
+  },
+  "detections": [
+    {
+      "type": "Fake Urgency",
+      "category": "urgency",
+      "detectionLayer": "text",
+      "snippet": "Limited time deal",
+      "example": "Limited time deal",
+      "confidence": 0.85,
+      "severity": "high",
+      "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+      "matchCount": 4
+    },
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Cookies and Advertising Choices\n\nIf you agree, we may use your personal information from any of these Amazon services to personalize the ads we show y",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Cookies and Advertising Choices\n\nIf you agree, we may use your personal information from any of these Amazon services to personalize the ads we show you on other services and on third-party sites. For"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Shop now",
+      "example": "Hidden/tiny element: opacity 0, font-size 13px",
+      "confidence": 0.9,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 0,
+        "fontSize": 13,
+        "width": 310,
+        "height": 16.890625
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "urgency": [
+      {
+        "type": "Fake Urgency",
+        "category": "urgency",
+        "detectionLayer": "text",
+        "snippet": "Limited time deal",
+        "example": "Limited time deal",
+        "confidence": 0.85,
+        "severity": "high",
+        "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+        "matchCount": 4
+      }
+    ],
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Cookies and Advertising Choices\n\nIf you agree, we may use your personal information from any of these Amazon services to personalize the ads we show y",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Cookies and Advertising Choices\n\nIf you agree, we may use your personal information from any of these Amazon services to personalize the ads we show you on other services and on third-party sites. For"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Shop now",
+        "example": "Hidden/tiny element: opacity 0, font-size 13px",
+        "confidence": 0.9,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 0,
+          "fontSize": 13,
+          "width": 310,
+          "height": 16.890625
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.amazon.de_2026-01-15T01-18-33-785Z.png",
+  "summary": {
+    "totalPatterns": 3,
+    "score": 34,
+    "riskLevel": "high",
+    "categoryCounts": {
+      "urgency": 1,
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:18:34.274Z",
+  "version": "1.0"
+}

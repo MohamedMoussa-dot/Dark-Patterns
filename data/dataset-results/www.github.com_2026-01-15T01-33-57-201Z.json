@@ -1,0 +1,95 @@
+{
+  "url": "https://www.github.com",
+  "timestamp": "2026-01-15T01:33:54.236Z",
+  "category": "services",
+  "metadata": {
+    "title": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub",
+    "description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+    "keywords": null,
+    "url": "https://github.com/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Search code, repositories, users, issues, pull requests...\n    \n      \n                  \n          \n  \n    \n      \n        Search\n      \n      \n     ",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Search code, repositories, users, issues, pull requests...\n    \n      \n                  \n          \n  \n    \n      \n        Search\n      \n      \n          \n            \n    \n\n          \n        \n     "
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"sign up\" is 2335.5x larger than decline button \"cancel\"",
+      "example": "Size ratio: 2335.5x, Font ratio: 1x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "sign up",
+        "declineButton": "cancel",
+        "sizeRatio": "2335.50",
+        "fontSizeRatio": "1.00",
+        "acceptArea": 2336,
+        "declineArea": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Search code, repositories, users, issues, pull requests...\n    \n      \n                  \n          \n  \n    \n      \n        Search\n      \n      \n     ",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Search code, repositories, users, issues, pull requests...\n    \n      \n                  \n          \n  \n    \n      \n        Search\n      \n      \n          \n            \n    \n\n          \n        \n     "
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"sign up\" is 2335.5x larger than decline button \"cancel\"",
+        "example": "Size ratio: 2335.5x, Font ratio: 1x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "sign up",
+          "declineButton": "cancel",
+          "sizeRatio": "2335.50",
+          "fontSizeRatio": "1.00",
+          "acceptArea": 2336,
+          "declineArea": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.github.com_2026-01-15T01-33-56-651Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 22,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:33:57.201Z",
+  "version": "1.0"
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://www.kik.de",
+  "timestamp": "2026-01-15T01:22:11.525Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Günstige Mode, Deko und mehr | KiK Onlineshop",
+    "description": "Trendige Mode, Haushaltswaren und mehr zu unschlagbaren Preisen im KiK Online-Shop. Große Auswahl und exklusive Rabatte. Jetzt shoppen und sparen!",
+    "keywords": null,
+    "url": "https://www.kik.de/"
+  },
+  "detections": [],
+  "detectionsByCategory": {},
+  "screenshot": null,
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "generatedAt": "2026-01-15T01:22:11.533Z",
+  "version": "1.0"
+}

@@ -1,0 +1,64 @@
+{
+  "url": "https://www.reddit.com",
+  "timestamp": "2026-01-15T01:30:05.271Z",
+  "category": "social",
+  "metadata": {
+    "title": "Reddit - The heart of the internet",
+    "description": "Reddit is where millions of people gather for conversations about the things they care about, in over 100,000 subreddit communities.",
+    "keywords": null,
+    "url": "https://www.reddit.com/?rdt=58334"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"accept all\" is 3.67x larger than decline button \"close\"",
+      "example": "Size ratio: 3.67x, Font ratio: 1.17x",
+      "confidence": 0.85,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "accept all",
+        "declineButton": "close",
+        "sizeRatio": "3.67",
+        "fontSizeRatio": "1.17",
+        "acceptArea": 3763,
+        "declineArea": 1024
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"accept all\" is 3.67x larger than decline button \"close\"",
+        "example": "Size ratio: 3.67x, Font ratio: 1.17x",
+        "confidence": 0.85,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "accept all",
+          "declineButton": "close",
+          "sizeRatio": "3.67",
+          "fontSizeRatio": "1.17",
+          "acceptArea": 3763,
+          "declineArea": 1024
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.reddit.com_2026-01-15T01-30-07-582Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 13,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:30:08.338Z",
+  "version": "1.0"
+}

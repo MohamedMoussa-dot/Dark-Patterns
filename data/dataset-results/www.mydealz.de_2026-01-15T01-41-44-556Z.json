@@ -1,0 +1,91 @@
+{
+  "url": "https://www.mydealz.de",
+  "timestamp": "2026-01-15T01:41:41.975Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "mydealz - Deine Nr.1 Schnäppchen & Deals Community",
+    "description": "mydealz ▶️ Die Shopping-Community ☑️ Täglich die besten Angebote, Deals & Gutscheine ☑️ Spare bei deinem nächsten Einkauf - auf mydealz.de.",
+    "keywords": null,
+    "url": "https://www.mydealz.de/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Wir schützen deine Privatsphäre, du unterstützt unsere Deal Creators\n\nWir verwenden Cookies und ähnliche Technologien, damit unsere Website funktionie",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Wir schützen deine Privatsphäre, du unterstützt unsere Deal Creators\n\nWir verwenden Cookies und ähnliche Technologien, damit unsere Website funktioniert, um Deine Erfahrungen zu personalisieren sowie "
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Alles in Kultur & Freizeit  Kultur & Freizeit Community-FavoritenBlu-rayFilme & SerienFreizeitpark-T",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Wir schützen deine Privatsphäre, du unterstützt unsere Deal Creators\n\nWir verwenden Cookies und ähnliche Technologien, damit unsere Website funktionie",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Wir schützen deine Privatsphäre, du unterstützt unsere Deal Creators\n\nWir verwenden Cookies und ähnliche Technologien, damit unsere Website funktioniert, um Deine Erfahrungen zu personalisieren sowie "
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Alles in Kultur & Freizeit  Kultur & Freizeit Community-FavoritenBlu-rayFilme & SerienFreizeitpark-T",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.mydealz.de_2026-01-15T01-41-44-191Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 19,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:41:44.556Z",
+  "version": "1.0"
+}

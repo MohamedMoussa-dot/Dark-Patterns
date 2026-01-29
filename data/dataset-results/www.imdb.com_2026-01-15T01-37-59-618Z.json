@@ -1,0 +1,64 @@
+{
+  "url": "https://www.imdb.com",
+  "timestamp": "2026-01-15T01:37:55.679Z",
+  "category": "media",
+  "metadata": {
+    "title": "IMDb: Ratings, Reviews, and Where to Watch the Best Movies & TV Shows",
+    "description": "IMDb is the world's most popular and authoritative source for movie, TV and celebrity content. Find ratings and reviews for the newest movie and TV shows. Get personalized recommendations, and learn where to watch across hundreds of streaming providers.",
+    "keywords": null,
+    "url": "https://www.imdb.com/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"accept\" is 3.19x larger than decline button \"close\"",
+      "example": "Size ratio: 3.19x, Font ratio: 0.88x",
+      "confidence": 0.85,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "accept",
+        "declineButton": "close",
+        "sizeRatio": "3.19",
+        "fontSizeRatio": "0.88",
+        "acceptArea": 4608,
+        "declineArea": 1444
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"accept\" is 3.19x larger than decline button \"close\"",
+        "example": "Size ratio: 3.19x, Font ratio: 0.88x",
+        "confidence": 0.85,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "accept",
+          "declineButton": "close",
+          "sizeRatio": "3.19",
+          "fontSizeRatio": "0.88",
+          "acceptArea": 4608,
+          "declineArea": 1444
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.imdb.com_2026-01-15T01-37-58-593Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 13,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:37:59.618Z",
+  "version": "1.0"
+}

@@ -1,0 +1,64 @@
+{
+  "url": "https://www.trivago.com",
+  "timestamp": "2026-01-15T01:14:41.006Z",
+  "category": "travel",
+  "metadata": {
+    "title": "trivago - Compare hotel prices worldwide",
+    "description": "Compare hotel prices from hundreds of travel sites and get great deals. Save time and money on finding your ideal accommodation with millions of reviews and photos on trivago.de",
+    "keywords": null,
+    "url": "https://www.trivago.com/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"subscribe\" is 8.36x larger than decline button \"close\"",
+      "example": "Size ratio: 8.36x, Font ratio: 1x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "subscribe",
+        "declineButton": "close",
+        "sizeRatio": "8.36",
+        "fontSizeRatio": "1.00",
+        "acceptArea": 6021,
+        "declineArea": 720
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"subscribe\" is 8.36x larger than decline button \"close\"",
+        "example": "Size ratio: 8.36x, Font ratio: 1x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "subscribe",
+          "declineButton": "close",
+          "sizeRatio": "8.36",
+          "fontSizeRatio": "1.00",
+          "acceptArea": 6021,
+          "declineArea": 720
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.trivago.com_2026-01-15T01-14-43-558Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:14:44.054Z",
+  "version": "1.0"
+}

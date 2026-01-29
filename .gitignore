@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+
+# Database
+*.db
+*.db-journal
+
+# Results and logs
+data/results/*.json
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Screenshots
+screenshots/
+*.png
+*.jpg
+*.jpeg
+!thesis/figures/*.png
+!thesis/figures/*.jpg
+
+# Thesis drafts (keep final versions)
+thesis/*.docx
+thesis/*.pdf
+thesis/~$*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Puppeteer
+.local-chromium/
+
+# External datasets (large files, can be re-downloaded)
+external-datasets/dark-patterns/
+external-datasets/ec-darkpattern/
+external-datasets/darkdialogs/
+external-datasets/cookiescanner/
+external-datasets/cookiescanner-repo/
+# Keep the extraction scripts
+!external-datasets/*.py
+!external-datasets/README.md
+

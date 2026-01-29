@@ -1,0 +1,91 @@
+{
+  "url": "https://www.decathlon.de",
+  "timestamp": "2026-01-15T01:22:26.726Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Decathlon | Sportschuhe, Sportausrüstung und Sportgeräte",
+    "description": "Kaufe 70+ Sportarten in der Filiale und online, kostenloser Versand bei ausgewählten In-App-Käufen. Kostenlose Abholung im Geschäft. 2 Jahre…",
+    "keywords": null,
+    "url": "https://www.decathlon.de/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Bleib immer auf dem Laufenden.Erfahre als Erste:r von Deals, Produktneuheiten und exklusiven Gewinnspielen. Als Dankeschön für deine Anmeldung erhälts",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Bleib immer auf dem Laufenden.Erfahre als Erste:r von Deals, Produktneuheiten und exklusiven Gewinnspielen. Als Dankeschön für deine Anmeldung erhältst du 10% Rabatt auf deine erste Bestellung.Jetzt a"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "#didomi-host .didomi-popup-container .didomi-popup-notice-text {\n  text-align: left;\n}\n\n#didomi-host",
+      "example": "Hidden/tiny element: opacity 1, font-size 14px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 14,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Bleib immer auf dem Laufenden.Erfahre als Erste:r von Deals, Produktneuheiten und exklusiven Gewinnspielen. Als Dankeschön für deine Anmeldung erhälts",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Bleib immer auf dem Laufenden.Erfahre als Erste:r von Deals, Produktneuheiten und exklusiven Gewinnspielen. Als Dankeschön für deine Anmeldung erhältst du 10% Rabatt auf deine erste Bestellung.Jetzt a"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "#didomi-host .didomi-popup-container .didomi-popup-notice-text {\n  text-align: left;\n}\n\n#didomi-host",
+        "example": "Hidden/tiny element: opacity 1, font-size 14px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 14,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.decathlon.de_2026-01-15T01-22-29-349Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 19,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:22:29.907Z",
+  "version": "1.0"
+}

@@ -1,0 +1,91 @@
+{
+  "url": "https://www.apple.com",
+  "timestamp": "2026-01-15T01:34:25.804Z",
+  "category": "services",
+  "metadata": {
+    "title": "Apple",
+    "description": "Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support.",
+    "keywords": null,
+    "url": "https://www.apple.com/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Scan code with iPhone or iPad.\n\t\t\t\t\t\t\t\t\t\t\tUse the Camera app to activate your free trial.1",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Scan code with iPhone or iPad.\n\t\t\t\t\t\t\t\t\t\t\tUse the Camera app to activate your free trial.1"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Stream now\n\nThrillerNew season.",
+      "example": "Hidden/tiny element: opacity 0.36, font-size 17px",
+      "confidence": 0.85,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 0.36,
+        "fontSize": 17,
+        "width": 1250,
+        "height": 102
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Scan code with iPhone or iPad.\n\t\t\t\t\t\t\t\t\t\t\tUse the Camera app to activate your free trial.1",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Scan code with iPhone or iPad.\n\t\t\t\t\t\t\t\t\t\t\tUse the Camera app to activate your free trial.1"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Stream now\n\nThrillerNew season.",
+        "example": "Hidden/tiny element: opacity 0.36, font-size 17px",
+        "confidence": 0.85,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 0.36,
+          "fontSize": 17,
+          "width": 1250,
+          "height": 102
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.apple.com_2026-01-15T01-34-28-124Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 21,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:34:28.479Z",
+  "version": "1.0"
+}

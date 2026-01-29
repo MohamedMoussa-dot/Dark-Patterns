@@ -1,0 +1,64 @@
+{
+  "url": "https://www.kayak.com",
+  "timestamp": "2026-01-15T01:15:00.005Z",
+  "category": "travel",
+  "metadata": {
+    "title": "Search Flights, Hotels & Car Hire | KAYAK",
+    "description": "KAYAK searches hundreds of other travel sites at once to find the information you need to make the right decisions on flights, hotels & car hires.",
+    "keywords": null,
+    "url": "https://www.kayak.de/?ispredir=true"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"accept all\" is 25280x larger than decline button \"close\"",
+      "example": "Size ratio: 25280x, Font ratio: 1x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "accept all",
+        "declineButton": "close",
+        "sizeRatio": "25280.00",
+        "fontSizeRatio": "1.00",
+        "acceptArea": 25280,
+        "declineArea": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"accept all\" is 25280x larger than decline button \"close\"",
+        "example": "Size ratio: 25280x, Font ratio: 1x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "accept all",
+          "declineButton": "close",
+          "sizeRatio": "25280.00",
+          "fontSizeRatio": "1.00",
+          "acceptArea": 25280,
+          "declineArea": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.kayak.com_2026-01-15T01-15-03-212Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:15:04.572Z",
+  "version": "1.0"
+}

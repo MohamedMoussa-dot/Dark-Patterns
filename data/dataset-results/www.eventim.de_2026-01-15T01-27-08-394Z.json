@@ -1,0 +1,87 @@
+{
+  "url": "https://www.eventim.de",
+  "timestamp": "2026-01-15T01:27:05.057Z",
+  "category": "tickets",
+  "metadata": {
+    "title": "Eventim - Tickets für über 200.000 Events & Konzerte",
+    "description": "Egal ob Konzert, Musical, Comedy-Show oder Sport-Event - wähle aus über 200.000 Events und sichere dir jetzt dein Ticket!",
+    "keywords": null,
+    "url": "https://www.eventim.de/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Wir passen dein Erlebnis individuell an\nWir nutzen Cookies und ähnliche Technologien, mit denen eine Speicherung und Zugriff auf Informationen in dein",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Wir passen dein Erlebnis individuell an\nWir nutzen Cookies und ähnliche Technologien, mit denen eine Speicherung und Zugriff auf Informationen in deinem Endgerät erfolgt, um einen sicheren Betrieb uns"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "1 accept button(s) but no decline option",
+      "example": "Missing decline option",
+      "confidence": 0.75,
+      "severity": "high",
+      "description": "Page presents accept/agree options but no clear decline or reject option, misleading users about their choices",
+      "details": {
+        "acceptButtonCount": 1,
+        "declineButtonCount": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Wir passen dein Erlebnis individuell an\nWir nutzen Cookies und ähnliche Technologien, mit denen eine Speicherung und Zugriff auf Informationen in dein",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Wir passen dein Erlebnis individuell an\nWir nutzen Cookies und ähnliche Technologien, mit denen eine Speicherung und Zugriff auf Informationen in deinem Endgerät erfolgt, um einen sicheren Betrieb uns"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "1 accept button(s) but no decline option",
+        "example": "Missing decline option",
+        "confidence": 0.75,
+        "severity": "high",
+        "description": "Page presents accept/agree options but no clear decline or reject option, misleading users about their choices",
+        "details": {
+          "acceptButtonCount": 1,
+          "declineButtonCount": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.eventim.de_2026-01-15T01-27-07-722Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 19,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:27:08.394Z",
+  "version": "1.0"
+}

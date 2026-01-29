@@ -1,0 +1,129 @@
+{
+  "url": "https://www.britishairways.com",
+  "timestamp": "2026-01-15T01:18:15.108Z",
+  "category": "travel",
+  "metadata": {
+    "title": "British Airways | Book Flights, Holidays, City Breaks & Check In Online",
+    "description": "Sparen Sie bei weltweiten Flügen und Urlauben, wenn Sie direkt bei ba.com buchen. Lesen Sie unseren Reiseführer, sehen Sie sich die tollen Angebote an, verwalten Sie Ihre Buchung und checken Sie online ein.",
+    "keywords": null,
+    "url": "https://www.britishairways.com/travel/home/public/de_de/"
+  },
+  "detections": [
+    {
+      "type": "Preselection",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Marketing",
+      "example": "Checkbox \"Marketing\" is pre-checked",
+      "confidence": 0.85,
+      "severity": "medium",
+      "description": "Checkbox for optional service/subscription is pre-checked, potentially tricking users into unwanted sign-ups",
+      "details": {
+        "elementType": "checkbox",
+        "name": "MarketingSlide",
+        "id": "MarketingSlide",
+        "label": "Marketing",
+        "checked": true,
+        "defaultChecked": false,
+        "checkedSource": "checked"
+      }
+    },
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Willkommen bei British Airways",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Willkommen bei British Airways"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "html body header#header div.cookie-banner,#cookieToast,.fancybox-overlay,[data-testid=\"backup-gdpr-b",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Preselection",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Marketing",
+        "example": "Checkbox \"Marketing\" is pre-checked",
+        "confidence": 0.85,
+        "severity": "medium",
+        "description": "Checkbox for optional service/subscription is pre-checked, potentially tricking users into unwanted sign-ups",
+        "details": {
+          "elementType": "checkbox",
+          "name": "MarketingSlide",
+          "id": "MarketingSlide",
+          "label": "Marketing",
+          "checked": true,
+          "defaultChecked": false,
+          "checkedSource": "checked"
+        }
+      },
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Willkommen bei British Airways",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Willkommen bei British Airways"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "html body header#header div.cookie-banner,#cookieToast,.fancybox-overlay,[data-testid=\"backup-gdpr-b",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.britishairways.com_2026-01-15T01-18-18-616Z.png",
+  "summary": {
+    "totalPatterns": 3,
+    "score": 27,
+    "riskLevel": "high",
+    "categoryCounts": {
+      "obstruction": 2,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:18:19.228Z",
+  "version": "1.0"
+}

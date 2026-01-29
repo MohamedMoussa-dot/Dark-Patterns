@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Dark Pattern Detector</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">
+          <span class="logo-icon">🔍</span>
+          <span>DarkPattern</span>
+        </h1>
+      </div>
+      <nav class="sidebar-menu">
+        <div class="menu-section-title">Main</div>
+        <a href="/" class="menu-item active">
+          <span class="menu-icon">📊</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="/about" class="menu-item">
+          <span class="menu-icon">ℹ️</span>
+          <span>About</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Overlay for mobile -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Mobile Toggle -->
+      <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+
+      <!-- Top Navbar -->
+      <nav class="navbar">
+        <div class="container">
+          <h2 class="page-title">Dashboard</h2>
+          <ul class="nav-links">
+            <li><a href="/" class="active">🏠 Home</a></li>
+          </ul>
+        </div>
+      </nav>
+
+  <div class="container">
+    <!-- Analyzer Section -->
+    <section class="analyzer-section">
+      <div class="analyzer-tabs">
+        <button class="tab-button active" data-tab="single">Single URL</button>
+        <button class="tab-button" data-tab="bulk">Bulk Analysis</button>
+      </div>
+
+      <!-- Single URL Analysis -->
+      <div class="analyzer-card tab-content active" id="singleTab">
+        <form id="analyzeForm">
+          <div class="form-group">
+            <input 
+              type="url" 
+              id="urlInput" 
+              placeholder="https://example.com" 
+              required
+              class="url-input"
+            >
+            <button type="submit" class="btn btn-primary" id="analyzeBtn">
+              🔍 Analyze
+            </button>
+          </div>
+        </form>
+        <div id="loading" class="loading" style="display: none;">
+          <div class="spinner"></div>
+          <p>Analyzing website... This may take up to 30 seconds.</p>
+        </div>
+        <div id="result" class="result" style="display: none;"></div>
+      </div>
+
+      <!-- Bulk URL Analysis -->
+      <div class="analyzer-card tab-content" id="bulkTab">
+        <form id="bulkAnalyzeForm">
+          <div class="bulk-form-group">
+            <textarea 
+              id="bulkUrlInput" 
+              placeholder="Enter multiple URLs (one per line):
+https://example1.com
+https://example2.com
+https://example3.com"
+              rows="8"
+              class="bulk-url-input"
+              required
+            ></textarea>
+            <div class="bulk-actions">
+              <button type="submit" class="btn btn-primary" id="bulkAnalyzeBtn">
+                🚀 Analyze All
+              </button>
+              <span class="url-count" id="urlCount">0 URLs</span>
+            </div>
+          </div>
+        </form>
+        <div id="bulkLoading" class="bulk-loading" style="display: none;">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <p id="bulkStatus">Analyzing websites... <span id="bulkProgress">0/0</span></p>
+        </div>
+        <div id="bulkResults" class="bulk-results" style="display: none;"></div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+      <h2>Statistics</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">🌐</div>
+          <div class="stat-value"><%= siteCount %></div>
+          <div class="stat-label">Websites Analyzed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">⚠️</div>
+          <div class="stat-value"><%= detectionCount %></div>
+          <div class="stat-label">Patterns Detected</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📊</div>
+          <div class="stat-value"><%= patternStats.length %></div>
+          <div class="stat-label">Pattern Types</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pattern Statistics & Analytics -->
+    <% if (patternStats.length > 0) { %>
+    <section class="pattern-stats-section">
+      <h2>📊 Pattern Analytics</h2>
+      <div class="charts-grid">
+        <div class="chart-card">
+          <h3>Most Common Dark Patterns</h3>
+          <div class="chart-wrapper" style="height: 300px;">
+            <canvas id="patternChart"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3>Risk Distribution</h3>
+          <div class="chart-wrapper" style="height: 300px;">
+            <canvas id="riskPieChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+    <% } %>
+
+    <!-- Recent Reports -->
+    <section class="reports-section">
+      <div class="section-header">
+        <h2>Recent Reports</h2>
+        <% if (recentReports.length > 0) { %>
+        <div class="export-buttons">
+          <a href="/api/export/csv" class="btn btn-outline btn-small" download>
+            📊 Export CSV
+          </a>
+          <a href="/api/export/json" class="btn btn-outline btn-small" download>
+            📄 Export JSON
+          </a>
+        </div>
+        <% } %>
+      </div>
+      
+      <% if (recentReports.length > 0) { %>
+      <div class="filters-bar">
+        <input 
+          type="text" 
+          id="searchInput" 
+          class="search-input" 
+          placeholder="🔍 Search by URL..."
+        >
+        <select id="riskFilter" class="filter-select">
+          <option value="">All Risk Levels</option>
+          <option value="critical">Critical</option>
+          <option value="high">High</option>
+          <option value="medium">Medium</option>
+          <option value="low">Low</option>
+          <option value="safe">Safe</option>
+        </select>
+        <select id="dateFilter" class="filter-select">
+          <option value="">All Time</option>
+          <option value="7">Last 7 Days</option>
+          <option value="30">Last 30 Days</option>
+          <option value="90">Last 90 Days</option>
+        </select>
+        <select id="sortSelect" class="filter-select">
+          <option value="date-new">Newest First</option>
+          <option value="date-old">Oldest First</option>
+          <option value="score-high">Highest Score</option>
+          <option value="score-low">Lowest Score</option>
+          <option value="risk">By Risk Level</option>
+        </select>
+        <button id="clearFilters" class="btn btn-outline btn-small">Clear</button>
+      </div>
+      <% } %>
+      
+      <% if (recentReports.length === 0) { %>
+        <div class="empty-state">
+          <p>No reports yet. Analyze your first website above!</p>
+        </div>
+      <% } else { %>
+        <div class="reports-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Website</th>
+                <th>Risk Level</th>
+                <th>Score</th>
+                <th>Patterns Found</th>
+                <th>Date</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <% recentReports.forEach(function(report) { %>
+                <tr>
+                  <td class="url-cell"><%= report.url %></td>
+                  <td>
+                    <span class="risk-badge risk-<%= report.risk_level %>">
+                      <%= report.risk_level %>
+                    </span>
+                  </td>
+                  <td><strong><%= report.score %></strong>/100</td>
+                  <td><%= report.total_patterns %></td>
+                  <td><%= new Date(report.date).toLocaleDateString() %></td>
+                  <td>
+                    <a href="/report/<%= report.site_id %>" class="btn btn-small">View</a>
+                  </td>
+                </tr>
+              <% }); %>
+            </tbody>
+          </table>
+        </div>
+      <% } %>
+    </section>
+  </div>
+
+      <!-- Footer -->
+      <footer>
+        <div class="container">
+          <p>&copy; 2025 Dark Pattern Detector | For Educational and Research Purposes</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/filters.js"></script>
+  <script id="chart-data" type="application/json">
+    {
+      "patternStats": <%- JSON.stringify(patternStats || []) %>,
+      "recentReports": <%- JSON.stringify(recentReports || []) %>
+    }
+  </script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof Chart !== 'undefined') {
+        const chartDataEl = document.getElementById('chart-data');
+        if (chartDataEl) {
+          const data = JSON.parse(chartDataEl.textContent);
+          const patternStats = data.patternStats;
+          const recentReports = data.recentReports;
+          
+          if (patternStats.length > 0) {
+            initPatternChart(patternStats.slice(0, 10));
+          }
+          
+          if (recentReports.length > 0) {
+            initRiskPieChart(recentReports);
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
+

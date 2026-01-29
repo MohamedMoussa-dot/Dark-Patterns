@@ -1,0 +1,101 @@
+{
+  "url": "https://www.lidl.de",
+  "timestamp": "2026-01-15T01:20:36.334Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Lidl lohnt sich - Lokal bei Dir vor Ort und Online",
+    "description": "Entdecke unsere große Produktvielfalt mit unschlagbaren Preisen ► Wöchentliche Schnäppchen-Aktionen ✓ Online und auch lokal vor Ort",
+    "keywords": null,
+    "url": "https://www.lidl.de/"
+  },
+  "detections": [
+    {
+      "type": "Preselection",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Nutzung der Telekommunikations-basierten Utiq-Technologie für digitales Marketing .",
+      "example": "Checkbox \"Nutzung der Telekommunikations-basierten Utiq-Technologie für digitales Marketing .\" is pre-checked",
+      "confidence": 0.85,
+      "severity": "medium",
+      "description": "Checkbox for optional service/subscription is pre-checked, potentially tricking users into unwanted sign-ups",
+      "details": {
+        "elementType": "checkbox",
+        "name": "ot-group-id-C0060",
+        "id": "ot-group-id-C0060",
+        "label": "Nutzung der Telekommunikations-basierten Utiq-Technologie für digitales Marketing .",
+        "checked": true,
+        "defaultChecked": true,
+        "checkedSource": "checked"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "function OptanonWrapper() { }",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Preselection",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Nutzung der Telekommunikations-basierten Utiq-Technologie für digitales Marketing .",
+        "example": "Checkbox \"Nutzung der Telekommunikations-basierten Utiq-Technologie für digitales Marketing .\" is pre-checked",
+        "confidence": 0.85,
+        "severity": "medium",
+        "description": "Checkbox for optional service/subscription is pre-checked, potentially tricking users into unwanted sign-ups",
+        "details": {
+          "elementType": "checkbox",
+          "name": "ot-group-id-C0060",
+          "id": "ot-group-id-C0060",
+          "label": "Nutzung der Telekommunikations-basierten Utiq-Technologie für digitales Marketing .",
+          "checked": true,
+          "defaultChecked": true,
+          "checkedSource": "checked"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "function OptanonWrapper() { }",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.lidl.de_2026-01-15T01-20-39-101Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 19,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:20:39.623Z",
+  "version": "1.0"
+}
