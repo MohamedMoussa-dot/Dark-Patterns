@@ -23,11 +23,10 @@ async function initDatabase() {
     db = new SQL.Database();
   }
 
-  // Create tables
-  db.run(`
+db.run(`
     CREATE TABLE IF NOT EXISTS websites (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
-      url TEXT UNIQUE NOT NULL,
+      url TEXT NOT NULL,
       status TEXT DEFAULT 'pending',
       lastAnalyzed DATETIME,
       screenshot_path TEXT,
@@ -146,22 +145,47 @@ function run(sql, params = []) {
   return { changes: db.getRowsModified() };
 }
 
+// Helper function to run an INSERT and return the last insert ID
+function runInsert(sql, params = []) {
+  const stmt = db.prepare(sql);
+  stmt.bind(params);
+  stmt.step();
+  stmt.free();
+  
+  // Get the last insert rowid immediately after the insert
+  const idStmt = db.prepare('SELECT last_insert_rowid() as id');
+  idStmt.step();
+  const result = idStmt.getAsObject();
+  idStmt.free();
+  
+  saveDatabase();
+  return result ? result.id : null;
+}
+
 // Database operations
 export const dbOperations = {
   // Websites
   insertWebsite: {
     run: (url, status, lastAnalyzed, screenshotPath = null, duration = null) => {
       try {
-        run('INSERT OR IGNORE INTO websites (url, status, lastAnalyzed, screenshot_path, analysis_duration) VALUES (?, ?, ?, ?, ?)', 
+        // Always insert a new website entry (no OR IGNORE) to allow multiple entries per URL
+        // Returns the last insert ID directly
+        const lastId = runInsert('INSERT INTO websites (url, status, lastAnalyzed, screenshot_path, analysis_duration) VALUES (?, ?, ?, ?, ?)', 
           [url, status, lastAnalyzed, screenshotPath, duration]);
+        return lastId;
       } catch (e) {
         console.error('Insert error:', e);
+        throw e;
       }
     }
   },
   
   getWebsiteByUrl: {
     get: (url) => getOne('SELECT * FROM websites WHERE url = ?', [url])
+  },
+  
+  getWebsiteById: {
+    get: (id) => getOne('SELECT * FROM websites WHERE id = ?', [id])
   },
   
   getAllWebsites: {

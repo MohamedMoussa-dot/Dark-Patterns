@@ -11,21 +11,19 @@ export function saveToDatabase(analysisResult) {
   try {
     const { url, detections, summary, screenshot } = analysisResult;
 
-    // Insert or get website
-    // First try to get existing website
-    let website = dbOperations.getWebsiteByUrl.get(url);
+    // Always create a new website entry for each analysis
+    // This ensures each analysis gets a unique site_id, even for the same URL
+    const lastInsertId = dbOperations.insertWebsite.run(url, 'analyzed', new Date().toISOString(), screenshot || null, null);
     
-    if (!website) {
-      // Website doesn't exist, insert it
-      dbOperations.insertWebsite.run(url, 'analyzed', new Date().toISOString(), screenshot || null, null);
-      website = dbOperations.getWebsiteByUrl.get(url);
-    } else {
-      // Website exists, update it
-      dbOperations.updateWebsiteStatus.run('analyzed', new Date().toISOString(), website.id, screenshot || null, null);
+    if (!lastInsertId) {
+      throw new Error(`Failed to insert website record for ${url}`);
     }
-
+    
+    // Get the full website record using the ID
+    const website = dbOperations.getWebsiteById.get(lastInsertId);
+    
     if (!website || !website.id) {
-      throw new Error(`Failed to get or create website record for ${url}`);
+      throw new Error(`Failed to retrieve website record for ${url}`);
     }
 
     // Insert detections
