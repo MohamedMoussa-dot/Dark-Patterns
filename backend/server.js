@@ -45,9 +45,13 @@ app.get('/', (req, res) => {
 // Report detail page
 app.get('/report/:id', (req, res) => {
   try {
-    const { id } = req.params;
+    const id = parseInt(req.params.id, 10);
+    if (isNaN(id) || id <= 0) {
+      return res.status(400).send('Invalid site ID');
+    }
+    
     const websites = dbOperations.getAllWebsites.all();
-    const website = websites.find(w => w.id == id);
+    const website = websites.find(w => w.id === id);
     const detections = dbOperations.getDetectionsBySiteId.all(id);
     const report = dbOperations.getReportBySiteId.get(id);
 

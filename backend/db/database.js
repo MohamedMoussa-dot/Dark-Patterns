@@ -117,14 +117,16 @@ function saveDatabase() {
 // Helper function to run a query and return results
 function runQuery(sql, params = []) {
   const stmt = db.prepare(sql);
-  stmt.bind(params);
-  const results = [];
-  while (stmt.step()) {
-    results.push(stmt.getAsObject());
+  try {
+    stmt.bind(params);
+    const results = [];
+    while (stmt.step()) {
+      results.push(stmt.getAsObject());
+    }
+    return results;
+  } finally {
+    stmt.free();
   }
-  stmt.free();
-  saveDatabase();
-  return results;
 }
 
 // Helper function to get a single row
@@ -148,18 +150,23 @@ function run(sql, params = []) {
 // Helper function to run an INSERT and return the last insert ID
 function runInsert(sql, params = []) {
   const stmt = db.prepare(sql);
-  stmt.bind(params);
-  stmt.step();
-  stmt.free();
+  try {
+    stmt.bind(params);
+    stmt.step();
+  } finally {
+    stmt.free();
+  }
   
   // Get the last insert rowid immediately after the insert
   const idStmt = db.prepare('SELECT last_insert_rowid() as id');
-  idStmt.step();
-  const result = idStmt.getAsObject();
-  idStmt.free();
-  
-  saveDatabase();
-  return result ? result.id : null;
+  try {
+    idStmt.step();
+    const result = idStmt.getAsObject();
+    saveDatabase();
+    return result ? result.id : null;
+  } finally {
+    idStmt.free();
+  }
 }
 
 // Database operations
@@ -168,8 +175,7 @@ export const dbOperations = {
   insertWebsite: {
     run: (url, status, lastAnalyzed, screenshotPath = null, duration = null) => {
       try {
-        // Always insert a new website entry (no OR IGNORE) to allow multiple entries per URL
-        // Returns the last insert ID directly
+        
         const lastId = runInsert('INSERT INTO websites (url, status, lastAnalyzed, screenshot_path, analysis_duration) VALUES (?, ?, ?, ?, ?)', 
           [url, status, lastAnalyzed, screenshotPath, duration]);
         return lastId;

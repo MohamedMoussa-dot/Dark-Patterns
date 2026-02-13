@@ -3,6 +3,23 @@ import { writeFileSync } from 'fs';
 import { join } from 'path';
 
 /**
+ * Escape HTML entities to prevent XSS attacks
+ * @param {string} text - Text to escape
+ * @returns {string} Escaped text
+ */
+function escapeHtml(text) {
+  if (typeof text !== 'string') return String(text);
+  const map = {
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#039;'
+  };
+  return text.replace(/[&<>"']/g, m => map[m]);
+}
+
+/**
  * Save analysis results to database
  * @param {object} analysisResult - Result from analyzeWebsite
  * @returns {object} Database IDs
@@ -117,7 +134,7 @@ export function generateHTMLReport(analysisResult) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dark Pattern Analysis Report - ${url}</title>
+  <title>Dark Pattern Analysis Report - ${escapeHtml(url)}</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -225,24 +242,24 @@ export function generateHTMLReport(analysisResult) {
 <body>
   <div class="header">
     <h1>Dark Pattern Analysis Report</h1>
-    <div class="url">${url}</div>
+    <div class="url">${escapeHtml(url)}</div>
     <div style="margin-top: 10px; color: #6b7280;">
-      Generated: ${new Date(timestamp).toLocaleString()}
+      Generated: ${escapeHtml(new Date(timestamp).toLocaleString())}
     </div>
   </div>
 
   <div class="summary">
     <div class="card">
       <h3>Risk Level</h3>
-      <div class="risk-badge">${summary.riskLevel}</div>
+      <div class="risk-badge">${escapeHtml(summary.riskLevel)}</div>
     </div>
     <div class="card">
       <h3>Score</h3>
-      <div class="value">${summary.score}/100</div>
+      <div class="value">${escapeHtml(String(summary.score))}/100</div>
     </div>
     <div class="card">
       <h3>Patterns Found</h3>
-      <div class="value">${summary.totalPatterns}</div>
+      <div class="value">${escapeHtml(String(summary.totalPatterns))}</div>
     </div>
   </div>
 
@@ -255,14 +272,14 @@ export function generateHTMLReport(analysisResult) {
   } else {
     detections.forEach(detection => {
       html += `
-    <div class="detection ${detection.severity}">
-      <h4>${detection.type}</h4>
-      <span class="category">${detection.category}</span>
-      <span class="severity ${detection.severity}">${detection.severity} severity</span>
-      <p>${detection.description}</p>
+    <div class="detection ${escapeHtml(detection.severity || '')}">
+      <h4>${escapeHtml(detection.type || '')}</h4>
+      <span class="category">${escapeHtml(detection.category || '')}</span>
+      <span class="severity ${escapeHtml(detection.severity || '')}">${escapeHtml(detection.severity || '')} severity</span>
+      <p>${escapeHtml(detection.description || '')}</p>
       <div class="snippet">
         <strong>Example:</strong><br>
-        "${detection.snippet}"
+        "${escapeHtml(detection.snippet || '')}"
       </div>
     </div>
 `;
@@ -290,8 +307,10 @@ export function generateHTMLReport(analysisResult) {
 export function getStatistics() {
   try {
     const patternStats = dbOperations.getPatternStats.all();
-    const siteCount = dbOperations.getSiteCount.get().count;
-    const detectionCount = dbOperations.getDetectionCount.get().count;
+    const siteCountResult = dbOperations.getSiteCount.get();
+    const detectionCountResult = dbOperations.getDetectionCount.get();
+    const siteCount = siteCountResult?.count || 0;
+    const detectionCount = detectionCountResult?.count || 0;
     const allReports = dbOperations.getAllReports.all();
 
     // Calculate risk distribution

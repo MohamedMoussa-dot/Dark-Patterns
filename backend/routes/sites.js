@@ -215,7 +215,15 @@ router.get('/sites', (req, res) => {
  */
 router.get('/sites/:id', (req, res) => {
   try {
-    const { id } = req.params;
+    const id = parseInt(req.params.id, 10);
+    if (isNaN(id) || id <= 0) {
+      return res.status(400).json({ 
+        success: false,
+        error: 'Invalid site ID',
+        message: 'Site ID must be a positive integer'
+      });
+    }
+    
     const detections = dbOperations.getDetectionsBySiteId.all(id);
     const report = dbOperations.getReportBySiteId.get(id);
 
@@ -264,8 +272,16 @@ router.get('/statistics', (req, res) => {
  */
 router.get('/report/:id/html', (req, res) => {
   try {
-    const { id } = req.params;
-    const website = dbOperations.getAllWebsites.all().find(w => w.id == id);
+    const id = parseInt(req.params.id, 10);
+    if (isNaN(id) || id <= 0) {
+      return res.status(400).json({ 
+        success: false,
+        error: 'Invalid site ID',
+        message: 'Site ID must be a positive integer'
+      });
+    }
+    
+    const website = dbOperations.getAllWebsites.all().find(w => w.id === id);
     const detections = dbOperations.getDetectionsBySiteId.all(id);
     const report = dbOperations.getReportBySiteId.get(id);
 
@@ -307,8 +323,16 @@ router.get('/report/:id/html', (req, res) => {
  */
 router.get('/report/:id/pdf', async (req, res) => {
   try {
-    const { id } = req.params;
-    const website = dbOperations.getAllWebsites.all().find(w => w.id == id);
+    const id = parseInt(req.params.id, 10);
+    if (isNaN(id) || id <= 0) {
+      return res.status(400).json({ 
+        success: false,
+        error: 'Invalid site ID',
+        message: 'Site ID must be a positive integer'
+      });
+    }
+    
+    const website = dbOperations.getAllWebsites.all().find(w => w.id === id);
     const detections = dbOperations.getDetectionsBySiteId.all(id);
     const report = dbOperations.getReportBySiteId.get(id);
 
