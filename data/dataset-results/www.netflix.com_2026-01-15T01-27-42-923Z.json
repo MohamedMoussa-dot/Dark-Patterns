@@ -1,0 +1,60 @@
+{
+  "url": "https://www.netflix.com",
+  "timestamp": "2026-01-15T01:27:38.726Z",
+  "category": "media",
+  "metadata": {
+    "title": "Netflix Germany - Watch TV Shows Online, Watch Movies Online",
+    "description": "Watch Netflix movies & TV shows online or stream right to your smart TV, game console, PC, Mac, mobile, tablet and more.",
+    "keywords": "watch movies, movies online, watch TV, TV online, TV shows online, watch TV shows, stream movies, stream tv, instant streaming, watch online, movies, watch movies Germany, watch TV online, no download, full length movies",
+    "url": "https://www.netflix.com/de-en/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "function OptanonWrapper() {};",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "function OptanonWrapper() {};",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.netflix.com_2026-01-15T01-27-41-607Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:27:42.923Z",
+  "version": "1.0"
+}

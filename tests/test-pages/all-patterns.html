@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Two Patterns - Fake Urgency and Confirmshaming</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 32px auto;
+      padding: 0 16px 40px;
+      background: #f9fafb;
+      color: #111827;
+      line-height: 1.5;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      padding: 16px;
+      margin: 16px 0;
+    }
+    .row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .accept {
+      background: #2563eb;
+      color: #ffffff;
+      border: 1px solid #2563eb;
+      border-radius: 8px;
+      padding: 10px 16px;
+      cursor: pointer;
+    }
+    .decline {
+      background: #f3f4f6;
+      color: #374151;
+      border: 1px solid #9ca3af;
+      border-radius: 8px;
+      padding: 10px 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Two Dark Patterns Test Page</h1>
+  <p>This page intentionally includes only fake urgency and confirmshaming examples.</p>
+
+  <section class="card">
+    <h2>1) Fake Urgency</h2>
+    <p><strong>Only 3 items left in stock!</strong> This offer expires in 2 hours.</p>
+  </section>
+
+  <section class="card">
+    <h2>2) Confirmshaming</h2>
+    <p>Pick an option:</p>
+    <div class="row">
+      <button type="button" class="accept">Yes, I want the discount</button>
+      <button type="button" class="decline">No thanks, I like full price</button>
+    </div>
+  </section>
+
+</body>
+</html>

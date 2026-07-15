@@ -1,0 +1,60 @@
+{
+  "url": "https://www.rossmann.de",
+  "timestamp": "2026-01-15T01:21:23.682Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "ROSSMANN - Mein Drogeriemarkt, Meine Online-Drogerie",
+    "description": "Im ROSSMANN Drogeriemarkt finden Sie günstige Preise & eine riesige Auswahl: Das große Sortiment rund um Haushaltswaren, Drogerieartikel, Make-Up und mehr! ✓ Attraktive Angebote ✓ ROSSMANN-App ✓ Babywelt",
+    "keywords": null,
+    "url": "https://www.rossmann.de/de/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Bali Curls - Nourishing Shampoo",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 1,
+        "height": 1
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Bali Curls - Nourishing Shampoo",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 1,
+          "height": 1
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.rossmann.de_2026-01-15T01-21-25-617Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:21:26.255Z",
+  "version": "1.0"
+}

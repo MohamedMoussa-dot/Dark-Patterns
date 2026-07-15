@@ -1,0 +1,129 @@
+{
+  "url": "https://www.aldi-sued.de",
+  "timestamp": "2026-01-15T01:20:52.899Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "ALDI SÜD – Gutes für alle | Lebensmittel günstig kaufen",
+    "description": "ALDI SÜD online - Entdecke unser großes Sortiment ✔ Hohe Qualität ✔ Aktionen & Angebote ✔ Rezepte ✔ Produktinformationen ✔ Ratgeber",
+    "keywords": null,
+    "url": "https://www.aldi-sued.de/de/homepage.html"
+  },
+  "detections": [
+    {
+      "type": "Preselection",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Marketing und Personalisierung",
+      "example": "Checkbox \"Marketing und Personalisierung\" is pre-checked",
+      "confidence": 0.85,
+      "severity": "medium",
+      "description": "Checkbox for optional service/subscription is pre-checked, potentially tricking users into unwanted sign-ups",
+      "details": {
+        "elementType": "checkbox",
+        "name": "ot-group-id-C2",
+        "id": "ot-group-id-C2",
+        "label": "Marketing und Personalisierung",
+        "checked": true,
+        "defaultChecked": true,
+        "checkedSource": "checked"
+      }
+    },
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Heute im Angebot: Cookies\n            \n            \n            \n                \n                    Mit deinem Klick auf „Alle bestätigen“ akzeptier",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Heute im Angebot: Cookies\n            \n            \n            \n                \n                    Mit deinem Klick auf „Alle bestätigen“ akzeptierst du alle Cookies. Alternativ hast du die Möglich"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Nougat und Konfekt",
+      "example": "Hidden/tiny element: opacity 1, font-size 0px",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Preselection",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Marketing und Personalisierung",
+        "example": "Checkbox \"Marketing und Personalisierung\" is pre-checked",
+        "confidence": 0.85,
+        "severity": "medium",
+        "description": "Checkbox for optional service/subscription is pre-checked, potentially tricking users into unwanted sign-ups",
+        "details": {
+          "elementType": "checkbox",
+          "name": "ot-group-id-C2",
+          "id": "ot-group-id-C2",
+          "label": "Marketing und Personalisierung",
+          "checked": true,
+          "defaultChecked": true,
+          "checkedSource": "checked"
+        }
+      },
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Heute im Angebot: Cookies\n            \n            \n            \n                \n                    Mit deinem Klick auf „Alle bestätigen“ akzeptier",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Heute im Angebot: Cookies\n            \n            \n            \n                \n                    Mit deinem Klick auf „Alle bestätigen“ akzeptierst du alle Cookies. Alternativ hast du die Möglich"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Nougat und Konfekt",
+        "example": "Hidden/tiny element: opacity 1, font-size 0px",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.aldi-sued.de_2026-01-15T01-20-55-247Z.png",
+  "summary": {
+    "totalPatterns": 3,
+    "score": 30,
+    "riskLevel": "high",
+    "categoryCounts": {
+      "obstruction": 2,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:20:55.728Z",
+  "version": "1.0"
+}

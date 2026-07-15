@@ -1,0 +1,91 @@
+{
+  "url": "https://www.alternate.de",
+  "timestamp": "2026-01-15T01:40:39.245Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Elektronik & mehr online kaufen | ALTERNATE Online Shop",
+    "description": "Online einkaufen beim Testsieger: Mehrfacher Versender des Jahres, Sieger im Webshop-Test! Tolle Neuheiten & Bestseller, ausgezeichneter Service!",
+    "keywords": null,
+    "url": "https://www.alternate.de/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Fortfahren?\n            Sie werden jetzt zu unserem Shop für Geschäftskunden weitergeleitet. Bitte beachten Sie, dass Ihr aktueller Warenkorb dabei ni",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Fortfahren?\n            Sie werden jetzt zu unserem Shop für Geschäftskunden weitergeleitet. Bitte beachten Sie, dass Ihr aktueller Warenkorb dabei nicht übernommen wird.\n            \n            \n   "
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Sie werden jetzt zu unserem Shop für Geschäftskunden weitergeleitet. Bitte beachten Sie, dass Ihr ak",
+      "example": "Hidden/tiny element: opacity 1, font-size 14px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 14,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Fortfahren?\n            Sie werden jetzt zu unserem Shop für Geschäftskunden weitergeleitet. Bitte beachten Sie, dass Ihr aktueller Warenkorb dabei ni",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Fortfahren?\n            Sie werden jetzt zu unserem Shop für Geschäftskunden weitergeleitet. Bitte beachten Sie, dass Ihr aktueller Warenkorb dabei nicht übernommen wird.\n            \n            \n   "
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Sie werden jetzt zu unserem Shop für Geschäftskunden weitergeleitet. Bitte beachten Sie, dass Ihr ak",
+        "example": "Hidden/tiny element: opacity 1, font-size 14px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 14,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.alternate.de_2026-01-15T01-40-41-591Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 19,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:40:42.040Z",
+  "version": "1.0"
+}

@@ -1,0 +1,1226 @@
+{
+  "overall": {
+    "precision": 0.375,
+    "recall": 0.5769,
+    "f1_score": 0.4545,
+    "accuracy": 0.68,
+    "tp": 60,
+    "fp": 100,
+    "fn": 44,
+    "tn": 246
+  },
+  "per_type": {
+    "fake_urgency": {
+      "precision": 0.6579,
+      "recall": 0.463,
+      "f1_score": 0.5435,
+      "accuracy": 0.5333,
+      "tp": 25,
+      "fp": 13,
+      "fn": 29,
+      "tn": 23
+    },
+    "confirmshaming": {
+      "precision": 0.5,
+      "recall": 0.1,
+      "f1_score": 0.1667,
+      "accuracy": 0.8889,
+      "tp": 1,
+      "fp": 1,
+      "fn": 9,
+      "tn": 79
+    },
+    "preselection": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 90
+    },
+    "forced_action": {
+      "precision": 0.125,
+      "recall": 0.5556,
+      "f1_score": 0.2041,
+      "accuracy": 0.5667,
+      "tp": 5,
+      "fp": 35,
+      "fn": 4,
+      "tn": 46
+    },
+    "misdirection": {
+      "precision": 0.3625,
+      "recall": 0.9355,
+      "f1_score": 0.5225,
+      "accuracy": 0.4111,
+      "tp": 29,
+      "fp": 51,
+      "fn": 2,
+      "tn": 8
+    }
+  },
+  "results": [
+    {
+      "url": "https://yadi.sk",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 23,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.gogroopie.com/deal/1sgu69k16u6/6_Luxury_Bags_Set___4_Colours",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 27,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://gracenote.com",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://gettyimages.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.pedparts.co.uk",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://poki.com",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.swelluk.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.discountcontactlenses.com/discount-contacts/dailies-aquacomfort-plus-90-pack-contact-lenses/308",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.sprinklerwarehouse.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://www.romadesignerjewelry.com/products/sterling-silver-hammered-teardrop-earrings",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://google.lv",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 15,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.artgallery.co.uk/work/276649",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://www.ebay.ph/itm/CNY2019-Apple-iPhone-XS-256GB-Silver-5-8-Factory-Unlocked-Agsbeagle/283172208894?_trkparms=pageci%3A61c15e46-2598-11e9-bffd-74dbd18004bc%7Cparentrq%3Aa5a3cb7a1680aca48f76dc29ffe48162%7Ciid%3A1",
+      "ground_truth": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.hollandandbarrett.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.8seasons.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://futurism.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 18,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.humblejuiceco.com/products/naked-100-e-juice-hawaiian-pog-ice-1",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 21,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://biblegateway.com",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://exponea.com",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://vercel.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://store.yitechnology.com/collections/home-camera/products/yi-4pcs-home-camera-system-set-full-hd-1080p",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://www.jachsny.com/collections/mens-sale-new/products/j17c-240-op6?variant=48773837130",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "confirmshaming",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 27,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.2ndsworld.com.au/heater-fan-air-conditioner/air-conditioner/mitsubishi-electric-2-5kw-3-2kw-reverse-cycle-inverter-split-system-air-conditioner-1-id-MSZGL25VGDKIT",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://hgtv.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 39,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.blindster.com/cellular-shades/cordless-cellular-shades-tdbu/",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://savethebeesproject.com/products/limited-edition-honeycomb-heart-necklace-bee-inspired",
+      "ground_truth": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://oldies.com/product-view/30828P.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 23,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.urbanoutfitters.com/shop/uo-long-sleeve-patterned-flannel-shirt",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.dreams.co.uk/therapur-actigel-tranquil-20-mattress/p/131-00597",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.6pm.com/p/lacoste-flamme-short-sleeve-regular-fit-jersey-semi-fancy-collar-inkwell-flour-navy-blue/product/9095736/color/768857",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://www.vitaminexpress.org/en/magnesium-glycinate-powder-magnesium-powder",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 23,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://google.dk",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 15,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.shavershop.com.au/search?cgid=root&prefn1=brand&prefv1=Philips",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.paragonsports.com/products/quartz-co-fermont-down-parka-womens?sku=26110-400032889190",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.vertagear.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.thedablab.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://distrokid.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://collegeboard.org",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.largodrive.com/spell-the-gypsy-amethyst-gown-blush,65746.html",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 24,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://u90soccer.com/nike-youth-phantom-vision-elite-df-multi-ground-cleats-137108.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://thewodlife.com.au",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://thevectorlab.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://avid.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.swfa.com/swarovski-aluminum-flip-open-objective-lens-cover-3.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 9,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://bodybuilding.com",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://zodeys.com/products/real-raccoon-fur-slippers-women-2018-sliders-casual-fox-hair-flat-fluffy-fashion-home-summer-big-size-45-furry-flip-flops-shoes?utm_source=show-recent-order&utm_medium=notification",
+      "ground_truth": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 7,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://www.thebodyshop.com.my/what-s-hot/new-in/skin-defence-multi-protection-face-mist-spf45-pa.html",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://touratech-usa.com/store/Touratech-Progressive-Lowering-Fork-Springs-Honda-Africa-Twin-CRF1000L-Adventure-Sports",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 21,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.orthofeet.com/collections/men-shoes/products/mens-athletic-sneaker",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://knowbe4.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.epicsports.com/prod/15965/alleson-adult-youth-multi-sport-tech-l-s-t-shirts.html?utm_content=15965",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "fake_urgency"
+      ],
+      "correct": false,
+      "score": 12,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://cgelves.com/shop/seamless-fabric-material-textures-tileable-fancy-lace-trims-mega-bundle-for-3d-cg-artists/",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://www.adorama.com/pp901211.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://invictastores.com/last-call/invicta-star-wars-limited-edition-stormtrooper-mens-automatic-48mm-stainless-steel-iridescent-case-white-iridescent-dial-model-26555",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 32,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.smiggle.com.au/shop/ProductDisplay?top_category5=&top_category4=&top_category3=&urlRequestType=Base&productId=10631001&catalogId=30101&top_category2=&categoryId=359560&errorViewName=ProductDisplayErrorView&urlLangId=-1&langId=-1&top_category=&parent_category_rn=341561&storeId=30101&colour=CORAL",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://getdropbox.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://mejuri.com/shop/products/boss-signet-london-blue-topaz",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://www.dillards.com/p/kay-unger-stretch-crepe-sleeveless-walk-thru-pant-and-overlay-skirt-jumpsuit/508181204?di=05437969_zi_black",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 7,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://www.readers.com/julian-colorful-tortoise-fade-reader.html?on=Grey%2BTortoise%252F%2BOrange%2BFade&showid=68783",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.gerbergear.com/Multi-Tools/One-Hand-Opening/Center-Drive-Plus_30-001417",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://oraclecloud.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://www.thbaker.co.uk",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 35,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://uio.no",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 27,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.brandhousedirect.com.au/products/nike-mens-air-zoom-structure-18-premium-running-sport-shoes?variant=42576436677",
+      "ground_truth": [
+        "confirmshaming",
+        "fake_urgency",
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.biltwellinc.com/p939/buy/helmets-amp-gear/helmets/gringo-s/-gringo-s-ece-helmet-sierra-green/",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.lastcall.com/Karl-Lagerfeld-Paris-Nara-Pointy-Toe-Velvet-Ballet-Flats/prod47920076/p.prod",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.globalsugarart.com/sale/limited-time-offers.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.ninelineapparel.com/products/vinyl-decal-the-pledge",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://northeastern.edu",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 33,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.noahscave.com/product/360-degree-rotation-flexible-phone-selfie-holder-snake-like-neck-bed-mount-anti-skid-iphone-android-phones/",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://www.bravoconcealment.com/collections/inside-the-waistband-appendix-kydex-holsters/products/torsion-gun-holster-super-combo",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "confirmshaming",
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 44,
+      "risk_level": "critical"
+    },
+    {
+      "url": "https://myphotosocks.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.reima.com/int/ReimaGO/Reimatec-talvihaalari-Stavanger/p/520237-9990",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://samsara.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.larizia.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://kawaiination.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 35,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.healthkart.com/sv/muscleblaze-bcaa-gold/SP-50087?navKey=VRNT-91279",
+      "ground_truth": [
+        "confirmshaming",
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 23,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://worldatlas.com",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://beget.com",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://liquidweb.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 27,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://fancytigercrafts.com/collections/sale/products/pom-pom-quarterly-spring-2018",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://www.nflshop.com/cincinnati-bengals/mens-cincinnati-bengals-nfl-pro-line-by-fanatics-branded-black-forever-lucky-long-sleeve-t-shirt/t-25592471+p-8136328125405+z-9-2332703621",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://www.petshop.co.uk/Go-Native-Chicken-Grain-Free-Dog-Food-4kg",
+      "ground_truth": [
+        "confirmshaming",
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://piktochart.com",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 31,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://fitstarapparel.com/products/cyborg",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://www.rondomusic.com/product9937.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://shop.envirofone.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 23,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://gmu.edu",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.fleetfeet.com/products/mens-nike-epic-react-flyknit-2",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.wilsonamplifiers.com/weboost-connect-4g-x-cell-phone-signal-booster-kit-471104/",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 31,
+      "risk_level": "high"
+    }
+  ],
+  "summary": {
+    "total_urls": 100,
+    "successful": 90,
+    "failed": 10
+  }
+}

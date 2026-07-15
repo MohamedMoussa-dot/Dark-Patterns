@@ -1,0 +1,60 @@
+{
+  "url": "https://www.deutschebahn.com",
+  "timestamp": "2026-01-15T01:37:07.569Z",
+  "category": "travel",
+  "metadata": {
+    "title": "DB Konzern",
+    "description": null,
+    "keywords": null,
+    "url": "https://www.deutschebahn.com/de"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Schließen\n\nMöchten Sie zu weitergeleitet werden?\n\nAbbrechen\nWeiter",
+      "example": "Hidden/tiny element: opacity 0, font-size 18px",
+      "confidence": 0.9,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 0,
+        "fontSize": 18,
+        "width": 1920,
+        "height": 1080
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Schließen\n\nMöchten Sie zu weitergeleitet werden?\n\nAbbrechen\nWeiter",
+        "example": "Hidden/tiny element: opacity 0, font-size 18px",
+        "confidence": 0.9,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 0,
+          "fontSize": 18,
+          "width": 1920,
+          "height": 1080
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.deutschebahn.com_2026-01-15T01-37-09-995Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:37:10.546Z",
+  "version": "1.0"
+}

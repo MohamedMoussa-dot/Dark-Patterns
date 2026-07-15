@@ -1,0 +1,1087 @@
+{
+  "generatedAt": "2026-01-15T01:42:32.689Z",
+  "dataset": {
+    "totalSites": 104,
+    "successful": 104,
+    "failed": 0
+  },
+  "aggregateStatistics": {
+    "totalAnalyzed": 104,
+    "successful": 104,
+    "failed": 0,
+    "patternFrequency": {
+      "Misdirection": 92,
+      "Fake Urgency": 7,
+      "Forced Action": 24,
+      "Preselection": 5
+    },
+    "totalPatternsDetected": 128,
+    "avgPatternsPerSite": 1.2307692307692308,
+    "avgScore": 13.682692307692308,
+    "minScore": 0,
+    "maxScore": 34,
+    "riskDistribution": {
+      "low": 40,
+      "medium": 47,
+      "high": 6,
+      "safe": 11
+    },
+    "layerDistribution": {
+      "text": 7,
+      "dom": 29,
+      "visual": 92
+    },
+    "categoryDistribution": {
+      "visual": 92,
+      "urgency": 7,
+      "obstruction": 29
+    },
+    "avgConfidence": 0.7932812500000006,
+    "minConfidence": 0.7,
+    "maxConfidence": 0.92,
+    "sitesWithPatterns": 93,
+    "sitesWithoutPatterns": 11
+  },
+  "siteResults": [
+    {
+      "url": "https://www.booking.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:14:09.789Z",
+      "error": null
+    },
+    {
+      "url": "https://www.expedia.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:14:25.008Z",
+      "error": null
+    },
+    {
+      "url": "https://www.trivago.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:14:41.006Z",
+      "error": null
+    },
+    {
+      "url": "https://www.kayak.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:15:00.005Z",
+      "error": null
+    },
+    {
+      "url": "https://www.skyscanner.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:15:23.368Z",
+      "error": null
+    },
+    {
+      "url": "https://www.hotels.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:15:39.000Z",
+      "error": null
+    },
+    {
+      "url": "https://www.airbnb.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:15:54.638Z",
+      "error": null
+    },
+    {
+      "url": "https://www.ryanair.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:16:11.321Z",
+      "error": null
+    },
+    {
+      "url": "https://www.easyjet.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:16:27.941Z",
+      "error": null
+    },
+    {
+      "url": "https://www.lufthansa.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 3,
+      "score": 31,
+      "riskLevel": "high",
+      "timestamp": "2026-01-15T01:16:45.294Z",
+      "error": null
+    },
+    {
+      "url": "https://www.eurowings.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:17:02.623Z",
+      "error": null
+    },
+    {
+      "url": "https://wizzair.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:17:21.716Z",
+      "error": null
+    },
+    {
+      "url": "https://www.klm.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 2,
+      "score": 22,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:17:39.959Z",
+      "error": null
+    },
+    {
+      "url": "https://www.airfrance.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 2,
+      "score": 19,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:17:57.025Z",
+      "error": null
+    },
+    {
+      "url": "https://www.britishairways.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 3,
+      "score": 27,
+      "riskLevel": "high",
+      "timestamp": "2026-01-15T01:18:15.108Z",
+      "error": null
+    },
+    {
+      "url": "https://www.amazon.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 3,
+      "score": 34,
+      "riskLevel": "high",
+      "timestamp": "2026-01-15T01:18:31.635Z",
+      "error": null
+    },
+    {
+      "url": "https://www.ebay.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:18:48.289Z",
+      "error": null
+    },
+    {
+      "url": "https://www.otto.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:19:08.548Z",
+      "error": null
+    },
+    {
+      "url": "https://www.zalando.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:19:24.348Z",
+      "error": null
+    },
+    {
+      "url": "https://www.mediamarkt.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:19:42.387Z",
+      "error": null
+    },
+    {
+      "url": "https://www.saturn.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:19:57.294Z",
+      "error": null
+    },
+    {
+      "url": "https://www.ikea.com/de/de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 2,
+      "score": 23,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:20:12.152Z",
+      "error": null
+    },
+    {
+      "url": "https://www.lidl.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 2,
+      "score": 19,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:20:36.334Z",
+      "error": null
+    },
+    {
+      "url": "https://www.aldi-sued.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 3,
+      "score": 30,
+      "riskLevel": "high",
+      "timestamp": "2026-01-15T01:20:52.899Z",
+      "error": null
+    },
+    {
+      "url": "https://www.dm.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:21:08.128Z",
+      "error": null
+    },
+    {
+      "url": "https://www.rossmann.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:21:23.682Z",
+      "error": null
+    },
+    {
+      "url": "https://www.rewe.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:21:39.603Z",
+      "error": null
+    },
+    {
+      "url": "https://www.kaufland.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:21:56.126Z",
+      "error": null
+    },
+    {
+      "url": "https://www.kik.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:22:11.525Z",
+      "error": null
+    },
+    {
+      "url": "https://www.decathlon.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 2,
+      "score": 19,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:22:26.726Z",
+      "error": null
+    },
+    {
+      "url": "https://www.hornbach.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:22:42.663Z",
+      "error": null
+    },
+    {
+      "url": "https://www.obi.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:22:59.928Z",
+      "error": null
+    },
+    {
+      "url": "https://www.bauhaus.info",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 2,
+      "score": 23,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:23:16.414Z",
+      "error": null
+    },
+    {
+      "url": "https://www.notebooksbilliger.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:23:31.862Z",
+      "error": null
+    },
+    {
+      "url": "https://www.idealo.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:23:47.249Z",
+      "error": null
+    },
+    {
+      "url": "https://www.check24.de",
+      "category": "services",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:24:01.804Z",
+      "error": null
+    },
+    {
+      "url": "https://www.wish.com",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:24:20.816Z",
+      "error": null
+    },
+    {
+      "url": "https://www.aliexpress.com",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:24:38.139Z",
+      "error": null
+    },
+    {
+      "url": "https://www.temu.com",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 2,
+      "score": 22,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:24:55.153Z",
+      "error": null
+    },
+    {
+      "url": "https://www.shein.com",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 8,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:25:11.409Z",
+      "error": null
+    },
+    {
+      "url": "https://www.asos.com",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:25:28.204Z",
+      "error": null
+    },
+    {
+      "url": "https://www.aboutyou.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:25:44.033Z",
+      "error": null
+    },
+    {
+      "url": "https://www.nike.com",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 2,
+      "score": 22,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:26:02.136Z",
+      "error": null
+    },
+    {
+      "url": "https://www.adidas.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:26:18.638Z",
+      "error": null
+    },
+    {
+      "url": "https://www.puma.com",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 2,
+      "score": 19,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:26:32.727Z",
+      "error": null
+    },
+    {
+      "url": "https://www.ticketmaster.com",
+      "category": "tickets",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:26:49.221Z",
+      "error": null
+    },
+    {
+      "url": "https://www.eventim.de",
+      "category": "tickets",
+      "success": true,
+      "patternsFound": 2,
+      "score": 19,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:27:05.057Z",
+      "error": null
+    },
+    {
+      "url": "https://www.paypal.com",
+      "category": "services",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:27:22.032Z",
+      "error": null
+    },
+    {
+      "url": "https://www.netflix.com",
+      "category": "media",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:27:38.726Z",
+      "error": null
+    },
+    {
+      "url": "https://www.spotify.com",
+      "category": "media",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:27:56.583Z",
+      "error": null
+    },
+    {
+      "url": "https://www.disneyplus.com",
+      "category": "media",
+      "success": true,
+      "patternsFound": 1,
+      "score": 13,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:28:12.891Z",
+      "error": null
+    },
+    {
+      "url": "https://www.primevideo.com",
+      "category": "media",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:28:29.404Z",
+      "error": null
+    },
+    {
+      "url": "https://www.linkedin.com",
+      "category": "social",
+      "success": true,
+      "patternsFound": 2,
+      "score": 22,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:28:44.846Z",
+      "error": null
+    },
+    {
+      "url": "https://www.facebook.com",
+      "category": "social",
+      "success": true,
+      "patternsFound": 2,
+      "score": 16,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:29:00.352Z",
+      "error": null
+    },
+    {
+      "url": "https://www.instagram.com",
+      "category": "social",
+      "success": true,
+      "patternsFound": 2,
+      "score": 15,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:29:16.557Z",
+      "error": null
+    },
+    {
+      "url": "https://www.twitter.com",
+      "category": "social",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:29:32.904Z",
+      "error": null
+    },
+    {
+      "url": "https://www.pinterest.com",
+      "category": "social",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:29:49.500Z",
+      "error": null
+    },
+    {
+      "url": "https://www.reddit.com",
+      "category": "social",
+      "success": true,
+      "patternsFound": 1,
+      "score": 13,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:30:05.271Z",
+      "error": null
+    },
+    {
+      "url": "https://www.tiktok.com",
+      "category": "social",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:30:21.374Z",
+      "error": null
+    },
+    {
+      "url": "https://discord.com",
+      "category": "social",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:30:38.835Z",
+      "error": null
+    },
+    {
+      "url": "https://www.youtube.com",
+      "category": "media",
+      "success": true,
+      "patternsFound": 2,
+      "score": 22,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:30:56.065Z",
+      "error": null
+    },
+    {
+      "url": "https://www.twitch.tv",
+      "category": "media",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:31:13.071Z",
+      "error": null
+    },
+    {
+      "url": "https://www.spiegel.de",
+      "category": "news",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:31:28.899Z",
+      "error": null
+    },
+    {
+      "url": "https://www.zeit.de",
+      "category": "news",
+      "success": true,
+      "patternsFound": 3,
+      "score": 34,
+      "riskLevel": "high",
+      "timestamp": "2026-01-15T01:31:44.465Z",
+      "error": null
+    },
+    {
+      "url": "https://www.faz.net",
+      "category": "news",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:32:00.117Z",
+      "error": null
+    },
+    {
+      "url": "https://www.sueddeutsche.de",
+      "category": "news",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:32:16.130Z",
+      "error": null
+    },
+    {
+      "url": "https://www.tagesschau.de",
+      "category": "news",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:32:31.779Z",
+      "error": null
+    },
+    {
+      "url": "https://www.welt.de",
+      "category": "news",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:32:46.765Z",
+      "error": null
+    },
+    {
+      "url": "https://www.bild.de",
+      "category": "news",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:33:02.208Z",
+      "error": null
+    },
+    {
+      "url": "https://www.n-tv.de",
+      "category": "news",
+      "success": true,
+      "patternsFound": 2,
+      "score": 23,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:33:14.796Z",
+      "error": null
+    },
+    {
+      "url": "https://www.heise.de",
+      "category": "news",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:33:29.561Z",
+      "error": null
+    },
+    {
+      "url": "https://www.golem.de",
+      "category": "news",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:33:41.676Z",
+      "error": null
+    },
+    {
+      "url": "https://www.github.com",
+      "category": "services",
+      "success": true,
+      "patternsFound": 2,
+      "score": 22,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:33:54.236Z",
+      "error": null
+    },
+    {
+      "url": "https://www.microsoft.com",
+      "category": "services",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:34:12.902Z",
+      "error": null
+    },
+    {
+      "url": "https://www.apple.com",
+      "category": "services",
+      "success": true,
+      "patternsFound": 2,
+      "score": 21,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:34:25.804Z",
+      "error": null
+    },
+    {
+      "url": "https://www.adobe.com",
+      "category": "services",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:34:41.164Z",
+      "error": null
+    },
+    {
+      "url": "https://www.dropbox.com",
+      "category": "services",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:34:57.017Z",
+      "error": null
+    },
+    {
+      "url": "https://www.zoom.us",
+      "category": "services",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:35:14.808Z",
+      "error": null
+    },
+    {
+      "url": "https://www.slack.com",
+      "category": "services",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:35:32.254Z",
+      "error": null
+    },
+    {
+      "url": "https://trello.com",
+      "category": "services",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:35:49.433Z",
+      "error": null
+    },
+    {
+      "url": "https://www.stackoverflow.com",
+      "category": "services",
+      "success": true,
+      "patternsFound": 2,
+      "score": 19,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:36:21.343Z",
+      "error": null
+    },
+    {
+      "url": "https://medium.com",
+      "category": "news",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:36:36.669Z",
+      "error": null
+    },
+    {
+      "url": "https://www.dhl.de",
+      "category": "services",
+      "success": true,
+      "patternsFound": 2,
+      "score": 22,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:36:52.495Z",
+      "error": null
+    },
+    {
+      "url": "https://www.deutschebahn.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:37:07.569Z",
+      "error": null
+    },
+    {
+      "url": "https://www.bahn.de",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:37:23.239Z",
+      "error": null
+    },
+    {
+      "url": "https://www.flixbus.com",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:37:38.902Z",
+      "error": null
+    },
+    {
+      "url": "https://www.imdb.com",
+      "category": "media",
+      "success": true,
+      "patternsFound": 1,
+      "score": 13,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:37:55.679Z",
+      "error": null
+    },
+    {
+      "url": "https://www.bbc.com",
+      "category": "news",
+      "success": true,
+      "patternsFound": 1,
+      "score": 13,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:38:12.938Z",
+      "error": null
+    },
+    {
+      "url": "https://www.theguardian.com",
+      "category": "news",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:38:28.185Z",
+      "error": null
+    },
+    {
+      "url": "https://www.nytimes.com",
+      "category": "news",
+      "success": true,
+      "patternsFound": 2,
+      "score": 22,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:38:44.826Z",
+      "error": null
+    },
+    {
+      "url": "https://www.payback.de",
+      "category": "services",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:39:01.720Z",
+      "error": null
+    },
+    {
+      "url": "https://www.lieferando.de",
+      "category": "services",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:39:17.750Z",
+      "error": null
+    },
+    {
+      "url": "https://www.uber.com",
+      "category": "services",
+      "success": true,
+      "patternsFound": 2,
+      "score": 22,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:39:31.058Z",
+      "error": null
+    },
+    {
+      "url": "https://www.booking.com/flights",
+      "category": "travel",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:39:47.248Z",
+      "error": null
+    },
+    {
+      "url": "https://www.groupon.com",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:40:06.108Z",
+      "error": null
+    },
+    {
+      "url": "https://www.etsy.com",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 0,
+      "score": 0,
+      "riskLevel": "safe",
+      "timestamp": "2026-01-15T01:40:26.367Z",
+      "error": null
+    },
+    {
+      "url": "https://www.alternate.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 2,
+      "score": 19,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:40:39.245Z",
+      "error": null
+    },
+    {
+      "url": "https://www.thalia.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:40:54.723Z",
+      "error": null
+    },
+    {
+      "url": "https://www.hugendubel.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:41:10.639Z",
+      "error": null
+    },
+    {
+      "url": "https://www.conrad.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:41:26.209Z",
+      "error": null
+    },
+    {
+      "url": "https://www.mydealz.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 2,
+      "score": 19,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:41:41.975Z",
+      "error": null
+    },
+    {
+      "url": "https://www.zooplus.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 3,
+      "score": 27,
+      "riskLevel": "high",
+      "timestamp": "2026-01-15T01:41:57.899Z",
+      "error": null
+    },
+    {
+      "url": "https://www.bol.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 14,
+      "riskLevel": "medium",
+      "timestamp": "2026-01-15T01:42:12.994Z",
+      "error": null
+    },
+    {
+      "url": "https://www.douglas.de",
+      "category": "ecommerce",
+      "success": true,
+      "patternsFound": 1,
+      "score": 11,
+      "riskLevel": "low",
+      "timestamp": "2026-01-15T01:42:29.518Z",
+      "error": null
+    }
+  ]
+}

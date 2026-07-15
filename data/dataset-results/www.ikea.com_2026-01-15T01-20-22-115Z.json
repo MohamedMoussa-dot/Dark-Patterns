@@ -1,0 +1,85 @@
+{
+  "url": "https://www.ikea.com/de/de",
+  "timestamp": "2026-01-15T01:20:12.152Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Frische Einrichtungsideen & erschwingliche Möbel - IKEA Deutschland",
+    "description": "Willkommen bei IKEA. Entdecke günstige Möbel & Einrichtungsideen für alle Geldbeutel & Zuhause - online oder in deinem Einrichtungshaus.",
+    "keywords": null,
+    "url": "https://www.ikea.com/de/de/"
+  },
+  "detections": [
+    {
+      "type": "Fake Urgency",
+      "category": "urgency",
+      "detectionLayer": "text",
+      "snippet": "Jetzt oder nie: diese Angebote gibt es nur für kurze Zeit",
+      "example": "nur für kurze Zeit",
+      "confidence": 0.85,
+      "severity": "high",
+      "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+      "matchCount": 2
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": ".product-missing { display: none; }",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "urgency": [
+      {
+        "type": "Fake Urgency",
+        "category": "urgency",
+        "detectionLayer": "text",
+        "snippet": "Jetzt oder nie: diese Angebote gibt es nur für kurze Zeit",
+        "example": "nur für kurze Zeit",
+        "confidence": 0.85,
+        "severity": "high",
+        "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+        "matchCount": 2
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": ".product-missing { display: none; }",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.ikea.com_2026-01-15T01-20-21-195Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 23,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "urgency": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:20:22.115Z",
+  "version": "1.0"
+}

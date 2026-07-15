@@ -1,0 +1,22 @@
+{
+  "url": "https://www.lieferando.de",
+  "timestamp": "2026-01-15T01:39:17.750Z",
+  "category": "services",
+  "metadata": {
+    "title": "Lieferando.de | Food Delivery, Groceries & More Near You",
+    "description": "Order food, groceries & more with Lieferando.de. Fast delivery for your convenience. Discover 35,000+ restaurants & stores!",
+    "keywords": null,
+    "url": "https://www.lieferando.de/en"
+  },
+  "detections": [],
+  "detectionsByCategory": {},
+  "screenshot": null,
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "generatedAt": "2026-01-15T01:39:17.755Z",
+  "version": "1.0"
+}

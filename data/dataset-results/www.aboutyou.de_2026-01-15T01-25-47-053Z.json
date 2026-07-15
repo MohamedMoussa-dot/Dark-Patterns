@@ -1,0 +1,56 @@
+{
+  "url": "https://www.aboutyou.de",
+  "timestamp": "2026-01-15T01:25:44.033Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Online fashion from over 3000 top brands | ABOUT YOU",
+    "description": "Order your fashion today at ABOUT YOU. Free* & fast delivery! Over 3000 Brands - 30 Days Return Policy - Fast delivery",
+    "keywords": null,
+    "url": "https://en.aboutyou.de/your-shop"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "1 accept button(s) but no decline option",
+      "example": "Missing decline option",
+      "confidence": 0.75,
+      "severity": "high",
+      "description": "Page presents accept/agree options but no clear decline or reject option, misleading users about their choices",
+      "details": {
+        "acceptButtonCount": 1,
+        "declineButtonCount": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "1 accept button(s) but no decline option",
+        "example": "Missing decline option",
+        "confidence": 0.75,
+        "severity": "high",
+        "description": "Page presents accept/agree options but no clear decline or reject option, misleading users about their choices",
+        "details": {
+          "acceptButtonCount": 1,
+          "declineButtonCount": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.aboutyou.de_2026-01-15T01-25-46-255Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:25:47.053Z",
+  "version": "1.0"
+}

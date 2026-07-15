@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report: <%= website.url %> - Dark Pattern Detector</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">
+          <span class="logo-icon">🔍</span>
+          <span>DarkPattern</span>
+        </h1>
+      </div>
+      <nav class="sidebar-menu">
+        <div class="menu-section-title">Main</div>
+        <a href="/" class="menu-item">
+          <span class="menu-icon">📊</span>
+          <span>Dashboard</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Overlay for mobile -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Mobile Toggle -->
+      <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+
+      <!-- Top Navbar -->
+      <nav class="navbar">
+        <div class="container">
+          <h2 class="page-title">Analysis Report</h2>
+          <ul class="nav-links">
+            <li><a href="/">🏠 Home</a></li>
+          </ul>
+        </div>
+      </nav>
+
+  <div class="container">
+    <!-- Report Header -->
+    <div class="report-header">
+      <a href="/" class="back-link">← Back to Dashboard</a>
+      <h1>Analysis Report</h1>
+      <div class="report-url">
+        <strong>Website:</strong> 
+        <a href="<%= website.url %>" target="_blank" rel="noopener"><%= website.url %></a>
+      </div>
+      <div class="report-date">
+        <strong>Analyzed:</strong> <%= new Date(report.date).toLocaleString() %>
+      </div>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="summary-grid">
+      <div class="summary-card risk-card">
+        <h3>Risk Level</h3>
+        <div class="risk-badge-large risk-<%= report.risk_level %>">
+          <%= report.risk_level.toUpperCase() %>
+        </div>
+      </div>
+      <div class="summary-card">
+        <h3>Dark Pattern Score</h3>
+        <div class="score-value"><%= report.score %><span>/100</span></div>
+        <div class="score-bar">
+          <div class="score-fill" data-score="<%= report.score %>"></div>
+        </div>
+      </div>
+      <div class="summary-card">
+        <h3>Patterns Detected</h3>
+        <div class="score-value"><%= report.total_patterns %></div>
+        <p class="card-description">
+          <%= report.total_patterns === 0 ? 'No dark patterns found!' : 
+              report.total_patterns === 1 ? '1 pattern type detected' : 
+              report.total_patterns + ' pattern types detected' %>
+        </p>
+      </div>
+    </div>
+
+    <!-- Risk Explanation -->
+    <section class="info-section">
+      <h2>What does this mean?</h2>
+      <div class="info-card">
+        <% if (report.risk_level === 'critical') { %>
+          <p class="risk-critical">
+            ⚠️ <strong>Critical Risk:</strong> This website uses multiple high-severity dark patterns that may 
+            significantly manipulate user behavior. Exercise extreme caution when interacting with this site.
+          </p>
+        <% } else if (report.risk_level === 'high') { %>
+          <p class="risk-high">
+            ⚠️ <strong>High Risk:</strong> This website uses several dark patterns that may manipulate user 
+            decisions. Be careful and read all options thoroughly.
+          </p>
+        <% } else if (report.risk_level === 'medium') { %>
+          <p class="risk-medium">
+            ⚡ <strong>Medium Risk:</strong> Some questionable design patterns were detected. Pay attention 
+            to what you're agreeing to.
+          </p>
+        <% } else if (report.risk_level === 'low') { %>
+          <p class="risk-low">
+            ✓ <strong>Low Risk:</strong> Minor concerns detected, but overall the site appears relatively safe.
+          </p>
+        <% } else { %>
+          <p class="risk-safe">
+            ✓ <strong>Safe:</strong> No significant dark patterns detected! This website appears to respect user autonomy.
+          </p>
+        <% } %>
+      </div>
+    </section>
+
+    <!-- Detected Patterns -->
+    <section class="detections-section">
+      <h2>Detected Dark Patterns</h2>
+      
+      <% if (detections.length === 0) { %>
+        <div class="success-message">
+          <div class="success-icon">✓</div>
+          <h3>No Dark Patterns Detected!</h3>
+          <p>This website appears to follow ethical design practices and respects user autonomy.</p>
+        </div>
+      <% } else { %>
+        <div class="detections-list">
+          <% detections.forEach(function(detection, index) { %>
+            <div class="detection-card severity-<%= detection.severity %>">
+              <div class="detection-header">
+                <h3>
+                  <span class="detection-number"><%= index + 1 %></span>
+                  <%= detection.pattern %>
+                </h3>
+                <div class="detection-badges">
+                  <span class="category-badge"><%= detection.category %></span>
+                  <span class="severity-badge severity-<%= detection.severity %>">
+                    <%= detection.severity %> severity
+                  </span>
+                </div>
+              </div>
+              
+              <div class="detection-body">
+                <div class="detection-snippet">
+                  <strong>Example found on page:</strong>
+                  <pre class="highlighted-snippet" data-pattern="<%= detection.pattern %>"><%= detection.snippet %></pre>
+                </div>
+                
+                <div class="detection-info">
+                  <p><strong>Why this matters:</strong> 
+                    <% if (detection.pattern === 'Fake Urgency') { %>
+                      Creates artificial time pressure to rush your decisions.
+                    <% } else if (detection.pattern === 'Confirmshaming') { %>
+                      Uses guilt or shame to manipulate your choices.
+                    <% } else if (detection.pattern === 'Hidden Opt-Out') { %>
+                      Makes it difficult to opt-out of services or subscriptions.
+                    <% } else if (detection.pattern === 'Forced Continuity') { %>
+                      May charge you after a trial period without clear warning.
+                    <% } else if (detection.pattern === 'Social Proof') { %>
+                      Shows potentially fake or misleading social validation.
+                    <% } else if (detection.pattern === 'Scarcity') { %>
+                      Creates artificial scarcity to pressure purchases.
+                    <% } else if (detection.pattern === 'Hidden Costs') { %>
+                      Hides additional fees or charges until after you've committed.
+                    <% } else if (detection.pattern === 'Trick Wording') { %>
+                      Uses confusing or misleading language to obscure important information.
+                    <% } else { %>
+                      This pattern may manipulate your decision-making process.
+                    <% } %>
+                  </p>
+                  <p class="confidence-score">
+                    Confidence: <%= Math.round(detection.confidence * 100) %>%
+                  </p>
+                </div>
+              </div>
+            </div>
+          <% }); %>
+        </div>
+      <% } %>
+    </section>
+
+    <!-- Actions -->
+    <section class="actions-section">
+      <h2>Export Report</h2>
+      <div class="actions-buttons">
+        <a href="/api/report/<%= website.id %>/pdf" target="_blank" class="btn btn-primary">
+          📄 Download PDF
+        </a>
+        <a href="/api/report/<%= website.id %>/html" target="_blank" class="btn btn-secondary">
+          🌐 Download HTML
+        </a>
+      </div>
+    </section>
+  </div>
+
+      <!-- Footer -->
+      <footer>
+        <div class="container">
+          <p>&copy; 2025 Dark Pattern Detector | For Educational and Research Purposes</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/js/main.js"></script>
+  <script>
+    // Set score bar width
+    const scoreFill = document.querySelector('.score-fill');
+    if (scoreFill) {
+      const score = scoreFill.getAttribute('data-score');
+      scoreFill.style.width = score + '%';
+    }
+    
+    // Highlight patterns in snippets
+    document.querySelectorAll('.highlighted-snippet').forEach(pre => {
+      const text = pre.textContent;
+      const pattern = pre.dataset.pattern;
+      
+      // Common keywords to highlight based on pattern type
+      const highlightTerms = {
+        'Fake Urgency': ['only', 'limited', 'hurry', 'expires', 'ending soon', 'last', 'remaining'],
+        'Fake Scarcity': ['last one', 'selling fast', 'high demand', 'almost sold out', 'low stock'],
+        'Confirmshaming': ['no thanks', "don't want", "i'll pay full", 'not interested'],
+        'Hidden Costs': ['additional fees', 'extra charges', 'plus tax', 'service charge'],
+        'Cookie Consent Dark Pattern': ['accept all', 'agree to cookies', 'allow all'],
+      };
+      
+      let terms = highlightTerms[pattern] || [];
+      let html = text;
+      
+      // Highlight each term (case insensitive)
+      terms.forEach(term => {
+        const regex = new RegExp(`(${term})`, 'gi');
+        html = html.replace(regex, '<span class="highlight-pattern">$1</span>');
+      });
+      
+      if (html !== text) {
+        pre.innerHTML = html;
+      }
+    });
+  </script>
+</body>
+</html>
+

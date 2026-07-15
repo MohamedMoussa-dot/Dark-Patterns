@@ -1,0 +1,64 @@
+{
+  "url": "https://www.twitch.tv",
+  "timestamp": "2026-01-15T01:31:13.071Z",
+  "category": "media",
+  "metadata": {
+    "title": "Twitch",
+    "description": "Twitch is an interactive livestreaming service for content spanning gaming, entertainment, sports, music, and more.",
+    "keywords": null,
+    "url": "https://www.twitch.tv/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"accept\" is 118.8x larger than decline button \"skip to...\nalt\np\"",
+      "example": "Size ratio: 118.8x, Font ratio: 1x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "accept",
+        "declineButton": "skip to...\nalt\np",
+        "sizeRatio": "118.80",
+        "fontSizeRatio": "1.00",
+        "acceptArea": 3802,
+        "declineArea": 32
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"accept\" is 118.8x larger than decline button \"skip to...\nalt\np\"",
+        "example": "Size ratio: 118.8x, Font ratio: 1x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "accept",
+          "declineButton": "skip to...\nalt\np",
+          "sizeRatio": "118.80",
+          "fontSizeRatio": "1.00",
+          "acceptArea": 3802,
+          "declineArea": 32
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.twitch.tv_2026-01-15T01-31-15-278Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:31:16.082Z",
+  "version": "1.0"
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.aliexpress.com",
+  "timestamp": "2026-01-15T01:24:38.139Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "AliExpress German - Kaufen Sie günstig qualitativ hochwertige Produkte aus chinesischen Shops online - DE.AliExpress",
+    "description": "Leidenschaft sollte nicht ein Vermögen kosten. Auf AliExpress finden Sie über 111 Millionen hochwertige Angebote in den Kategorien Mode, Accessoires, Computerelektronik, Spielzeug, Werkzeug, Heimwerkerbedarf, Schönheits- und Gesundheitsartikel, Haushaltsgeräte, Heim & Garten und vieles mehr! Dropshipping Erfahrungen zeigen, wie Sie chinesische Shops Online entdecken und Produkte Finden. Mit Rabattcode sparen mehr! ",
+    "keywords": "Onlineshopping,Mobiltelefone,Computer,Elektronik,Automobilzubehör,Kleidung,Taschen,Schuhe,Accessoires,Spielzeug,Sportartikel,AliExpress",
+    "url": "https://de.aliexpress.com/?gatewayAdapt=glo2deu"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "div#_global_header_23_{display:block;background-color: #191919;}#top-lighthouse,#header,.site-server",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "div#_global_header_23_{display:block;background-color: #191919;}#top-lighthouse,#header,.site-server",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.aliexpress.com_2026-01-15T01-24-41-195Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:24:42.026Z",
+  "version": "1.0"
+}

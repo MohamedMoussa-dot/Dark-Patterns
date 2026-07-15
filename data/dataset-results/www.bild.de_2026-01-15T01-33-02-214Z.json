@@ -1,0 +1,22 @@
+{
+  "url": "https://www.bild.de",
+  "timestamp": "2026-01-15T01:33:02.208Z",
+  "category": "news",
+  "metadata": {
+    "title": "Aktuelle Nachrichten | BILD.de",
+    "description": "BILD.de: Die Seite 1 für aktuelle Nachrichten und Themen, Bilder und Videos aus den Bereichen News, Wirtschaft, Politik, Show, Sport, und Promis.",
+    "keywords": null,
+    "url": "https://www.bild.de/"
+  },
+  "detections": [],
+  "detectionsByCategory": {},
+  "screenshot": null,
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "generatedAt": "2026-01-15T01:33:02.215Z",
+  "version": "1.0"
+}

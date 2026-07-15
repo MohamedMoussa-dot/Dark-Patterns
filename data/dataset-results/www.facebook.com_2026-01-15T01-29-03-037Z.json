@@ -1,0 +1,95 @@
+{
+  "url": "https://www.facebook.com",
+  "timestamp": "2026-01-15T01:29:00.352Z",
+  "category": "social",
+  "metadata": {
+    "title": "Facebook – log in or sign up",
+    "description": "Log in to Facebook to start sharing and connecting with your friends, family and people you know.",
+    "keywords": null,
+    "url": "https://www.facebook.com/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Allow the use of cookies from Facebook on this browser?\nWe use cookies and similar technologies to help provide and improve content on Meta Products. ",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Allow the use of cookies from Facebook on this browser?\nWe use cookies and similar technologies to help provide and improve content on Meta Products. We also use them to provide a safer experience by "
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"if you allow these cookies\" is 2.42x larger than decline button \"decline optional cookies\"",
+      "example": "Size ratio: 2.42x, Font ratio: 1x",
+      "confidence": 0.75,
+      "severity": "medium",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "if you allow these cookies",
+        "declineButton": "decline optional cookies",
+        "sizeRatio": "2.42",
+        "fontSizeRatio": "1.00",
+        "acceptArea": 28160,
+        "declineArea": 11628
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Allow the use of cookies from Facebook on this browser?\nWe use cookies and similar technologies to help provide and improve content on Meta Products. ",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Allow the use of cookies from Facebook on this browser?\nWe use cookies and similar technologies to help provide and improve content on Meta Products. We also use them to provide a safer experience by "
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"if you allow these cookies\" is 2.42x larger than decline button \"decline optional cookies\"",
+        "example": "Size ratio: 2.42x, Font ratio: 1x",
+        "confidence": 0.75,
+        "severity": "medium",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "if you allow these cookies",
+          "declineButton": "decline optional cookies",
+          "sizeRatio": "2.42",
+          "fontSizeRatio": "1.00",
+          "acceptArea": 28160,
+          "declineArea": 11628
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.facebook.com_2026-01-15T01-29-02-674Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 16,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:29:03.037Z",
+  "version": "1.0"
+}

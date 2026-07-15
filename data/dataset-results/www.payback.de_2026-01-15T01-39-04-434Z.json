@@ -1,0 +1,60 @@
+{
+  "url": "https://www.payback.de",
+  "timestamp": "2026-01-15T01:39:01.720Z",
+  "category": "services",
+  "metadata": {
+    "title": "PAYBACK Bonusprogramm » °Punkten + Coupons + Aktionen",
+    "description": "Entdecke im PAYBACK Bonusprogramm einzigartige Angebote : ✔bei rund 700 Partnern °Punkte sammeln ✔Coupons einlösen ✔attraktive Prämien sichern",
+    "keywords": "einkaufen,online shopping,bonusprogramm,bonuspunkte",
+    "url": "https://www.payback.de/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "function OptanonWrapper() {\n        }",
+      "example": "Hidden/tiny element: opacity 1, font-size 10px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 10,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "function OptanonWrapper() {\n        }",
+        "example": "Hidden/tiny element: opacity 1, font-size 10px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 10,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.payback.de_2026-01-15T01-39-04-029Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:39:04.434Z",
+  "version": "1.0"
+}

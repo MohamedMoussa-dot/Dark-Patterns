@@ -1,0 +1,95 @@
+{
+  "url": "https://www.youtube.com",
+  "timestamp": "2026-01-15T01:30:56.065Z",
+  "category": "media",
+  "metadata": {
+    "title": "YouTube",
+    "description": "Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.",
+    "keywords": "video, sharing, camera phone, video phone, free, upload",
+    "url": "https://www.youtube.com/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "A Google company\nen-GB\nSign in\nBefore you continue to YouTube\nWe use cookies and data to\nDeliver and maintain Google services\nTrack outages and protec",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "A Google company\nen-GB\nSign in\nBefore you continue to YouTube\nWe use cookies and data to\nDeliver and maintain Google services\nTrack outages and protect against spam, fraud and abuse\nMeasure audience e"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"accept all\" is 3337.31x larger than decline button \"close\"",
+      "example": "Size ratio: 3337.31x, Font ratio: 1.05x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "accept all",
+        "declineButton": "close",
+        "sizeRatio": "3337.31",
+        "fontSizeRatio": "1.05",
+        "acceptArea": 3337,
+        "declineArea": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "A Google company\nen-GB\nSign in\nBefore you continue to YouTube\nWe use cookies and data to\nDeliver and maintain Google services\nTrack outages and protec",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "A Google company\nen-GB\nSign in\nBefore you continue to YouTube\nWe use cookies and data to\nDeliver and maintain Google services\nTrack outages and protect against spam, fraud and abuse\nMeasure audience e"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"accept all\" is 3337.31x larger than decline button \"close\"",
+        "example": "Size ratio: 3337.31x, Font ratio: 1.05x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "accept all",
+          "declineButton": "close",
+          "sizeRatio": "3337.31",
+          "fontSizeRatio": "1.05",
+          "acceptArea": 3337,
+          "declineArea": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.youtube.com_2026-01-15T01-30-59-604Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 22,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:31:00.376Z",
+  "version": "1.0"
+}

@@ -1,0 +1,65 @@
+{
+  "archived_2019": [],
+  "current_2026": [],
+  "comparison": [
+    {
+      "url": "https://domestika.org",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20190624074352/https://www.domestika.org/",
+      "patterns_disappeared": [
+        "forced_action"
+      ],
+      "patterns_added": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [
+        "forced_action"
+      ],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    }
+  ],
+  "metadata": {
+    "total_urls": 123,
+    "completed_urls": 123,
+    "interrupted": false,
+    "timestamp": 1770557748465
+  }
+}

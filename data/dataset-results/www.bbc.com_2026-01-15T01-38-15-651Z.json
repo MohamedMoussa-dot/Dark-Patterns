@@ -1,0 +1,60 @@
+{
+  "url": "https://www.bbc.com",
+  "timestamp": "2026-01-15T01:38:12.938Z",
+  "category": "news",
+  "metadata": {
+    "title": "BBC Home - Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio",
+    "description": "Visit BBC for trusted reporting on the latest world and US news, sports, business, climate, innovation, culture and much more.",
+    "keywords": null,
+    "url": "https://www.bbc.com/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "'Now there's the threat of executions' in Iran\n\nAn Iranian security official says 2,000 people have ",
+      "example": "Hidden/tiny element: opacity 0.3, font-size 16px",
+      "confidence": 0.85,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 0.3,
+        "fontSize": 16,
+        "width": 270,
+        "height": 335.875
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "'Now there's the threat of executions' in Iran\n\nAn Iranian security official says 2,000 people have ",
+        "example": "Hidden/tiny element: opacity 0.3, font-size 16px",
+        "confidence": 0.85,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 0.3,
+          "fontSize": 16,
+          "width": 270,
+          "height": 335.875
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.bbc.com_2026-01-15T01-38-15-197Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 13,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:38:15.651Z",
+  "version": "1.0"
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://www.golem.de",
+  "timestamp": "2026-01-15T01:33:41.676Z",
+  "category": "news",
+  "metadata": {
+    "title": "Golem.de: IT-News für Profis",
+    "description": null,
+    "keywords": null,
+    "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2F"
+  },
+  "detections": [],
+  "detectionsByCategory": {},
+  "screenshot": null,
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "generatedAt": "2026-01-15T01:33:41.682Z",
+  "version": "1.0"
+}

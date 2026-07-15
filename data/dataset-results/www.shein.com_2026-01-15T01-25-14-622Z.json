@@ -1,0 +1,64 @@
+{
+  "url": "https://www.shein.com",
+  "timestamp": "2026-01-15T01:25:11.409Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Damenbekleidung | Kleidung & Fashion | SHEIN Deutschland",
+    "description": "Grastisversand √ Gratisrückgabe √ Nur für Neuer, Extra 30% Rabatt √ Jeden Tag 500 + Neuheiten √ Tägliche Deals mit dem günstigen Preis √ Komm und beeil dich, kaufe mehr und spare mehr!",
+    "keywords": "Damenbekleidung, Black Friday, FW23, HW23, Herbst, Winter, Jacken, Mäntel, Sweatshirts, Hoodie, Pullover, Halloween, Weihnachten, Jeans, Cardigen, Weste, Party, Winterjacke, Puffer Jacke, Wollen, Handschuhe, Schal, Stiefel, Abendkleid, Trechcoat, Strickkleid, Blazer, Socken, Weihnachtspullover, leggings, schlafanzug, cargo, strumpfhose, Mütze, Roadshow, quickship, year-end sale",
+    "url": "https://de.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=de"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"ja\" is 0x larger than decline button \"close\"",
+      "example": "Size ratio: 0x, Font ratio: 1.33x",
+      "confidence": 0.75,
+      "severity": "medium",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "ja",
+        "declineButton": "close",
+        "sizeRatio": "0.00",
+        "fontSizeRatio": "1.33",
+        "acceptArea": 0,
+        "declineArea": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"ja\" is 0x larger than decline button \"close\"",
+        "example": "Size ratio: 0x, Font ratio: 1.33x",
+        "confidence": 0.75,
+        "severity": "medium",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "ja",
+          "declineButton": "close",
+          "sizeRatio": "0.00",
+          "fontSizeRatio": "1.33",
+          "acceptArea": 0,
+          "declineArea": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.shein.com_2026-01-15T01-25-13-924Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 8,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:25:14.622Z",
+  "version": "1.0"
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://www.mediamarkt.de",
+  "timestamp": "2026-01-15T01:19:42.387Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Elektronik, Trends & Technik kaufen im Onlineshop | MediaMarkt",
+    "description": "Europas Elektromarkt Nummer 1! Riesige Markenauswahl zum Tiefstpreis ✓ Über 250 Märkte ✓ Sichere und flexible Zahlmittel ✓",
+    "keywords": "",
+    "url": "https://www.mediamarkt.de/"
+  },
+  "detections": [],
+  "detectionsByCategory": {},
+  "screenshot": null,
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "generatedAt": "2026-01-15T01:19:42.394Z",
+  "version": "1.0"
+}

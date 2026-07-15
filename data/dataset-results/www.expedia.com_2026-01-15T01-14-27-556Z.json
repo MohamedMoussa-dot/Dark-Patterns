@@ -1,0 +1,60 @@
+{
+  "url": "https://www.expedia.com",
+  "timestamp": "2026-01-15T01:14:25.008Z",
+  "category": "travel",
+  "metadata": {
+    "title": "Bot or Not?",
+    "description": null,
+    "keywords": null,
+    "url": "https://www.expedia.com/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "<link rel=\"stylesheet\" href=\"/cgp/simple/challenge.noscript.styles\" type=\"text/css\" media=\"print\"/>",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "<link rel=\"stylesheet\" href=\"/cgp/simple/challenge.noscript.styles\" type=\"text/css\" media=\"print\"/>",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.expedia.com_2026-01-15T01-14-27-258Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:14:27.556Z",
+  "version": "1.0"
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://www.etsy.com",
+  "timestamp": "2026-01-15T01:40:26.367Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "etsy.com",
+    "description": null,
+    "keywords": null,
+    "url": "https://www.etsy.com/"
+  },
+  "detections": [],
+  "detectionsByCategory": {},
+  "screenshot": null,
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "generatedAt": "2026-01-15T01:40:26.374Z",
+  "version": "1.0"
+}

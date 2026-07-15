@@ -1,0 +1,129 @@
+{
+  "url": "https://www.zooplus.de",
+  "timestamp": "2026-01-15T01:41:57.899Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Tierbedarf, Tierfutter, Tiernahrung günstig bestellen | zooplus",
+    "description": "Bestellen Sie Tierbedarf & Tierfutter günstig online bei zooplus ✓ 5% Neukunden-Rabatt ab 50€ ✓ Portofrei ab 39€ ✓ Attraktive Angebote!",
+    "keywords": null,
+    "url": "https://www.zooplus.de/"
+  },
+  "detections": [
+    {
+      "type": "Preselection",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Cookies für Marketingzwecke",
+      "example": "Checkbox \"Cookies für Marketingzwecke\" is pre-checked",
+      "confidence": 0.85,
+      "severity": "medium",
+      "description": "Checkbox for optional service/subscription is pre-checked, potentially tricking users into unwanted sign-ups",
+      "details": {
+        "elementType": "checkbox",
+        "name": "ot-group-id-4",
+        "id": "ot-group-id-4",
+        "label": "Cookies für Marketingzwecke",
+        "checked": true,
+        "defaultChecked": true,
+        "checkedSource": "checked"
+      }
+    },
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Newsletter abonnieren & 10% Rabatt sichern!",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Newsletter abonnieren & 10% Rabatt sichern!"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": ".OfferAddedAlert-module_button__heeg8 {\n  appearance: none;\n  background: transparent;\n  border: non",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Preselection",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Cookies für Marketingzwecke",
+        "example": "Checkbox \"Cookies für Marketingzwecke\" is pre-checked",
+        "confidence": 0.85,
+        "severity": "medium",
+        "description": "Checkbox for optional service/subscription is pre-checked, potentially tricking users into unwanted sign-ups",
+        "details": {
+          "elementType": "checkbox",
+          "name": "ot-group-id-4",
+          "id": "ot-group-id-4",
+          "label": "Cookies für Marketingzwecke",
+          "checked": true,
+          "defaultChecked": true,
+          "checkedSource": "checked"
+        }
+      },
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Newsletter abonnieren & 10% Rabatt sichern!",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Newsletter abonnieren & 10% Rabatt sichern!"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": ".OfferAddedAlert-module_button__heeg8 {\n  appearance: none;\n  background: transparent;\n  border: non",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.zooplus.de_2026-01-15T01-41-59-998Z.png",
+  "summary": {
+    "totalPatterns": 3,
+    "score": 27,
+    "riskLevel": "high",
+    "categoryCounts": {
+      "obstruction": 2,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:42:00.512Z",
+  "version": "1.0"
+}

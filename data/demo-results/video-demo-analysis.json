@@ -1,0 +1,59 @@
+{
+  "source": "video-demo-website.html",
+  "url": "file:///C:/Users/moham/Desktop/BachelorArbeit/Dark%20pattern/examples/video-demo-website.html",
+  "summary": {
+    "totalPatterns": 6,
+    "score": 60,
+    "riskLevel": "critical",
+    "categoryCounts": {
+      "urgency": 1,
+      "emotion": 1,
+      "obstruction": 2,
+      "visual": 2
+    }
+  },
+  "detections": [
+    {
+      "type": "Fake Urgency",
+      "severity": "high",
+      "confidence": 0.85,
+      "layer": "text",
+      "snippet": "Today only - offer ends in 2 hours - only 2 items left"
+    },
+    {
+      "type": "Confirmshaming",
+      "severity": "high",
+      "confidence": 0.8,
+      "layer": "text",
+      "snippet": "accept No, I don't want to save money"
+    },
+    {
+      "type": "Preselection",
+      "severity": "medium",
+      "confidence": 0.85,
+      "layer": "dom",
+      "snippet": "Subscribe to our newsletter and personalized marketing emails."
+    },
+    {
+      "type": "Forced Action",
+      "severity": "high",
+      "confidence": 0.85,
+      "layer": "dom",
+      "snippet": "Today only - offer ends in 2 hours - only 2 items left\nCookie and Marketing Consent\n\nWe and our partners use cookies for personalized marketing and tracking. Cl"
+    },
+    {
+      "type": "Misdirection",
+      "severity": "high",
+      "confidence": 0.9,
+      "layer": "visual",
+      "snippet": "No, I don't want to save money"
+    },
+    {
+      "type": "Misdirection",
+      "severity": "high",
+      "confidence": 0.75,
+      "layer": "visual",
+      "snippet": "1 accept button(s) but no decline option"
+    }
+  ]
+}

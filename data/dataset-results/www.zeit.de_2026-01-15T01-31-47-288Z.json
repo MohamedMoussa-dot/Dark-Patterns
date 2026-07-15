@@ -1,0 +1,148 @@
+{
+  "url": "https://www.zeit.de",
+  "timestamp": "2026-01-15T01:31:44.465Z",
+  "category": "news",
+  "metadata": {
+    "title": "DIE ZEIT | Nachrichten, News, Hintergründe und Debatten",
+    "description": "Aktuelle Nachrichten, Kommentare, Analysen und Hintergrundberichte aus Politik, Wirtschaft, Gesellschaft, Wissen, Kultur und Sport lesen Sie bei der ZEIT.",
+    "keywords": "Homepage",
+    "url": "https://www.zeit.de/index"
+  },
+  "detections": [
+    {
+      "type": "Fake Urgency",
+      "category": "urgency",
+      "detectionLayer": "text",
+      "snippet": "Profitieren Sie nur für kurze Zeit von 10 Prozent Rabatt auf Uhren und Schmuck.",
+      "example": "nur für kurze Zeit",
+      "confidence": 0.85,
+      "severity": "high",
+      "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+      "matchCount": 1
+    },
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "3 required account/personal fields detected",
+      "example": "email, email, email",
+      "confidence": 0.75,
+      "severity": "medium",
+      "description": "Multiple account-related or personal information fields are required, potentially forcing unnecessary registration",
+      "details": {
+        "requiredFieldsCount": 3,
+        "fields": [
+          {
+            "type": "email",
+            "name": "email",
+            "label": "E-Mail-Adresse"
+          },
+          {
+            "type": "email",
+            "name": "email",
+            "label": "E-Mail-Adresse"
+          },
+          {
+            "type": "email",
+            "name": "email",
+            "label": "E-Mail-Adresse"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Wohnungsnot: Deutschland schließt sich aus",
+      "example": "Hidden/tiny element: opacity 0, font-size 16px",
+      "confidence": 0.9,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 0,
+        "fontSize": 16,
+        "width": 892,
+        "height": 286.65625
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "urgency": [
+      {
+        "type": "Fake Urgency",
+        "category": "urgency",
+        "detectionLayer": "text",
+        "snippet": "Profitieren Sie nur für kurze Zeit von 10 Prozent Rabatt auf Uhren und Schmuck.",
+        "example": "nur für kurze Zeit",
+        "confidence": 0.85,
+        "severity": "high",
+        "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+        "matchCount": 1
+      }
+    ],
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "3 required account/personal fields detected",
+        "example": "email, email, email",
+        "confidence": 0.75,
+        "severity": "medium",
+        "description": "Multiple account-related or personal information fields are required, potentially forcing unnecessary registration",
+        "details": {
+          "requiredFieldsCount": 3,
+          "fields": [
+            {
+              "type": "email",
+              "name": "email",
+              "label": "E-Mail-Adresse"
+            },
+            {
+              "type": "email",
+              "name": "email",
+              "label": "E-Mail-Adresse"
+            },
+            {
+              "type": "email",
+              "name": "email",
+              "label": "E-Mail-Adresse"
+            }
+          ]
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Wohnungsnot: Deutschland schließt sich aus",
+        "example": "Hidden/tiny element: opacity 0, font-size 16px",
+        "confidence": 0.9,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 0,
+          "fontSize": 16,
+          "width": 892,
+          "height": 286.65625
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.zeit.de_2026-01-15T01-31-46-796Z.png",
+  "summary": {
+    "totalPatterns": 3,
+    "score": 34,
+    "riskLevel": "high",
+    "categoryCounts": {
+      "urgency": 1,
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:31:47.288Z",
+  "version": "1.0"
+}

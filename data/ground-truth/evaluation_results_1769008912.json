@@ -1,0 +1,130 @@
+{
+  "overall": {
+    "precision": 0.6667,
+    "recall": 0.6,
+    "f1_score": 0.6316,
+    "accuracy": 0.65,
+    "tp": 6,
+    "fp": 3,
+    "fn": 4,
+    "tn": 7
+  },
+  "per_type": {
+    "fake_urgency": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1_score": 0.8571,
+      "accuracy": 0.75,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 0
+    },
+    "confirmshaming": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "accuracy": 0.5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "tn": 2
+    },
+    "preselection": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "accuracy": 0.5,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "tn": 2
+    },
+    "forced_action": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "accuracy": 0.75,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "tn": 3
+    },
+    "misdirection": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1_score": 0.8571,
+      "accuracy": 0.75,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "tn": 0
+    }
+  },
+  "results": [
+    {
+      "url": "https://www.nastygal.com/can-you-feel-the-lace-tonight-bodysuit/AGG85953-1.html?color=105",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://bumpboxes.com/",
+      "ground_truth": [
+        "confirmshaming",
+        "fake_urgency",
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection",
+        "preselection"
+      ],
+      "correct": false,
+      "score": 28,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.fabletics.ca/product?id=7941769&psrc=also%5Flove",
+      "ground_truth": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 7,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://bumpboxes.com/",
+      "ground_truth": [
+        "confirmshaming",
+        "fake_urgency",
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection",
+        "preselection"
+      ],
+      "correct": false,
+      "score": 28,
+      "risk_level": "high"
+    }
+  ],
+  "summary": {
+    "total_urls": 5,
+    "successful": 4,
+    "failed": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.eurowings.com",
+  "timestamp": "2026-01-15T01:17:02.623Z",
+  "category": "travel",
+  "metadata": {
+    "title": "Empfehlungen und Informationen zu Reisen mit Eurowings",
+    "description": "Buche deinen Flug und informiere dich über günstige Hotels und Mietwagen sowie weitere attraktive Angebote für deine nächste Reise mit Eurowings.",
+    "keywords": null,
+    "url": "https://www.eurowings.com/de.html"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": ".m-cookie-dropdown.icon{height:100%;pointer-events:none;position:absolute;right:0;top:0;z-index:3}",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": ".m-cookie-dropdown.icon{height:100%;pointer-events:none;position:absolute;right:0;top:0;z-index:3}",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.eurowings.com_2026-01-15T01-17-05-302Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:17:05.902Z",
+  "version": "1.0"
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.check24.de",
+  "timestamp": "2026-01-15T01:24:01.804Z",
+  "category": "services",
+  "metadata": {
+    "title": "CHECK24 | Das Vergleichsportal",
+    "description": "CHECK24 - Das Vergleichsportal: Sparen Sie mit den Vergleichsrechnern für Versicherungen, Kredite, Energie, DSL, Reisen, Flüge und mehr.",
+    "keywords": null,
+    "url": "https://www.check24.de/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Honor Magic 7 Lite",
+      "example": "Hidden/tiny element: opacity 1, font-size 14px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 14,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Honor Magic 7 Lite",
+        "example": "Hidden/tiny element: opacity 1, font-size 14px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 14,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.check24.de_2026-01-15T01-24-05-394Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:24:06.412Z",
+  "version": "1.0"
+}

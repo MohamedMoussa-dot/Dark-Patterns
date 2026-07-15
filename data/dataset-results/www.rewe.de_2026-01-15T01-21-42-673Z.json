@@ -1,0 +1,60 @@
+{
+  "url": "https://www.rewe.de",
+  "timestamp": "2026-01-15T01:21:39.603Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "REWE.de - Deine Startseite für Lebensmittel im Internet!",
+    "description": "Bei REWE.de jede Woche neue Lebensmittel-Angebote in deiner REWE Filiale entdecken. Übrigens: Wir liefern Lebensmittel auch direkt nach Hause! Weiter »",
+    "keywords": null,
+    "url": "https://www.rewe.de/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "REWE Lieferservice  REWE Abholservice  REWE WhatsApp  REWE Innovation  Services für Ge​schäftskunden",
+      "example": "Hidden/tiny element: opacity 1, font-size 20px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 20,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "REWE Lieferservice  REWE Abholservice  REWE WhatsApp  REWE Innovation  Services für Ge​schäftskunden",
+        "example": "Hidden/tiny element: opacity 1, font-size 20px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 20,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.rewe.de_2026-01-15T01-21-42-181Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:21:42.673Z",
+  "version": "1.0"
+}

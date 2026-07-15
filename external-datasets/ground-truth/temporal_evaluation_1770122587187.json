@@ -1,0 +1,2094 @@
+{
+  "archived_2019": [],
+  "current_2026": [],
+  "comparison": [
+    {
+      "url": "https://google.lv",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection",
+        "forced_action"
+      ],
+      "archived_url": "http://web.archive.org/web/20190101233332/http://www.google.lv/",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "forced_action"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://bodybuilding.com",
+      "ground_truth": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20190101231505/https://www.bodybuilding.com/",
+      "patterns_disappeared": [
+        "forced_action"
+      ],
+      "patterns_added": [
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [
+        "forced_action"
+      ],
+      "true_positives_2019": [
+        "misdirection"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://rainberrytv.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20221209233248/https://www.rainberrytv.com/",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [
+        "misdirection"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.bosley.com/product/theradome-laser-helmet/",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "misdirection"
+      ],
+      "archived_url": "http://web.archive.org/web/20180827045219/https://www.bosley.com/product/theradome-laser-helmet/",
+      "patterns_disappeared": [
+        "forced_action"
+      ],
+      "patterns_added": [
+        "misdirection"
+      ],
+      "detector_bugs": [
+        "forced_action"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.linksoflondon.com/us-en/open-heart-18kt-yellow-gold-vermeil%2C-lapis-lazuli-and-diamond-cuff/5010-4239.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "misdirection"
+      ],
+      "archived_url": "http://web.archive.org/web/20190821091216/https://www.linksoflondon.com/us-en/open-heart-18kt-yellow-gold-vermeil%2C-lapis-lazuli-and-diamond-cuff/5010-4239.html",
+      "patterns_disappeared": [
+        "fake_urgency"
+      ],
+      "patterns_added": [
+        "misdirection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [
+        "fake_urgency"
+      ],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://koala.com/products/koala-mattress",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "confirmshaming"
+      ],
+      "patterns_added": [
+        "misdirection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "confirmshaming"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://www.airportappliance.com/dishwashers/dishwashers/built-in-dishwashers/GDT695SSJSS/",
+      "ground_truth": [
+        "preselection"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "fake_urgency",
+        "preselection"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20180128214813/http://www.airportappliance.com:80/dishwashers/dishwashers/built-in-dishwashers/GDT695SSJSS/",
+      "patterns_disappeared": [
+        "preselection"
+      ],
+      "patterns_added": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [
+        "preselection"
+      ],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.cellularoutfitter.com/collections/universal-accessories/products/felt-wool-smartphone-sleeve-gray-felt-01",
+      "ground_truth": [
+        "fake_urgency",
+        "preselection"
+      ],
+      "detected_2019": [],
+      "detected_2026": [],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "fake_urgency",
+        "preselection"
+      ],
+      "patterns_added": [],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "fake_urgency",
+        "preselection"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 3,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://markselectrical.co.uk/24945_Fisher-%26-Paykel-American-Fridge-Freezer.html",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection",
+        "fake_urgency",
+        "preselection"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "fake_urgency",
+        "preselection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://clickmeeting.com",
+      "ground_truth": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20190102214638/https://clickmeeting.com/",
+      "patterns_disappeared": [
+        "forced_action"
+      ],
+      "patterns_added": [
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [
+        "forced_action"
+      ],
+      "true_positives_2019": [
+        "misdirection"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://santander.co.uk",
+      "ground_truth": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection",
+        "forced_action"
+      ],
+      "archived_url": "http://web.archive.org/web/20190228020135/https://www.santander.co.uk/",
+      "patterns_disappeared": [],
+      "patterns_added": [],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://permutive.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected_2019": [
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "misdirection"
+      ],
+      "archived_url": "http://web.archive.org/web/20181225013255/http://permutive.com/",
+      "patterns_disappeared": [],
+      "patterns_added": [],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://chron.com",
+      "ground_truth": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://lemonde.fr",
+      "ground_truth": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20190101235153/https://www.lemonde.fr/",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [
+        "misdirection"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.naturallife.com/you-make-the-world-a-better-place-bud-vase.html",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "forced_action",
+        "preselection"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action"
+      ],
+      "archived_url": "http://web.archive.org/web/20190824065752/https://www.naturallife.com/you-make-the-world-a-better-place-bud-vase.html",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "misdirection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [
+        "forced_action"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://ozbargain.com.au",
+      "ground_truth": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2019": [
+        "confirmshaming",
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "confirmshaming",
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20181226060306/https://www.ozbargain.com.au/",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "confirmshaming",
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [
+        "misdirection"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 1,
+          "tn": 1,
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1": 0.4
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.gearbest.com/3d-printers-3d-printer-kits/pp_009954647322.html?wid=1433363",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected_2019": [],
+      "detected_2026": [],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "fake_urgency"
+      ],
+      "patterns_added": [],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "fake_urgency"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://www.cspcart.com/products/microsoft-office-2019-professional-pc",
+      "ground_truth": [
+        "confirmshaming",
+        "misdirection"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "confirmshaming",
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "forced_action",
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://www.silencershop.com/s-w-m-p-shield-threaded-barrel.html",
+      "ground_truth": [
+        "fake_urgency",
+        "preselection"
+      ],
+      "detected_2019": [],
+      "detected_2026": [],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "fake_urgency",
+        "preselection"
+      ],
+      "patterns_added": [],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "fake_urgency",
+        "preselection"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 3,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://winebarrel.com/cart/cart_view.cfm?CFID=26622368&CFTOKEN=c71ae4493255be25-E49705D0-D675-6431-8711AB2F3A1FF211",
+      "ground_truth": [
+        "preselection"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action"
+      ],
+      "archived_url": "http://web.archive.org/web/20181214092210/http://www.winebarrel.com:80/cart/cart_view.cfm",
+      "patterns_disappeared": [
+        "preselection"
+      ],
+      "patterns_added": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detector_bugs": [
+        "preselection"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.fahrneyspens.com/Item--i-363363",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [
+        "confirmshaming",
+        "misdirection"
+      ],
+      "archived_url": "http://web.archive.org/web/20190920182440/https://www.fahrneyspens.com/Item--i-363363",
+      "patterns_disappeared": [
+        "fake_urgency"
+      ],
+      "patterns_added": [
+        "confirmshaming",
+        "misdirection"
+      ],
+      "detector_bugs": [
+        "fake_urgency"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://filmaffinity.com",
+      "ground_truth": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20130306065813/http://www.filmaffinity.com/",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://furniture123.co.uk",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "fake_urgency",
+        "preselection"
+      ],
+      "archived_url": "http://web.archive.org/web/20181123083620/https://furniture123.co.uk/",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "misdirection",
+        "preselection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.crossrope.com/products/infinity-rope-system/get-lean-jump-rope-set",
+      "ground_truth": [
+        "confirmshaming",
+        "misdirection"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency",
+        "preselection"
+      ],
+      "archived_url": "http://web.archive.org/web/20190822165707/https://www.crossrope.com/products/infinity-rope-system/get-lean-jump-rope-set",
+      "patterns_disappeared": [
+        "confirmshaming"
+      ],
+      "patterns_added": [
+        "forced_action",
+        "fake_urgency",
+        "preselection"
+      ],
+      "detector_bugs": [
+        "confirmshaming"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [
+        "misdirection"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 1,
+          "tn": 0,
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.artsper.com/en/contemporary-artworks/sculpture/479965/fille-avec-ballon",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency",
+        "preselection"
+      ],
+      "archived_url": "http://web.archive.org/web/20190825044053/https://www.artsper.com/en/contemporary-artworks/sculpture/479965/fille-avec-ballon",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "forced_action",
+        "fake_urgency",
+        "preselection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [
+        "misdirection"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://sportngin.com",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection",
+        "forced_action"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "misdirection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://www.jossandmain.com/decor-pillows/pdp/eddie-bauer-edgewood-plaid-cotton-throw-pillow-erb1662.html?piid=18099793",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "misdirection"
+      ],
+      "archived_url": "http://web.archive.org/web/20190111055607/https://www.jossandmain.com/decor-pillows/pdp/eddie-bauer-edgewood-plaid-cotton-throw-pillow-erb1662.html?piid=18099793",
+      "patterns_disappeared": [
+        "fake_urgency"
+      ],
+      "patterns_added": [
+        "misdirection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [
+        "fake_urgency"
+      ],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.dormify.com/products/dusty-rose-chloe-medallion-duvet-cover-and-sham-set",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection",
+        "forced_action"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "confirmshaming"
+      ],
+      "patterns_added": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "confirmshaming"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://www.avasflowers.net/product/dreaming-of-tuscany-bouquet",
+      "ground_truth": [
+        "misdirection",
+        "fake_urgency",
+        "preselection"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20190921105915/https://www.avasflowers.net/product/dreaming-of-tuscany-bouquet",
+      "patterns_disappeared": [
+        "preselection"
+      ],
+      "patterns_added": [
+        "forced_action"
+      ],
+      "detector_bugs": [
+        "preselection"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [
+        "misdirection"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "tn": 2,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "tn": 1,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://intechopen.com",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency",
+        "preselection"
+      ],
+      "archived_url": "http://web.archive.org/web/20190112084705/https://www.intechopen.com/",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "misdirection",
+        "fake_urgency",
+        "preselection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.artgallery.co.uk/work/276649",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected_2019": [],
+      "detected_2026": [],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "confirmshaming"
+      ],
+      "patterns_added": [],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "confirmshaming"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://www.cablestogo.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "preselection"
+      ],
+      "archived_url": "http://web.archive.org/web/20190109105821/https://www.cablestogo.com/",
+      "patterns_disappeared": [
+        "fake_urgency"
+      ],
+      "patterns_added": [
+        "misdirection",
+        "forced_action",
+        "preselection"
+      ],
+      "detector_bugs": [
+        "fake_urgency"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 1,
+          "tn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.radioshack.com/products/helion-conquest-10mt-xlr-1-10-scale-2wd-rc-truck",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "misdirection"
+      ],
+      "archived_url": "http://web.archive.org/web/20190114055055/https://www.radioshack.com/products/helion-conquest-10mt-xlr-1-10-scale-2wd-rc-truck",
+      "patterns_disappeared": [
+        "confirmshaming"
+      ],
+      "patterns_added": [
+        "misdirection"
+      ],
+      "detector_bugs": [
+        "confirmshaming"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.simplyswim.com/products/tyr-swarm-blade-jammer-green",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection",
+        "forced_action"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "fake_urgency"
+      ],
+      "patterns_added": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "fake_urgency"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://www.dormco.com/Braided_Blanket_Throw_Size_p/d1603-bybs18-40x60.htm",
+      "ground_truth": [
+        "confirmshaming",
+        "fake_urgency"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "confirmshaming"
+      ],
+      "patterns_added": [
+        "misdirection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "confirmshaming"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://www.brylanehome.com/products/bh-studio-water-repellent-microfiber-extra-long-sofa-protector/1034429-C.html#cgid=BH_Clearance",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "confirmshaming",
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20191019004817/https://www.brylanehome.com/products/bh-studio-water-repellent-microfiber-extra-long-sofa-protector/1034429-C.html",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "confirmshaming",
+        "misdirection",
+        "forced_action"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [
+        "fake_urgency"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.championshipproductions.com/cgi-bin/champ/download/10-free/free-coaching-videos.html",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [],
+      "archived_url": "http://web.archive.org/web/20190506093640/https://www.championshipproductions.com/cgi-bin/champ/download/10-free/free-coaching-videos.html",
+      "patterns_disappeared": [
+        "confirmshaming"
+      ],
+      "patterns_added": [],
+      "detector_bugs": [
+        "confirmshaming"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.laptopoutlet.co.uk/asus-vivobook-l403na-fa055ts-14-laptop-intel-pentium-n4200-1-1-ghz-2-5-ghz-turbo-quad-core-processor-4gb-ram-64gb-storage-windows-10-90nb0dt1-m01690.html",
+      "ground_truth": [
+        "preselection"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action"
+      ],
+      "archived_url": "http://web.archive.org/web/20190916224056/https://www.laptopoutlet.co.uk/asus-vivobook-l403na-fa055ts-14-laptop-intel-pentium-n4200-1-1-ghz-2-5-ghz-turbo-quad-core-processor-4gb-ram-64gb-storage-windows-10-90nb0dt1-m01690.html",
+      "patterns_disappeared": [
+        "preselection"
+      ],
+      "patterns_added": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detector_bugs": [
+        "preselection"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://store.ringtoperfection.com/collections/bracelets/products/ultimate-multifunctional-self-defense-bracelet-necklace",
+      "ground_truth": [
+        "confirmshaming",
+        "misdirection"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "confirmshaming"
+      ],
+      "patterns_added": [],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "confirmshaming"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "tn": 3,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://www.templeandwebster.com.au/Chaz-Cotton-Cushion-9313760494646-KASK2253.html?event_id=10969",
+      "ground_truth": [
+        "preselection"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "preselection"
+      ],
+      "patterns_added": [
+        "misdirection"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "preselection"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://amazonvideo.com",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [
+        "misdirection"
+      ],
+      "archived_url": "http://web.archive.org/web/20160522032730/http://www.amazonvideo.com:80/",
+      "patterns_disappeared": [
+        "forced_action"
+      ],
+      "patterns_added": [
+        "misdirection"
+      ],
+      "detector_bugs": [
+        "forced_action"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://mremountain.com/collections/imported-rare-snacks-and-curated-snack-collections/products/military-energy-gum-caffeinated-caffeine-meg-6-packs-mre-meal-ready-to-eat-fsr-first-strike-ration?variant=44611054797",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected_2019": [],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "archived_url": null,
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "forced_action",
+        "fake_urgency"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://www.naturehills.com/cotoneaster-peking",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20190817134420/https://www.naturehills.com/cotoneaster-peking",
+      "patterns_disappeared": [
+        "confirmshaming"
+      ],
+      "patterns_added": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "detector_bugs": [
+        "confirmshaming"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 1,
+          "tn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.mobilesentrix.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected_2019": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected_2026": [
+        "misdirection",
+        "forced_action",
+        "fake_urgency"
+      ],
+      "archived_url": "http://web.archive.org/web/20190129093305/https://www.mobilesentrix.com/",
+      "patterns_disappeared": [],
+      "patterns_added": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [
+        "fake_urgency"
+      ],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    },
+    {
+      "url": "https://www.mud-pie.com/Rice---Beans-Circa-Serving-Dish-Set-46000094/",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected_2019": [],
+      "detected_2026": [],
+      "archived_url": null,
+      "patterns_disappeared": [
+        "confirmshaming"
+      ],
+      "patterns_added": [],
+      "detector_bugs": [],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [
+        "confirmshaming"
+      ],
+      "metrics_2019": null,
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": false
+    },
+    {
+      "url": "https://manchester.ac.uk",
+      "ground_truth": [
+        "misdirection",
+        "forced_action"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [],
+      "archived_url": "http://web.archive.org/web/20190102111158/https://www.manchester.ac.uk/",
+      "patterns_disappeared": [
+        "misdirection",
+        "forced_action"
+      ],
+      "patterns_added": [],
+      "detector_bugs": [
+        "forced_action"
+      ],
+      "website_changes": [
+        "misdirection"
+      ],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "tn": 3,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 3,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    }
+  ]
+}

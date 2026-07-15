@@ -1,0 +1,87 @@
+{
+  "url": "https://www.stackoverflow.com",
+  "timestamp": "2026-01-15T01:36:21.343Z",
+  "category": "services",
+  "metadata": {
+    "title": "Newest Questions - Stack Overflow",
+    "description": "Stack Overflow | The World’s Largest Online Community for Developers",
+    "keywords": null,
+    "url": "https://stackoverflow.com/questions"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Stack Overflow\n        \n    \n\n    \n    \n            help\n            chat\n    \n\n                    \n                    \n                            ",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Stack Overflow\n        \n    \n\n    \n    \n            help\n            chat\n    \n\n                    \n                    \n                            \n        \n    \n\n                            \n     "
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "5 accept button(s) but no decline option",
+      "example": "Missing decline option",
+      "confidence": 0.75,
+      "severity": "high",
+      "description": "Page presents accept/agree options but no clear decline or reject option, misleading users about their choices",
+      "details": {
+        "acceptButtonCount": 5,
+        "declineButtonCount": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Stack Overflow\n        \n    \n\n    \n    \n            help\n            chat\n    \n\n                    \n                    \n                            ",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Stack Overflow\n        \n    \n\n    \n    \n            help\n            chat\n    \n\n                    \n                    \n                            \n        \n    \n\n                            \n     "
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "5 accept button(s) but no decline option",
+        "example": "Missing decline option",
+        "confidence": 0.75,
+        "severity": "high",
+        "description": "Page presents accept/agree options but no clear decline or reject option, misleading users about their choices",
+        "details": {
+          "acceptButtonCount": 5,
+          "declineButtonCount": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.stackoverflow.com_2026-01-15T01-36-23-960Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 19,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:36:24.291Z",
+  "version": "1.0"
+}

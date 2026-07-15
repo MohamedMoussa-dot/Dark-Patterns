@@ -1,0 +1,60 @@
+{
+  "url": "https://wizzair.com",
+  "timestamp": "2026-01-15T01:17:21.716Z",
+  "category": "travel",
+  "metadata": {
+    "title": "Wizz Air | Cheap Flights | Find the Best Flight Deals",
+    "description": "Find and book the cheapest flight deals with Europe’s fastest-growing ultra-low-cost airline. Flights, accommodation, and car rentals – all in one place.",
+    "keywords": "cheap flights, Wizz Air, cheap flight tickets, cheap flights Europe, wizz air flights, cheap flights 2017, cheap flights anywhere, cheap flights online, flight ticket booking, flight tickets cheap, cheap flights deals, cheap flights websites, cheap flights one way, flight tickets offers, wizz air offers, wizz air website, wizz air Facebook, wizz air twitter, wizz air vs Ryanair",
+    "url": "https://www.wizzair.com/en-gb"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "WINTER WONDERS\n\nfrom\n€19.99\n\nEmbrace crisp mountain air and snowy landscapes — travel until February",
+      "example": "Hidden/tiny element: opacity 0, font-size 16px",
+      "confidence": 0.9,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 0,
+        "fontSize": 16,
+        "width": 1376,
+        "height": 315
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "WINTER WONDERS\n\nfrom\n€19.99\n\nEmbrace crisp mountain air and snowy landscapes — travel until February",
+        "example": "Hidden/tiny element: opacity 0, font-size 16px",
+        "confidence": 0.9,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 0,
+          "fontSize": 16,
+          "width": 1376,
+          "height": 315
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\wizzair.com_2026-01-15T01-17-23-978Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:17:26.110Z",
+  "version": "1.0"
+}

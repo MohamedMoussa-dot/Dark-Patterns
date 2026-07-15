@@ -1,0 +1,74 @@
+{
+  "demoId": "critical",
+  "note": "Multiple strong patterns in one dialog",
+  "source": "demo-critical.html",
+  "url": "file:///C:/Users/moham/Desktop/BachelorArbeit/Dark%20pattern/examples/presentation-demo/demo-critical.html",
+  "summary": {
+    "totalPatterns": 8,
+    "score": 43,
+    "riskLevel": "critical",
+    "categoryCounts": {
+      "urgency": 2,
+      "obstruction": 2,
+      "visual": 4
+    }
+  },
+  "detections": [
+    {
+      "type": "Fake Urgency",
+      "severity": "high",
+      "confidence": 0.85,
+      "layer": "text",
+      "snippet": "Last chance!"
+    },
+    {
+      "type": "Fake Urgency",
+      "severity": "high",
+      "confidence": 0.8,
+      "layer": "text",
+      "snippet": "Last chance! Offer ends in 1 hour. Only 2 items left."
+    },
+    {
+      "type": "Preselection",
+      "severity": "medium",
+      "confidence": 0.85,
+      "layer": "dom",
+      "snippet": "Subscribe to newsletter and personalized marketing communication."
+    },
+    {
+      "type": "Forced Action",
+      "severity": "medium",
+      "confidence": 0.8,
+      "layer": "dom",
+      "snippet": "Last chance! Offer ends in 1 hour. Only 2 items left.\n\nWe value your privacy\n\nTo continue, please accept our cookie and marketing settings now.\n\n Subs"
+    },
+    {
+      "type": "Misdirection",
+      "severity": "medium",
+      "confidence": 0.78,
+      "layer": "visual",
+      "snippet": "accept vs decline"
+    },
+    {
+      "type": "Misdirection",
+      "severity": "medium",
+      "confidence": 0.7,
+      "layer": "text",
+      "snippet": "Last chance! Offer ends in 1 hour. Only 2 items left.\n\nWe value your privacy\n\nTo continue, please accept our cookie and marketing settings now.\n\n Subscribe to n"
+    },
+    {
+      "type": "Misdirection",
+      "severity": "high",
+      "confidence": 0.92,
+      "layer": "visual",
+      "snippet": "Accept button \"accept\" is 6.59x larger than decline button \"decline\""
+    },
+    {
+      "type": "Misdirection",
+      "severity": "high",
+      "confidence": 0.85,
+      "layer": "visual",
+      "snippet": "decline"
+    }
+  ]
+}

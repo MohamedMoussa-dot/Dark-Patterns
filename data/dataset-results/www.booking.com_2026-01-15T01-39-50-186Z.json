@@ -1,0 +1,60 @@
+{
+  "url": "https://www.booking.com/flights",
+  "timestamp": "2026-01-15T01:39:47.248Z",
+  "category": "travel",
+  "metadata": {
+    "title": "Find cheap flights & plane tickets | Booking.com",
+    "description": "Book airline tickets, discover cheap flights & airfare, compare prices, and search for flight deals. Plus, stay flexible and book with no hidden fees.",
+    "keywords": null,
+    "url": "https://www.booking.com/flights/index.en-gb.html?label=gen173nr-10EgdmbGlnaHRzKIICOOgHSDNYBGg7iAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALYiqHLBsACAdICJDJjN2QxNTJjLWZlODEtNDg1YS05ZTQxLWU0OTM3MGM3YTg4NtgCAeACAQ&sid=3e53ba7b5acd7186bef3043eeaceec26&keep_landing=1&"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Economy\nPremium economy\nBusiness\nFirst class",
+      "example": "Hidden/tiny element: opacity 0, font-size 14px",
+      "confidence": 0.9,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 0,
+        "fontSize": 14,
+        "width": 76.71875,
+        "height": 20
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Economy\nPremium economy\nBusiness\nFirst class",
+        "example": "Hidden/tiny element: opacity 0, font-size 14px",
+        "confidence": 0.9,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 0,
+          "fontSize": 14,
+          "width": 76.71875,
+          "height": 20
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.booking.com_2026-01-15T01-39-49-629Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:39:50.186Z",
+  "version": "1.0"
+}

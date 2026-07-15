@@ -1,0 +1,60 @@
+{
+  "url": "https://www.douglas.de",
+  "timestamp": "2026-01-15T01:42:29.518Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Online-Parfümerie ✔️ Parfum & Kosmetik kaufen | DOUGLAS",
+    "description": "Online-Parfümerie DOUGLAS ❤️ Beauty-Trends ❤️ Versandkostenfrei ab 34,95 € ✓ Gratis-Proben ab 10 € ✓ Bis zu 3.000 TOP-Marken ➽ DOUGLAS!",
+    "keywords": null,
+    "url": "https://www.douglas.de/de"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "window.utag_cfg_ovrd = { noview: true };",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "window.utag_cfg_ovrd = { noview: true };",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.douglas.de_2026-01-15T01-42-32-228Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:42:32.687Z",
+  "version": "1.0"
+}

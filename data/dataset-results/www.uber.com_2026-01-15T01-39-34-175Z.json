@@ -1,0 +1,95 @@
+{
+  "url": "https://www.uber.com",
+  "timestamp": "2026-01-15T01:39:31.058Z",
+  "category": "services",
+  "metadata": {
+    "title": "Earn Money by Driving or Get a Ride Now | Uber Germany",
+    "description": "Get a ride in minutes. Or become a driver and earn money on your schedule. Uber is finding you better ways to move, work, and succeed in Germany.",
+    "keywords": null,
+    "url": "https://www.uber.com/de/en/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "We use cookies\n\nClick “Accept” to enable Uber to use cookies to personalize this site, and to deliver ads and measure their effectiveness on other app",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "We use cookies\n\nClick “Accept” to enable Uber to use cookies to personalize this site, and to deliver ads and measure their effectiveness on other apps and websites, including social media. Customize "
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"sign up\" is 2604.38x larger than decline button \"close\"",
+      "example": "Size ratio: 2604.38x, Font ratio: 0.88x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "sign up",
+        "declineButton": "close",
+        "sizeRatio": "2604.38",
+        "fontSizeRatio": "0.88",
+        "acceptArea": 2604,
+        "declineArea": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "We use cookies\n\nClick “Accept” to enable Uber to use cookies to personalize this site, and to deliver ads and measure their effectiveness on other app",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "We use cookies\n\nClick “Accept” to enable Uber to use cookies to personalize this site, and to deliver ads and measure their effectiveness on other apps and websites, including social media. Customize "
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"sign up\" is 2604.38x larger than decline button \"close\"",
+        "example": "Size ratio: 2604.38x, Font ratio: 0.88x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "sign up",
+          "declineButton": "close",
+          "sizeRatio": "2604.38",
+          "fontSizeRatio": "0.88",
+          "acceptArea": 2604,
+          "declineArea": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.uber.com_2026-01-15T01-39-33-690Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 22,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:39:34.175Z",
+  "version": "1.0"
+}

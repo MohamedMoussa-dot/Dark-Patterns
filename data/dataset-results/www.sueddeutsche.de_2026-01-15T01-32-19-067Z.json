@@ -1,0 +1,60 @@
+{
+  "url": "https://www.sueddeutsche.de",
+  "timestamp": "2026-01-15T01:32:16.130Z",
+  "category": "news",
+  "metadata": {
+    "title": "Aktuelle Nachrichten und Kommentare - SZ.de",
+    "description": "Nachrichten aus Deutschland und aller Welt mit Kommentaren und Hintergrundberichten.",
+    "keywords": "Homepage, Süddeutsche Zeitung",
+    "url": "https://www.sueddeutsche.de/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": ".css-gwof2t{display:none;}@media screen and (min-width: 1280px){.css-gwof2t{display:block;}}",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": ".css-gwof2t{display:none;}@media screen and (min-width: 1280px){.css-gwof2t{display:block;}}",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.sueddeutsche.de_2026-01-15T01-32-18-591Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:32:19.067Z",
+  "version": "1.0"
+}

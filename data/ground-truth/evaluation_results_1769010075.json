@@ -1,0 +1,631 @@
+{
+  "overall": {
+    "precision": 0.2692,
+    "recall": 0.4468,
+    "f1_score": 0.336,
+    "accuracy": 0.6227,
+    "tp": 21,
+    "fp": 57,
+    "fn": 26,
+    "tn": 116
+  },
+  "per_type": {
+    "fake_urgency": {
+      "precision": 0.5714,
+      "recall": 0.2857,
+      "f1_score": 0.381,
+      "accuracy": 0.4091,
+      "tp": 8,
+      "fp": 6,
+      "fn": 20,
+      "tn": 10
+    },
+    "confirmshaming": {
+      "precision": 0.3333,
+      "recall": 0.25,
+      "f1_score": 0.2857,
+      "accuracy": 0.8864,
+      "tp": 1,
+      "fp": 2,
+      "fn": 3,
+      "tn": 38
+    },
+    "preselection": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "accuracy": 0.9545,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "tn": 42
+    },
+    "forced_action": {
+      "precision": 0.2,
+      "recall": 0.5714,
+      "f1_score": 0.2963,
+      "accuracy": 0.5682,
+      "tp": 4,
+      "fp": 16,
+      "fn": 3,
+      "tn": 21
+    },
+    "misdirection": {
+      "precision": 0.2051,
+      "recall": 1.0,
+      "f1_score": 0.3404,
+      "accuracy": 0.2955,
+      "tp": 8,
+      "fp": 31,
+      "fn": 0,
+      "tn": 5
+    }
+  },
+  "results": [
+    {
+      "url": "https://www.manscaped.com/",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.poolsupplies.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 31,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://stetson.eu/en/newberg-vitafelt-traveller-hat-hat-anthracite-70889-1?nosto=frontpage-nosto-1",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://www.sportsmansoutdoorsuperstore.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://www.first4magnets.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.mightydeals.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.timepiece.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 23,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.bhphotovideo.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.adidas.fi/sc-premiere-shoes/CG6239.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://wacom.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 15,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.loefflerrandall.com/celeste-vl-marigold.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.jrcigars.com/jr-plus-terms-and-conditions.html",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected": [
+        "confirmshaming",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 27,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.dynastynerds.com/product-category/apparel/",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.saltlife.com/sale/metal-seas-slx-uvapor-long-sleeve-pocket-tee-slm6034.html",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "confirmshaming",
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 47,
+      "risk_level": "critical"
+    },
+    {
+      "url": "https://mamastar.jp",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 23,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://ub.edu",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection",
+        "preselection"
+      ],
+      "correct": false,
+      "score": 40,
+      "risk_level": "critical"
+    },
+    {
+      "url": "https://www.gardner-white.com/product/125477-laguna-grey-twin-over-twin-bunk-bed",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 34,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.emmacloth.com/Heather-Grey-Contrast-Mesh-Raglan-Sleeve-Striped-Hem-T-shirt-p-336973-cat-1738.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.theinsolestore.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 33,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.americangirl.com/shop/ag/dolls/girl-of-the-year-blaire/blaire-doll-book-accessories-05bun19",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.mackspw.com/Avery-Double-Loop-Game-Call-Lanyard",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://www.dresscodeclothing.com/p/new-balance-unisex-baby-kj888v1i-kids-shoes-1343075/silver-minkrainbow",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://southerntide.com/products/backrush-stripe-intercoastal-performance-shirt",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "misdirection",
+        "preselection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.gartnerstudios.com/with-god-is-wisdom-might-journal-with-ribbon-gross-bookmark.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://1password.com",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://www.universitycoop.com/Tommy-Bahama-Ladies-Texas-Longhorns-Winning-Streak-Full-Zip-Jacket",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.candywarehouse.com/sale/jelly-belly-10-flavor-jelly-beans-pyramid-packs-240-piece-box/",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 26,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://virginmedia.com",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "http://oxolloxo.kraftly.com/product/printed-maternity-printed-tunic-1482244288soq",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false,
+      "score": 0,
+      "risk_level": "safe"
+    },
+    {
+      "url": "https://www.cases.com/apple-iphone-6-plus-iphone-6s-plus-iphone-7-plus-iphone-8-plus-incipio-kate-spade-new-york-protective-hardshell-case-dream-floral-cream-rose-dew-tech-pink-sand-black-gold-foil/",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "confirmshaming",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 25,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://buymyweedonline.ca/product/round-glass-bowl-14mm-assorted-colours/",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://blade-city.com/products/closeout-free-lighter-knife",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "fake_urgency",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 23,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.6pm.com/p/lacoste-flamme-short-sleeve-regular-fit-jersey-semi-fancy-collar-inkwell-flour-navy-blue/product/9095736/color/768857",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 11,
+      "risk_level": "low"
+    },
+    {
+      "url": "https://amazon.jobs",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.replacements.com/p/homer-laughlin-fiesta-entertaining-and-baking-sets-3-pc-bright-baking-bowl-set-119-8/hlcfiese/111876471",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.voylla.com/products/oxidized-jhumka-earrings-with-mirrors",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 19,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.lashkaraa.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://iadb.org",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://statista.com",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": true,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://www.us.rains.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 22,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://primis.tech",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected": [
+        "fake_urgency",
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 36,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.gogroopie.com/deal/1sgu69k16u6/6_Luxury_Bags_Set___4_Colours",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 27,
+      "risk_level": "high"
+    },
+    {
+      "url": "https://www.jaanuu.com/products/melody-lab-coat/white",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 14,
+      "risk_level": "medium"
+    },
+    {
+      "url": "https://hydrobuilder.com/high-rise-3-x-4-multi-chamber-led-perpetual-harvest-soil-grow-tent-kit.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false,
+      "score": 21,
+      "risk_level": "medium"
+    }
+  ],
+  "summary": {
+    "total_urls": 50,
+    "successful": 44,
+    "failed": 6
+  }
+}

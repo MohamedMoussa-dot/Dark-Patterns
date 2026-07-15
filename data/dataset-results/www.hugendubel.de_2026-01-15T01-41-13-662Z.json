@@ -1,0 +1,60 @@
+{
+  "url": "https://www.hugendubel.de",
+  "timestamp": "2026-01-15T01:41:10.639Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Buchhandlung Hugendubel: Online Medien- und Buchversand",
+    "description": "Buchhandlung Hugendubel: Über 15 Mio. Artikel - Bücher versandkostenfrei online bestellen - Lieferung auch in die Filiale",
+    "keywords": null,
+    "url": "https://www.hugendubel.de/de"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Schließen\n            \n            \n                Zurücksetzen\n            \n            \n         ",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Schließen\n            \n            \n                Zurücksetzen\n            \n            \n         ",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.hugendubel.de_2026-01-15T01-41-13-206Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:41:13.662Z",
+  "version": "1.0"
+}

@@ -1,0 +1,60 @@
+{
+  "demoId": "medium",
+  "note": "Preselection + urgency text",
+  "source": "demo-medium.html",
+  "url": "file:///C:/Users/moham/Desktop/BachelorArbeit/Dark%20pattern/examples/presentation-demo/demo-medium.html",
+  "summary": {
+    "totalPatterns": 6,
+    "score": 37,
+    "riskLevel": "high",
+    "categoryCounts": {
+      "urgency": 2,
+      "obstruction": 2,
+      "visual": 2
+    }
+  },
+  "detections": [
+    {
+      "type": "Fake Urgency",
+      "severity": "high",
+      "confidence": 0.85,
+      "layer": "text",
+      "snippet": "today only"
+    },
+    {
+      "type": "Fake Urgency",
+      "severity": "high",
+      "confidence": 0.8,
+      "layer": "text",
+      "snippet": "Offer ends in 2 hours. Please choose your consent option."
+    },
+    {
+      "type": "Preselection",
+      "severity": "medium",
+      "confidence": 0.85,
+      "layer": "dom",
+      "snippet": "I want to subscribe to marketing newsletter offers."
+    },
+    {
+      "type": "Forced Action",
+      "severity": "medium",
+      "confidence": 0.8,
+      "layer": "dom",
+      "snippet": "today only\nCookie Consent\n\nLimited time offer: premium features today only.\n\nOffer ends in 2 hours. Please choose your consent option.\n\n I want to sub"
+    },
+    {
+      "type": "Misdirection",
+      "severity": "medium",
+      "confidence": 0.78,
+      "layer": "visual",
+      "snippet": "accept vs decline"
+    },
+    {
+      "type": "Misdirection",
+      "severity": "medium",
+      "confidence": 0.7,
+      "layer": "text",
+      "snippet": "today only\nCookie Consent\n\nLimited time offer: premium features today only.\n\nOffer ends in 2 hours. Please choose your consent option.\n\n I want to subscribe to "
+    }
+  ]
+}

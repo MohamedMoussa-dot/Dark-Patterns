@@ -1,0 +1,60 @@
+{
+  "url": "https://www.bahn.de",
+  "timestamp": "2026-01-15T01:37:23.239Z",
+  "category": "travel",
+  "metadata": {
+    "title": "DB Fahrplan, Auskunft, Tickets, informieren und buchen - Deutsche Bahn",
+    "description": "Deutsche Bahn: bahn.de - Ihr Mobilitätsportal für Reisen mit der Bahn. Deutschlands beliebtestes Reise- und Mobilitätsportal: Auskunft, Bahnfahrkarten, Online-Tickets, Länder-Tickets,  günstige Angebote rund um Urlaub und Reisen.",
+    "keywords": null,
+    "url": "https://www.bahn.de/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "ItalianoCambiare la lingua:  Italiano",
+      "example": "Hidden/tiny element: opacity 1, font-size 14px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 14,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "ItalianoCambiare la lingua:  Italiano",
+        "example": "Hidden/tiny element: opacity 1, font-size 14px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 14,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.bahn.de_2026-01-15T01-37-25-829Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:37:26.293Z",
+  "version": "1.0"
+}

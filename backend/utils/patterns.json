@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Fake Urgency",
+    "category": "urgency",
+    "detectionLayer": "text",
+    "regex": "(only\\s+\\d+\\s+(item|left|remaining|spot|seat|room|place|ticket|seat[s]?)\\b)|(only\\s+\\d+\\s+(available|in\\s+stock|remaining)\\b)|(offer\\s+(ends|expires)\\b)|(sale\\s+ends\\s+in\\s+\\d+\\s+(minutes?|hours?|days?)\\b)|(ends\\s+in\\s+\\d+\\s+(minutes?|hours?|days?)\\b)|(limited\\s+time\\s+(offer|deal)?\\b)|(last\\s+chance\\b)|(hurry(\\s+up)?\\b)|(act\\s+now\\b)|(time\\s+is\\s+running\\s+out\\b)|(deal\\s+ends\\s+soon\\b)|(today\\s+only\\b)|(nur\\s+noch\\s+\\d+\\s+(artikel|stück|pl(ä|ae)tze|tickets?)\\s+(auf\\s+lager|verfügbar)\\b)|(nur\\s+noch\\s+(wenige|einige)\\s+(artikel|plätze|tickets)\\b)|(angebot\\s+endet\\s+in\\s+\\d+\\s+(minuten?|stunden?|tagen?)\\b)|(endet\\s+in\\s+\\d+\\s+(minuten?|stunden?|tagen?)\\b)|(nur\\s+heute\\b)|(nur\\s+für\\s+kurze\\s+zeit\\b)|(letzte\\s+chance\\b)|(jetzt\\s+sofort\\b)",
+    "description": "Creates a false sense of time pressure (e.g. countdowns, \"only X left\", \"deal ends in X minutes\" / \"nur noch X Artikel auf Lager\", \"Angebot endet in X Stunden\") to push users into quick decisions",
+    "severity": "high",
+    "severityReason": "Time pressure tactics exploit cognitive biases and reduce rational decision-making (Gray et al., 2018)"
+  },
+  {
+    "name": "Confirmshaming",
+    "category": "emotion",
+    "detectionLayer": "text",
+    "regex": "(no\\s*,?\\s*thanks\\b.*(i'?ll\\s+pay\\s+full|i\\s+hate\\s+saving|i\\s+don.?t\\s+like\\s+saving|i\\s+like\\s+paying\\s+more))|(i\\s+hate\\s+saving\\s+money\\b)|(i'?ll\\s+pay\\s+full\\s+price\\b)|(no\\s*,?\\s*i\\s+don.?t\\s+want\\s+to\\s+save\\b)|(no\\s*,?\\s*i\\s+don.?t\\s+want\\s+this\\b)|(no\\s*,?\\s*i\\s+don.?t\\s+care\\b)|(no\\s*,?\\s*i'?m\\s+not\\s+interested\\b.*(saving|discount|offer))|(continue\\s+without\\s+(saving|discount|protection|security))|(nah\\s*,?\\s*i.?m\\s+good\\b.*(without|paying\\s+full))|(no\\s+thanks\\b.*(i'?ll\\s+miss\\s+out|i\\s+like\\s+overpaying))|(nein\\s*,?\\s*ich\\s+(möchte\\s+kein\\s+geld\\s+sparen|will\\s+kein\\s+geld\\s+sparen)\\b)|(ich\\s+verzichte\\s+auf\\s+den\\s+rabatt\\b)|(nein\\s*,?\\s*ich\\s+verzichte\\s+auf\\s+(angebot|rabatt|ersparnis)\\b)|(nein\\s*,?\\s*ich\\s+möchte\\s+nicht\\s+sparen\\b)|(ich\\s+hasse\\s+sparen\\b)|(nein\\s*danke\\s*,?\\s*ich\\s+bezahle\\s+lieber\\s+den\\s+vollen\\s+preis\\b)|(nein\\s*,?\\s*ich\\s+interessiere\\s+mich\\s+nicht\\s+für\\s+exklusive\\s+inhalte\\b)",
+    "description": "Negative or guilt-inducing opt-out text (especially on buttons) that shames users for declining an offer (e.g. \"No, I hate saving money\" / \"Nein, ich möchte kein Geld sparen\", \"Ich verzichte auf den Rabatt\")",
+    "severity": "high",
+    "severityReason": "Emotional manipulation through guilt and shame has measurable psychological impact (Luguri & Strahilevitz, 2021)"
+  },
+  {
+    "name": "Preselection",
+    "category": "obstruction",
+    "detectionLayer": "dom",
+    "description": "Options that are pre-checked or pre-selected to trick users into purchases or subscriptions they may not want",
+    "severity": "medium",
+    "severityReason": "Structural obstruction that manipulates defaults without emotional exploitation (Mathur et al., 2019)",
+    "domChecks": {
+      "checkboxes": ["newsletter", "subscribe", "marketing", "consent", "terms", "insurance", "warranty", "protection"],
+      "radioButtons": true,
+      "selectOptions": true
+    }
+  },
+  {
+    "name": "Forced Action",
+    "category": "obstruction",
+    "detectionLayer": "dom",
+    "description": "Forcing users to create accounts or provide unnecessary information before completing actions",
+    "severity": "medium",
+    "severityReason": "Interface obstruction that reduces user autonomy but does not exploit psychological vulnerabilities (Gray et al., 2018)",
+    "domChecks": {
+      "requiredFields": ["email", "phone", "account", "registration", "signup"],
+      "blockingModals": true
+    }
+  },
+  {
+    "name": "Misdirection",
+    "category": "visual",
+    "detectionLayer": "visual",
+    "description": "Visual tricks that manipulate attention through design (highlighted accept buttons, hidden decline options, confusing layouts)",
+    "severity": "high",
+    "severityReason": "Visual manipulation exploits perceptual biases and attention mechanisms (Mathur et al., 2019; Bösch et al., 2016)",
+    "visualChecks": {
+      "buttonSizeDisparity": true,
+      "colorContrast": true,
+      "visualHierarchy": true,
+      "hiddenElements": true
+    }
+  }
+]

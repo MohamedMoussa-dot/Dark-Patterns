@@ -1,0 +1,58 @@
+{
+  "archived_2019": [],
+  "current_2026": [],
+  "comparison": [
+    {
+      "url": "https://g-ro.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected_2019": [
+        "misdirection"
+      ],
+      "detected_2026": [],
+      "archived_url": "http://web.archive.org/web/20190620001618/https://g-ro.com/",
+      "patterns_disappeared": [
+        "fake_urgency"
+      ],
+      "patterns_added": [],
+      "detector_bugs": [
+        "fake_urgency"
+      ],
+      "website_changes": [],
+      "true_positives_2019": [],
+      "false_negatives_persistent": [],
+      "metrics_2019": {
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "metrics_2026": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "per_pattern": {}
+      },
+      "has_archive": true
+    }
+  ],
+  "metadata": {
+    "total_urls": 203,
+    "completed_urls": 203,
+    "interrupted": false,
+    "timestamp": 1770578457264
+  }
+}

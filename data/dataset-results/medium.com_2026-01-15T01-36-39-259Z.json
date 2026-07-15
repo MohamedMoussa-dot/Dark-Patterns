@@ -1,0 +1,60 @@
+{
+  "url": "https://medium.com",
+  "timestamp": "2026-01-15T01:36:36.669Z",
+  "category": "news",
+  "metadata": {
+    "title": "Medium: Read and write stories.",
+    "description": "On Medium, anyone can share insightful perspectives, useful knowledge, and life wisdom with the world.",
+    "keywords": null,
+    "url": "https://medium.com/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": ".e{display:none}.bo{margin:0 64px}.cp{display:inline-block}.du{margin:75px 64px 0}.dz{margin-bottom:",
+      "example": "Hidden/tiny element: opacity 1, font-size 16px",
+      "confidence": 0.7,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 16,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": ".e{display:none}.bo{margin:0 64px}.cp{display:inline-block}.du{margin:75px 64px 0}.dz{margin-bottom:",
+        "example": "Hidden/tiny element: opacity 1, font-size 16px",
+        "confidence": 0.7,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 16,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\medium.com_2026-01-15T01-36-38-922Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 11,
+    "riskLevel": "low",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:36:39.259Z",
+  "version": "1.0"
+}

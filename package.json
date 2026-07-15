@@ -1,0 +1,55 @@
+{
+  "name": "darkpattern-detector",
+  "version": "1.0.0",
+  "description": "A tool to detect dark patterns on websites using web scraping and pattern detection",
+  "type": "module",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "npm test -- --watch",
+    "test:server": "node backend/test-server.js",
+    "analyze": "node backend/cli.js",
+    "batch": "node backend/cli.js --batch data/sites.json",
+    "demo:host": "node examples/demo-static-server.mjs",
+    "demo:video": "node examples/run-video-demo-analysis.mjs",
+    "demo:present": "node examples/presentation-demo/run-demo.mjs",
+    "dataset": "node backend/dataset-analysis.js",
+    "evaluate": "node backend/evaluation/run-evaluation.js",
+    "thesis:report": "node -e \"import('./backend/evaluation/thesisReport.js').then(m => { const fs = require('fs'); const latest = fs.readdirSync('./data/results').filter(f => f.startsWith('evaluation_')).sort().pop(); m.generateThesisReport('./data/results/' + latest); })\"",
+    "postinstall": "echo '\n✓ Installation complete! Run npm start to begin.\n'"
+  },
+  "keywords": [
+    "dark-patterns",
+    "web-scraping",
+    "puppeteer",
+    "ux",
+    "deceptive-design",
+    "thesis",
+    "research"
+  ],
+  "author": "Dark Pattern Detector Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/darkpattern-detector"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=7.0.0"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "csv-stringify": "^6.6.0",
+    "dotenv": "^16.3.1",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "puppeteer": "^21.5.2",
+    "sql.js": "^1.10.3"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2"
+  }
+}

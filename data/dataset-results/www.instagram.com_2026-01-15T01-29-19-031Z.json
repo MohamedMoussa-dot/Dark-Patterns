@@ -1,0 +1,89 @@
+{
+  "url": "https://www.instagram.com",
+  "timestamp": "2026-01-15T01:29:16.557Z",
+  "category": "social",
+  "metadata": {
+    "title": "Instagram",
+    "description": "Create an account or log in to Instagram – Share what you're into with the people who get you.",
+    "keywords": null,
+    "url": "https://www.instagram.com/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Afrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Afrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortug"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "3 accept buttons vs 1 decline button(s)",
+      "example": "Button count ratio: 3.0:1",
+      "confidence": 0.72,
+      "severity": "medium",
+      "description": "Significantly more accept options than decline options, creating visual bias toward acceptance",
+      "details": {
+        "acceptButtonCount": 3,
+        "declineButtonCount": 1,
+        "ratio": "3.00"
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Afrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Afrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortug"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "3 accept buttons vs 1 decline button(s)",
+        "example": "Button count ratio: 3.0:1",
+        "confidence": 0.72,
+        "severity": "medium",
+        "description": "Significantly more accept options than decline options, creating visual bias toward acceptance",
+        "details": {
+          "acceptButtonCount": 3,
+          "declineButtonCount": 1,
+          "ratio": "3.00"
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.instagram.com_2026-01-15T01-29-18-715Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 15,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:29:19.031Z",
+  "version": "1.0"
+}

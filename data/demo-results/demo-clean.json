@@ -1,0 +1,13 @@
+{
+  "demoId": "clean",
+  "note": "Baseline without manipulative defaults",
+  "source": "demo-clean.html",
+  "url": "file:///C:/Users/moham/Desktop/BachelorArbeit/Dark%20pattern/examples/presentation-demo/demo-clean.html",
+  "summary": {
+    "totalPatterns": 0,
+    "score": 0,
+    "riskLevel": "safe",
+    "categoryCounts": {}
+  },
+  "detections": []
+}

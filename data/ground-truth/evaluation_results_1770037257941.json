@@ -1,0 +1,572 @@
+{
+  "overall": {
+    "precision": 0.3939393939393939,
+    "recall": 0.45614035087719296,
+    "f1_score": 0.4227642276422764,
+    "accuracy": 0.716,
+    "tp": 26,
+    "fp": 40,
+    "fn": 31,
+    "tn": 153
+  },
+  "per_type": {
+    "fake_urgency": {
+      "precision": 0.625,
+      "recall": 0.3225806451612903,
+      "f1_score": 0.425531914893617,
+      "accuracy": 0.46,
+      "tp": 10,
+      "fp": 6,
+      "fn": 21,
+      "tn": 13
+    },
+    "confirmshaming": {
+      "precision": 0.2,
+      "recall": 0.25,
+      "f1_score": 0.22222222222222224,
+      "accuracy": 0.86,
+      "tp": 1,
+      "fp": 4,
+      "fn": 3,
+      "tn": 42
+    },
+    "preselection": {
+      "precision": 0.0,
+      "recall": 0,
+      "f1_score": 0,
+      "accuracy": 0.98,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 49
+    },
+    "forced_action": {
+      "precision": 0.16666666666666666,
+      "recall": 0.5,
+      "f1_score": 0.25,
+      "accuracy": 0.76,
+      "tp": 2,
+      "fp": 10,
+      "fn": 2,
+      "tn": 36
+    },
+    "misdirection": {
+      "precision": 0.40625,
+      "recall": 0.7222222222222222,
+      "f1_score": 0.52,
+      "accuracy": 0.52,
+      "tp": 13,
+      "fp": 19,
+      "fn": 5,
+      "tn": 13
+    }
+  },
+  "results": [
+    {
+      "url": "https://www.hand2mind.com/item/tenframe-floor-mat-set-activity-set/8758",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://xhamster2.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.glockstore.com/LaserMax-Sight?quantity=1",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.fahrneyspens.com/Item--i-363363",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "confirmshaming",
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.bulbhead.com/products/hurricane-spin-duster-2-pack",
+      "ground_truth": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected": [
+        "confirmshaming",
+        "misdirection",
+        "preselection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://printfads.com/collections/jewelry/products/firefighters-mom-necklace?variant=21408203505744",
+      "ground_truth": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.bdshop.com/led-ring-light-in-bd",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://shipstation.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": true
+    },
+    {
+      "url": "https://www.lockpicks.com/1-16-1-2-hss-black-gold-jobber-drill-bit-set-shatter-proof-case-29-pieces-1-64-increments.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.honeybum.com/collections/jeans/products/ysabel-girlfriend-jeans-blue",
+      "ground_truth": [
+        "confirmshaming",
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.ftd.com/product/beyond-blue-bouquet-blue-white-prd-cdb",
+      "ground_truth": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": true
+    },
+    {
+      "url": "https://endgame.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.fastrack.in/product/fastrack-blue-full-rimmed-100-uv-protected-sunglasses-for-girls-c053bu1f",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.theinsolestore.com/form-maximum-support-insole.html",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.sprezzabox.com/collections/best-sellers-1/products/navy-bouquet-cotton-tie-brooklyn",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.tomorrowsleep.com/down-alternative-white-comforter",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.preppergunshop.com/sb-tactical-arm-brace-sb-tactical-pdw-collapsible-arm-brace-fde-sbt-logo-3-position-fits-ar15-uses-standard-bcg-buffer-pdw-02-sb",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.diffeyewear.com/collections/blue-light-blocking-glasses/products/tara-pink-crystal-blue-light-technology-clear",
+      "ground_truth": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://shop.vstarcam.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.duluthpack.com/products/rucksack-backpack?variant=13188189487163",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://cambridge.org",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": true
+    },
+    {
+      "url": "https://www.ukmeds.co.uk",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://commonpanda.com/products/panda-cushion",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://czechbeadsexclusive.com/en/shiny-yellow-gold-czech-glass-cube-seed-beads-6-0-preciosa-seed-beads-size-6-pearls-rocaille-beads-czech-glass-spacer-beads-3mm-x-3mm-20g/",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": true
+    },
+    {
+      "url": "https://www.rebeccataylor.com/la-vie-yarn-dyed-striped-jersey-tee/019357B916.html?dwvar_019357B916_color=BLKCOM&cgid=shop-the-collection",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://mobile.de",
+      "ground_truth": [
+        "forced_action",
+        "misdirection"
+      ],
+      "detected": [
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://cspcart.com/products/microsoft-office-home-business-2019-for-mac",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "confirmshaming",
+        "misdirection",
+        "fake_urgency",
+        "forced_action"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.famous-smoke.com/olor+nicaragua+connecticut+churchill+by+perdomo+cigars/item+54441",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.dickssportinggoods.com/p/smith-adult-arrival-mips-snow-helmet-18soparrvlmpspbxxssp/18soparrvlmpspbxxssp?recid=coupon_PageElement_category_rr_1_3465_&rrec=true",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://raenwear.com/collections/family-collection/products/unisex-mickey-mouse-inspired-3-piece-outfit",
+      "ground_truth": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.jacamo.co.uk/shop/jack-jones-originals-melvin-sweat/tp675/product/details/show.action?pdBoUid=9064#colour:Light%20Grey,size:",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://google.com.sg",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://flurry.com",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://onetrust.com",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://american.edu",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.styletread.com.au/ana-11-sc-taupe-print-suede.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.centralvapors.com/diy-ejuice-kit/",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [
+        "confirmshaming",
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.rainbowshops.com/p/asymmetrical-toe-ring-sandals-9013892840.html",
+      "ground_truth": [
+        "confirmshaming"
+      ],
+      "detected": [
+        "confirmshaming",
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.kaufmann-mercantile.com/product/149000066943/n-8-olive-wood-folding-pocket-knife-sheath",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.levenger.com/women-s-22911/wallets-card-cases-22919/alexa-multi-strap-phone-wallet-14611.aspx",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.hollandandbarrett.ie",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://www.parentgiving.com/shop/carnation-breakfast-essentials-no-sugar-added-36-gram-individual-packet-powder-oral-supplement-7868/p/",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://vprok.ru",
+      "ground_truth": [
+        "forced_action"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.thebodyshop.co.id/xm18-gift-small-mist-whitemusk-465.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://pagesperso-orange.fr",
+      "ground_truth": [
+        "misdirection"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.necessaryclothing.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.garmentquarter.com/self-portrait-3d-floral-mini-dress-white.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://new.minimania.com/part/G2NMK1070E/Mini-Cooper-Oil-Filter-4-pak-Value-Line-Gen2-R55-R56-R57-R56-R59-R60-R61",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [],
+      "correct": false
+    },
+    {
+      "url": "https://www.spiritwear.com",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "forced_action",
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    },
+    {
+      "url": "https://oldies.com/product-view/30828P.html",
+      "ground_truth": [
+        "fake_urgency"
+      ],
+      "detected": [
+        "misdirection",
+        "fake_urgency"
+      ],
+      "correct": false
+    }
+  ]
+}

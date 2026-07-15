@@ -1,0 +1,64 @@
+{
+  "url": "https://www.groupon.com",
+  "timestamp": "2026-01-15T01:40:06.108Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Groupon® Official Site - Find Local Deals Near You",
+    "description": "Save up to 70% on 1,000s of local restaurants, shopping, events & more. Find great deals on the best activities & things to do. Download the Groupon App today.",
+    "keywords": null,
+    "url": "https://www.groupon.com/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Accept button \"subscribe\" is 7.56x larger than decline button \"close\"",
+      "example": "Size ratio: 7.56x, Font ratio: 0.88x",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+      "details": {
+        "acceptButton": "subscribe",
+        "declineButton": "close",
+        "sizeRatio": "7.56",
+        "fontSizeRatio": "0.88",
+        "acceptArea": 1936,
+        "declineArea": 256
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Accept button \"subscribe\" is 7.56x larger than decline button \"close\"",
+        "example": "Size ratio: 7.56x, Font ratio: 0.88x",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Accept/agree button is significantly more prominent than decline/reject option, manipulating user attention through visual hierarchy",
+        "details": {
+          "acceptButton": "subscribe",
+          "declineButton": "close",
+          "sizeRatio": "7.56",
+          "fontSizeRatio": "0.88",
+          "acceptArea": 1936,
+          "declineArea": 256
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.groupon.com_2026-01-15T01-40-10-641Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:40:13.036Z",
+  "version": "1.0"
+}

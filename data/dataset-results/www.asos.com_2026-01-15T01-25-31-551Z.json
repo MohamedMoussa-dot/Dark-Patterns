@@ -1,0 +1,60 @@
+{
+  "url": "https://www.asos.com",
+  "timestamp": "2026-01-15T01:25:28.204Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "ASOS | Online Shopping for the Latest Clothes & Fashion",
+    "description": "Discover the latest fashion trends with ASOS. Shop the new collection of clothing, footwear, accessories, beauty products and more. Order today from ASOS.",
+    "keywords": null,
+    "url": "https://www.asos.com/"
+  },
+  "detections": [
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Birkenstock\nCrocs\nNike\nThe North Face\nGlow Hub",
+      "example": "Hidden/tiny element: opacity 1, font-size 0px",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 0,
+        "width": 330.5,
+        "height": 210
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Birkenstock\nCrocs\nNike\nThe North Face\nGlow Hub",
+        "example": "Hidden/tiny element: opacity 1, font-size 0px",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 0,
+          "width": 330.5,
+          "height": 210
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.asos.com_2026-01-15T01-25-30-842Z.png",
+  "summary": {
+    "totalPatterns": 1,
+    "score": 14,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:25:31.551Z",
+  "version": "1.0"
+}

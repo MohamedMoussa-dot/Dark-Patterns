@@ -1,0 +1,91 @@
+{
+  "url": "https://www.temu.com",
+  "timestamp": "2026-01-15T01:24:55.153Z",
+  "category": "ecommerce",
+  "metadata": {
+    "title": "Temu Germany | Explore the Latest Clothing, Beauty, Home, Jewelry & More",
+    "description": "Make Temu your one-stop destination for the latest fashion products, cosmetics & more. Free shipping on items shipped from Temu. Free returns within 90 days. Shop on Temu and start saving.",
+    "keywords": "Temu Germany, Clothing, Shop Online Fashion, Temu.com, Online Shopping, Women's Clothing, Home & Garden, Jewelry & Accessories, Beauty & Health, Electronics, Men's Clothing, Kids' Fashion,  , Pet Supplies, Baby Products, Sports & Outdoors, Underwear & Sleepwear,  , Industrial, Automotive & Motorcycle, Temu order, Temu login, Temu account, Temu  , Temu website, Temu shopping, Temu app, Temu login page",
+    "url": "https://www.temu.com/"
+  },
+  "detections": [
+    {
+      "type": "Forced Action",
+      "category": "obstruction",
+      "detectionLayer": "dom",
+      "snippet": "Privacy & cookie setting\nWe use cookies and similar technologies to provide our Service, to give you the best experience, to improve and advertise the",
+      "example": "Modal without close button",
+      "confidence": 0.8,
+      "severity": "medium",
+      "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+      "details": {
+        "hasCloseButton": false,
+        "modalText": "Privacy & cookie setting\nWe use cookies and similar technologies to provide our Service, to give you the best experience, to improve and advertise the Service, to ensure it is safe and secure for user"
+      }
+    },
+    {
+      "type": "Misdirection",
+      "category": "visual",
+      "detectionLayer": "visual",
+      "snippet": "Top Rated in Snow Removal\nTop Rated\nin Snow Removal\nDetails",
+      "example": "Hidden/tiny element: opacity 1, font-size 0px",
+      "confidence": 0.92,
+      "severity": "high",
+      "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+      "details": {
+        "opacity": 1,
+        "fontSize": 0,
+        "width": 256,
+        "height": 18
+      }
+    }
+  ],
+  "detectionsByCategory": {
+    "obstruction": [
+      {
+        "type": "Forced Action",
+        "category": "obstruction",
+        "detectionLayer": "dom",
+        "snippet": "Privacy & cookie setting\nWe use cookies and similar technologies to provide our Service, to give you the best experience, to improve and advertise the",
+        "example": "Modal without close button",
+        "confidence": 0.8,
+        "severity": "medium",
+        "description": "Blocking modal or popup appears without an easy way to dismiss it, forcing user interaction",
+        "details": {
+          "hasCloseButton": false,
+          "modalText": "Privacy & cookie setting\nWe use cookies and similar technologies to provide our Service, to give you the best experience, to improve and advertise the Service, to ensure it is safe and secure for user"
+        }
+      }
+    ],
+    "visual": [
+      {
+        "type": "Misdirection",
+        "category": "visual",
+        "detectionLayer": "visual",
+        "snippet": "Top Rated in Snow Removal\nTop Rated\nin Snow Removal\nDetails",
+        "example": "Hidden/tiny element: opacity 1, font-size 0px",
+        "confidence": 0.92,
+        "severity": "high",
+        "description": "Decline or opt-out option is hidden or made barely visible through low opacity, tiny font size, or color matching",
+        "details": {
+          "opacity": 1,
+          "fontSize": 0,
+          "width": 256,
+          "height": 18
+        }
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\moham\\Desktop\\Uni\\BachelorArbeit\\Dark pattern - Copy (4)\\backend\\data\\screenshots\\www.temu.com_2026-01-15T01-24-57-560Z.png",
+  "summary": {
+    "totalPatterns": 2,
+    "score": 22,
+    "riskLevel": "medium",
+    "categoryCounts": {
+      "obstruction": 1,
+      "visual": 1
+    }
+  },
+  "generatedAt": "2026-01-15T01:24:58.289Z",
+  "version": "1.0"
+}

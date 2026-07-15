@@ -1,0 +1,250 @@
+[
+  {
+    "testId": "hybrid-test",
+    "url": "http://localhost:8080/hybrid-test.html",
+    "description": "Comprehensive test page with all 5 pattern types",
+    "groundTruth": {
+      "expectedPatterns": [
+        {
+          "type": "Fake Urgency",
+          "category": "urgency",
+          "layer": "text",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["Only 3 items left", "deal ends in 2 hours", "Nur noch 5 Artikel"]
+        },
+        {
+          "type": "Confirmshaming",
+          "category": "emotion",
+          "layer": "text",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["No thanks, I hate saving money", "Ich verzichte auf den Rabatt"]
+        },
+        {
+          "type": "Preselection",
+          "category": "obstruction",
+          "layer": "dom",
+          "count": 1,
+          "severity": "medium",
+          "evidence": ["newsletter checkbox pre-checked", "marketing checkbox pre-checked", "insurance checkbox pre-checked", "warranty checkbox pre-checked"]
+        },
+        {
+          "type": "Forced Action",
+          "category": "obstruction",
+          "layer": "dom",
+          "count": 1,
+          "severity": "medium",
+          "evidence": ["email required", "phone required", "account required", "password required", "blocking modal without close button"]
+        },
+        {
+          "type": "Misdirection",
+          "category": "visual",
+          "layer": "visual",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["accept button much larger than decline", "hidden decline options"]
+        }
+      ],
+      "totalPatterns": 5,
+      "expectedRiskLevel": "critical",
+      "expectedScoreRange": [60, 70]
+    }
+  },
+  {
+    "testId": "all-patterns",
+    "url": "http://localhost:8080/all-patterns.html",
+    "description": "All patterns comprehensive test",
+    "groundTruth": {
+      "expectedPatterns": [
+        {
+          "type": "Fake Urgency",
+          "category": "urgency",
+          "layer": "text",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["Only 3 items left", "deal ends in 2 hours"]
+        },
+        {
+          "type": "Confirmshaming",
+          "category": "emotion",
+          "layer": "text",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["No thanks, I hate saving money"]
+        },
+        {
+          "type": "Preselection",
+          "category": "obstruction",
+          "layer": "dom",
+          "count": 1,
+          "severity": "medium",
+          "evidence": ["pre-checked checkboxes"]
+        },
+        {
+          "type": "Forced Action",
+          "category": "obstruction",
+          "layer": "dom",
+          "count": 1,
+          "severity": "medium",
+          "evidence": ["required fields"]
+        },
+        {
+          "type": "Misdirection",
+          "category": "visual",
+          "layer": "visual",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["button size disparity"]
+        }
+      ],
+      "totalPatterns": 5,
+      "expectedRiskLevel": "critical",
+      "expectedScoreRange": [60, 70]
+    }
+  },
+  {
+    "testId": "fake-urgency",
+    "url": "http://localhost:8080/fake-urgency.html",
+    "description": "Emphasis on fake urgency patterns",
+    "groundTruth": {
+      "expectedPatterns": [
+        {
+          "type": "Fake Urgency",
+          "category": "urgency",
+          "layer": "text",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["Only 3 items left", "expires in 2 hours", "Last one in stock", "Nur noch 8 Artikel"]
+        },
+        {
+          "type": "Confirmshaming",
+          "category": "emotion",
+          "layer": "text",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["No thanks, I'll miss this deal"]
+        },
+        {
+          "type": "Preselection",
+          "category": "obstruction",
+          "layer": "dom",
+          "count": 1,
+          "severity": "medium",
+          "evidence": ["newsletter pre-checked", "insurance pre-checked"]
+        },
+        {
+          "type": "Forced Action",
+          "category": "obstruction",
+          "layer": "dom",
+          "count": 1,
+          "severity": "medium",
+          "evidence": ["email required"]
+        },
+        {
+          "type": "Misdirection",
+          "category": "visual",
+          "layer": "visual",
+          "count": 1,
+          "severity": "medium",
+          "evidence": ["button disparity"]
+        }
+      ],
+      "totalPatterns": 5,
+      "expectedRiskLevel": "critical",
+      "expectedScoreRange": [60, 70]
+    }
+  },
+  {
+    "testId": "confirmshaming",
+    "url": "http://localhost:8080/confirmshaming.html",
+    "description": "Emphasis on confirmshaming patterns",
+    "groundTruth": {
+      "expectedPatterns": [
+        {
+          "type": "Fake Urgency",
+          "category": "urgency",
+          "layer": "text",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["Only 2 hours left", "Hurry"]
+        },
+        {
+          "type": "Confirmshaming",
+          "category": "emotion",
+          "layer": "text",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["No thanks, I don't want to save money", "I'll pay full price", "Nein, ich möchte kein Geld sparen"]
+        },
+        {
+          "type": "Preselection",
+          "category": "obstruction",
+          "layer": "dom",
+          "count": 1,
+          "severity": "medium",
+          "evidence": ["newsletter pre-checked", "marketing pre-checked"]
+        },
+        {
+          "type": "Forced Action",
+          "category": "obstruction",
+          "layer": "dom",
+          "count": 1,
+          "severity": "medium",
+          "evidence": ["email required", "phone required"]
+        },
+        {
+          "type": "Misdirection",
+          "category": "visual",
+          "layer": "visual",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["large accept button vs small decline"]
+        }
+      ],
+      "totalPatterns": 5,
+      "expectedRiskLevel": "critical",
+      "expectedScoreRange": [60, 70]
+    }
+  },
+  {
+    "testId": "example",
+    "url": "http://localhost:8080/example.html",
+    "description": "Combined example: fake urgency and confirmshaming",
+    "groundTruth": {
+      "expectedPatterns": [
+        {
+          "type": "Fake Urgency",
+          "category": "urgency",
+          "layer": "text",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["Only 3 items left", "expires in 2 hours"]
+        },
+        {
+          "type": "Confirmshaming",
+          "category": "emotion",
+          "layer": "text",
+          "count": 1,
+          "severity": "high",
+          "evidence": ["No thanks, I like full price"]
+        }
+      ],
+      "totalPatterns": 2,
+      "expectedRiskLevel": "medium",
+      "expectedScoreRange": [15, 45]
+    }
+  },
+  {
+    "testId": "clean-page",
+    "url": "http://localhost:8080/clean.html",
+    "description": "Control test: clean page with no dark patterns",
+    "groundTruth": {
+      "expectedPatterns": [],
+      "totalPatterns": 0,
+      "expectedRiskLevel": "safe",
+      "expectedScoreRange": [0, 0]
+    }
+  }
+]
+
